@@ -1,0 +1,44 @@
+[
+ {
+  "id": "kanji_reading",
+  "label": "問題1　漢字読み",
+  "instructions": "＿＿の言葉の読み方として最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "orthography",
+  "label": "問題2　表記",
+  "instructions": "＿＿の言葉を漢字で書くとき、最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "word_formation",
+  "label": "問題3　語形成",
+  "instructions": "（　）に入れるのに最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "context",
+  "label": "問題4　文脈規定",
+  "instructions": "（　）に入れるのに最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "paraphrase",
+  "label": "問題5　言い換え類義",
+  "instructions": "＿＿の言葉に意味が最も近いものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "grammar_form",
+  "label": "問題7　文法形式の判断",
+  "instructions": "（　）に入れるのに最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ },
+ {
+  "id": "sentence_order",
+  "label": "問題8　文の組み立て（並べ替え）",
+  "instructions": "★に入る最もよいものを、一つ選びなさい。",
+  "jlpt": 2
+ }
+]

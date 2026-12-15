@@ -1,0 +1,6063 @@
+[
+ {
+  "id": "v_society_0",
+  "word": "社会",
+  "reading": "しゃかい",
+  "meaning": "society",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_1",
+  "word": "経済",
+  "reading": "けいざい",
+  "meaning": "economy",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_2",
+  "word": "政治",
+  "reading": "せいじ",
+  "meaning": "politics",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_3",
+  "word": "政府",
+  "reading": "せいふ",
+  "meaning": "government",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_4",
+  "word": "国民",
+  "reading": "こくみん",
+  "meaning": "citizens, nationals",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_5",
+  "word": "人口",
+  "reading": "じんこう",
+  "meaning": "population",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_6",
+  "word": "高齢化",
+  "reading": "こうれいか",
+  "meaning": "aging (of population)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_7",
+  "word": "少子化",
+  "reading": "しょうしか",
+  "meaning": "declining birthrate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_8",
+  "word": "労働",
+  "reading": "ろうどう",
+  "meaning": "labor",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_9",
+  "word": "失業",
+  "reading": "しつぎょう",
+  "meaning": "unemployment",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_10",
+  "word": "雇用",
+  "reading": "こよう",
+  "meaning": "employment",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_11",
+  "word": "税金",
+  "reading": "ぜいきん",
+  "meaning": "tax",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_12",
+  "word": "予算",
+  "reading": "よさん",
+  "meaning": "budget",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_13",
+  "word": "財政",
+  "reading": "ざいせい",
+  "meaning": "public finances",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_14",
+  "word": "景気",
+  "reading": "けいき",
+  "meaning": "business climate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_15",
+  "word": "不況",
+  "reading": "ふきょう",
+  "meaning": "recession",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_16",
+  "word": "物価",
+  "reading": "ぶっか",
+  "meaning": "prices (of goods)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_17",
+  "word": "給料",
+  "reading": "きゅうりょう",
+  "meaning": "salary",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_18",
+  "word": "収入",
+  "reading": "しゅうにゅう",
+  "meaning": "income",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_19",
+  "word": "支出",
+  "reading": "ししゅつ",
+  "meaning": "expenditure",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_20",
+  "word": "貧困",
+  "reading": "ひんこん",
+  "meaning": "poverty",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_21",
+  "word": "格差",
+  "reading": "かくさ",
+  "meaning": "disparity, gap",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_22",
+  "word": "福祉",
+  "reading": "ふくし",
+  "meaning": "welfare",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_23",
+  "word": "年金",
+  "reading": "ねんきん",
+  "meaning": "pension",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_24",
+  "word": "保険",
+  "reading": "ほけん",
+  "meaning": "insurance",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_25",
+  "word": "医療",
+  "reading": "いりょう",
+  "meaning": "medical care",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_26",
+  "word": "制度",
+  "reading": "せいど",
+  "meaning": "system, institution",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_27",
+  "word": "法律",
+  "reading": "ほうりつ",
+  "meaning": "law",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_28",
+  "word": "規則",
+  "reading": "きそく",
+  "meaning": "rule, regulation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_29",
+  "word": "権利",
+  "reading": "けんり",
+  "meaning": "right (legal)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_30",
+  "word": "義務",
+  "reading": "ぎむ",
+  "meaning": "duty, obligation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_society_31",
+  "word": "選挙",
+  "reading": "せんきょ",
+  "meaning": "election",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:society",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_0",
+  "word": "環境",
+  "reading": "かんきょう",
+  "meaning": "environment",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_1",
+  "word": "自然",
+  "reading": "しぜん",
+  "meaning": "nature",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_2",
+  "word": "気候",
+  "reading": "きこう",
+  "meaning": "climate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_3",
+  "word": "地球",
+  "reading": "ちきゅう",
+  "meaning": "earth",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_4",
+  "word": "温暖化",
+  "reading": "おんだんか",
+  "meaning": "(global) warming",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_5",
+  "word": "汚染",
+  "reading": "おせん",
+  "meaning": "pollution",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_6",
+  "word": "公害",
+  "reading": "こうがい",
+  "meaning": "industrial pollution",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_7",
+  "word": "資源",
+  "reading": "しげん",
+  "meaning": "(natural) resources",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_8",
+  "word": "再生",
+  "reading": "さいせい",
+  "meaning": "regeneration, recycling",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_9",
+  "word": "持続",
+  "reading": "じぞく",
+  "meaning": "continuation, sustainability",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_10",
+  "word": "排出",
+  "reading": "はいしゅつ",
+  "meaning": "emission, discharge",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_11",
+  "word": "削減",
+  "reading": "さくげん",
+  "meaning": "reduction, cutting back",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_12",
+  "word": "保護",
+  "reading": "ほご",
+  "meaning": "protection",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_13",
+  "word": "生態系",
+  "reading": "せいたいけい",
+  "meaning": "ecosystem",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_14",
+  "word": "絶滅",
+  "reading": "ぜつめつ",
+  "meaning": "extinction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_15",
+  "word": "災害",
+  "reading": "さいがい",
+  "meaning": "disaster",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_16",
+  "word": "被害",
+  "reading": "ひがい",
+  "meaning": "damage, harm",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_17",
+  "word": "影響",
+  "reading": "えいきょう",
+  "meaning": "influence, effect",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_18",
+  "word": "対策",
+  "reading": "たいさく",
+  "meaning": "countermeasure",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_environment_19",
+  "word": "改善",
+  "reading": "かいぜん",
+  "meaning": "improvement",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:environment",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_0",
+  "word": "教育",
+  "reading": "きょういく",
+  "meaning": "education",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_1",
+  "word": "学習",
+  "reading": "がくしゅう",
+  "meaning": "learning",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_2",
+  "word": "研究",
+  "reading": "けんきゅう",
+  "meaning": "research",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_3",
+  "word": "調査",
+  "reading": "ちょうさ",
+  "meaning": "survey, investigation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_4",
+  "word": "実験",
+  "reading": "じっけん",
+  "meaning": "experiment",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_5",
+  "word": "分析",
+  "reading": "ぶんせき",
+  "meaning": "analysis",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_6",
+  "word": "結果",
+  "reading": "けっか",
+  "meaning": "result",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_7",
+  "word": "結論",
+  "reading": "けつろん",
+  "meaning": "conclusion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_8",
+  "word": "理論",
+  "reading": "りろん",
+  "meaning": "theory",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_9",
+  "word": "仮説",
+  "reading": "かせつ",
+  "meaning": "hypothesis",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_10",
+  "word": "証明",
+  "reading": "しょうめい",
+  "meaning": "proof, demonstration",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_11",
+  "word": "論文",
+  "reading": "ろんぶん",
+  "meaning": "paper, thesis",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_12",
+  "word": "発表",
+  "reading": "はっぴょう",
+  "meaning": "presentation, announcement",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_13",
+  "word": "学者",
+  "reading": "がくしゃ",
+  "meaning": "scholar",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_14",
+  "word": "専門",
+  "reading": "せんもん",
+  "meaning": "specialty, expertise",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_15",
+  "word": "分野",
+  "reading": "ぶんや",
+  "meaning": "field, area",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_16",
+  "word": "知識",
+  "reading": "ちしき",
+  "meaning": "knowledge",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_17",
+  "word": "能力",
+  "reading": "のうりょく",
+  "meaning": "ability",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_18",
+  "word": "技術",
+  "reading": "ぎじゅつ",
+  "meaning": "technology, technique",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_19",
+  "word": "技能",
+  "reading": "ぎのう",
+  "meaning": "skill",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_20",
+  "word": "評価",
+  "reading": "ひょうか",
+  "meaning": "evaluation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_21",
+  "word": "試験",
+  "reading": "しけん",
+  "meaning": "exam, test",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_22",
+  "word": "資格",
+  "reading": "しかく",
+  "meaning": "qualification",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_23",
+  "word": "講義",
+  "reading": "こうぎ",
+  "meaning": "lecture (academic)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_24",
+  "word": "講演",
+  "reading": "こうえん",
+  "meaning": "lecture, talk",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_25",
+  "word": "観察",
+  "reading": "かんさつ",
+  "meaning": "observation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_26",
+  "word": "観点",
+  "reading": "かんてん",
+  "meaning": "viewpoint",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_education_27",
+  "word": "理解",
+  "reading": "りかい",
+  "meaning": "understanding",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:education",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_0",
+  "word": "企業",
+  "reading": "きぎょう",
+  "meaning": "company, enterprise",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_1",
+  "word": "業務",
+  "reading": "ぎょうむ",
+  "meaning": "business operations",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_2",
+  "word": "作業",
+  "reading": "さぎょう",
+  "meaning": "work, task",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_3",
+  "word": "職業",
+  "reading": "しょくぎょう",
+  "meaning": "occupation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_4",
+  "word": "職場",
+  "reading": "しょくば",
+  "meaning": "workplace",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_5",
+  "word": "同僚",
+  "reading": "どうりょう",
+  "meaning": "colleague",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_6",
+  "word": "上司",
+  "reading": "じょうし",
+  "meaning": "superior, boss",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_7",
+  "word": "部下",
+  "reading": "ぶか",
+  "meaning": "subordinate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_8",
+  "word": "取引",
+  "reading": "とりひき",
+  "meaning": "transaction, deal",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_9",
+  "word": "契約",
+  "reading": "けいやく",
+  "meaning": "contract",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_10",
+  "word": "交渉",
+  "reading": "こうしょう",
+  "meaning": "negotiation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_11",
+  "word": "会議",
+  "reading": "かいぎ",
+  "meaning": "meeting",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_12",
+  "word": "担当",
+  "reading": "たんとう",
+  "meaning": "in charge of",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_13",
+  "word": "責任",
+  "reading": "せきにん",
+  "meaning": "responsibility",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_14",
+  "word": "報告",
+  "reading": "ほうこく",
+  "meaning": "report",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_15",
+  "word": "連絡",
+  "reading": "れんらく",
+  "meaning": "contact, notification",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_16",
+  "word": "相談",
+  "reading": "そうだん",
+  "meaning": "consultation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_17",
+  "word": "出張",
+  "reading": "しゅっちょう",
+  "meaning": "business trip",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_18",
+  "word": "営業",
+  "reading": "えいぎょう",
+  "meaning": "sales, business",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_19",
+  "word": "販売",
+  "reading": "はんばい",
+  "meaning": "selling",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_20",
+  "word": "製造",
+  "reading": "せいぞう",
+  "meaning": "manufacturing",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_21",
+  "word": "生産",
+  "reading": "せいさん",
+  "meaning": "production",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_22",
+  "word": "製品",
+  "reading": "せいひん",
+  "meaning": "product",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_23",
+  "word": "顧客",
+  "reading": "こきゃく",
+  "meaning": "customer, client",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_24",
+  "word": "利益",
+  "reading": "りえき",
+  "meaning": "profit, benefit",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_25",
+  "word": "損失",
+  "reading": "そんしつ",
+  "meaning": "loss",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_work_26",
+  "word": "経営",
+  "reading": "けいえい",
+  "meaning": "management",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:work",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_0",
+  "word": "人間",
+  "reading": "にんげん",
+  "meaning": "human, person",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_1",
+  "word": "関係",
+  "reading": "かんけい",
+  "meaning": "relationship",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_2",
+  "word": "態度",
+  "reading": "たいど",
+  "meaning": "attitude",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_3",
+  "word": "性格",
+  "reading": "せいかく",
+  "meaning": "personality",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_4",
+  "word": "感情",
+  "reading": "かんじょう",
+  "meaning": "emotion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_5",
+  "word": "意識",
+  "reading": "いしき",
+  "meaning": "consciousness, awareness",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_6",
+  "word": "意見",
+  "reading": "いけん",
+  "meaning": "opinion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_7",
+  "word": "判断",
+  "reading": "はんだん",
+  "meaning": "judgment",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_8",
+  "word": "誤解",
+  "reading": "ごかい",
+  "meaning": "misunderstanding",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_9",
+  "word": "信頼",
+  "reading": "しんらい",
+  "meaning": "trust",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_10",
+  "word": "協力",
+  "reading": "きょうりょく",
+  "meaning": "cooperation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_11",
+  "word": "対立",
+  "reading": "たいりつ",
+  "meaning": "conflict, confrontation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_12",
+  "word": "矛盾",
+  "reading": "むじゅん",
+  "meaning": "contradiction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_13",
+  "word": "傾向",
+  "reading": "けいこう",
+  "meaning": "tendency",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_14",
+  "word": "特徴",
+  "reading": "とくちょう",
+  "meaning": "characteristic, feature",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_15",
+  "word": "個性",
+  "reading": "こせい",
+  "meaning": "individuality",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_16",
+  "word": "価値観",
+  "reading": "かちかん",
+  "meaning": "values",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_17",
+  "word": "道徳",
+  "reading": "どうとく",
+  "meaning": "morals",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_18",
+  "word": "常識",
+  "reading": "じょうしき",
+  "meaning": "common sense",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_19",
+  "word": "偏見",
+  "reading": "へんけん",
+  "meaning": "prejudice",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_20",
+  "word": "差別",
+  "reading": "さべつ",
+  "meaning": "discrimination",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_21",
+  "word": "平等",
+  "reading": "びょうどう",
+  "meaning": "equality",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_22",
+  "word": "自由",
+  "reading": "じゆう",
+  "meaning": "freedom",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_23",
+  "word": "立場",
+  "reading": "たちば",
+  "meaning": "position, standpoint",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_human_24",
+  "word": "考え方",
+  "reading": "かんがえかた",
+  "meaning": "way of thinking",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:human",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_0",
+  "word": "変化",
+  "reading": "へんか",
+  "meaning": "change",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_1",
+  "word": "変更",
+  "reading": "へんこう",
+  "meaning": "modification",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_2",
+  "word": "発展",
+  "reading": "はってん",
+  "meaning": "development, progress",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_3",
+  "word": "発達",
+  "reading": "はったつ",
+  "meaning": "development, growth",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_4",
+  "word": "成長",
+  "reading": "せいちょう",
+  "meaning": "growth",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_5",
+  "word": "進歩",
+  "reading": "しんぽ",
+  "meaning": "progress",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_6",
+  "word": "進化",
+  "reading": "しんか",
+  "meaning": "evolution",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_7",
+  "word": "普及",
+  "reading": "ふきゅう",
+  "meaning": "spread, diffusion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_8",
+  "word": "減少",
+  "reading": "げんしょう",
+  "meaning": "decrease",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_9",
+  "word": "増加",
+  "reading": "ぞうか",
+  "meaning": "increase",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_10",
+  "word": "拡大",
+  "reading": "かくだい",
+  "meaning": "expansion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_11",
+  "word": "縮小",
+  "reading": "しゅくしょう",
+  "meaning": "reduction, contraction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_12",
+  "word": "現在",
+  "reading": "げんざい",
+  "meaning": "present (time)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_13",
+  "word": "将来",
+  "reading": "しょうらい",
+  "meaning": "future",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_14",
+  "word": "今後",
+  "reading": "こんご",
+  "meaning": "from now on",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_15",
+  "word": "時代",
+  "reading": "じだい",
+  "meaning": "era, period",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_16",
+  "word": "歴史",
+  "reading": "れきし",
+  "meaning": "history",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_17",
+  "word": "過程",
+  "reading": "かてい",
+  "meaning": "process",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_18",
+  "word": "段階",
+  "reading": "だんかい",
+  "meaning": "stage, phase",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_change_19",
+  "word": "状況",
+  "reading": "じょうきょう",
+  "meaning": "situation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:change",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_0",
+  "word": "原因",
+  "reading": "げんいん",
+  "meaning": "cause",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_1",
+  "word": "理由",
+  "reading": "りゆう",
+  "meaning": "reason",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_2",
+  "word": "要因",
+  "reading": "よういん",
+  "meaning": "factor",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_3",
+  "word": "背景",
+  "reading": "はいけい",
+  "meaning": "background, context",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_4",
+  "word": "基本",
+  "reading": "きほん",
+  "meaning": "basis, foundation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_5",
+  "word": "基準",
+  "reading": "きじゅん",
+  "meaning": "standard, criterion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_6",
+  "word": "根拠",
+  "reading": "こんきょ",
+  "meaning": "basis, evidence",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_7",
+  "word": "目的",
+  "reading": "もくてき",
+  "meaning": "purpose",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_8",
+  "word": "手段",
+  "reading": "しゅだん",
+  "meaning": "means",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_9",
+  "word": "方法",
+  "reading": "ほうほう",
+  "meaning": "method",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_10",
+  "word": "方針",
+  "reading": "ほうしん",
+  "meaning": "policy, direction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_11",
+  "word": "方向",
+  "reading": "ほうこう",
+  "meaning": "direction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_12",
+  "word": "事実",
+  "reading": "じじつ",
+  "meaning": "fact",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_13",
+  "word": "現象",
+  "reading": "げんしょう",
+  "meaning": "phenomenon",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_14",
+  "word": "問題",
+  "reading": "もんだい",
+  "meaning": "problem",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_15",
+  "word": "課題",
+  "reading": "かだい",
+  "meaning": "issue, task",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_16",
+  "word": "条件",
+  "reading": "じょうけん",
+  "meaning": "condition",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_cause_17",
+  "word": "状態",
+  "reading": "じょうたい",
+  "meaning": "state, condition",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:cause",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_0",
+  "word": "情報",
+  "reading": "じょうほう",
+  "meaning": "information",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_1",
+  "word": "資料",
+  "reading": "しりょう",
+  "meaning": "materials, data",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_2",
+  "word": "内容",
+  "reading": "ないよう",
+  "meaning": "content",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_3",
+  "word": "詳細",
+  "reading": "しょうさい",
+  "meaning": "details",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_4",
+  "word": "要点",
+  "reading": "ようてん",
+  "meaning": "main point",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_5",
+  "word": "要約",
+  "reading": "ようやく",
+  "meaning": "summary",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_6",
+  "word": "記事",
+  "reading": "きじ",
+  "meaning": "article",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_7",
+  "word": "記録",
+  "reading": "きろく",
+  "meaning": "record",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_8",
+  "word": "報道",
+  "reading": "ほうどう",
+  "meaning": "news report",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_9",
+  "word": "広告",
+  "reading": "こうこく",
+  "meaning": "advertisement",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_10",
+  "word": "表現",
+  "reading": "ひょうげん",
+  "meaning": "expression",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_11",
+  "word": "発言",
+  "reading": "はつげん",
+  "meaning": "statement, remark",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_12",
+  "word": "主張",
+  "reading": "しゅちょう",
+  "meaning": "assertion, claim",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_13",
+  "word": "指摘",
+  "reading": "してき",
+  "meaning": "pointing out",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_14",
+  "word": "強調",
+  "reading": "きょうちょう",
+  "meaning": "emphasis",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_15",
+  "word": "説明",
+  "reading": "せつめい",
+  "meaning": "explanation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_16",
+  "word": "説得",
+  "reading": "せっとく",
+  "meaning": "persuasion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_17",
+  "word": "議論",
+  "reading": "ぎろん",
+  "meaning": "discussion, argument",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_18",
+  "word": "反論",
+  "reading": "はんろん",
+  "meaning": "counterargument",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_info_19",
+  "word": "疑問",
+  "reading": "ぎもん",
+  "meaning": "doubt, question",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:info",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_0",
+  "word": "含む",
+  "reading": "ふくむ",
+  "meaning": "to include, contain",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_1",
+  "word": "占める",
+  "reading": "しめる",
+  "meaning": "to occupy, account for",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_2",
+  "word": "蓄える",
+  "reading": "たくわえる",
+  "meaning": "to store up",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_3",
+  "word": "補う",
+  "reading": "おぎなう",
+  "meaning": "to supplement, make up for",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_4",
+  "word": "防ぐ",
+  "reading": "ふせぐ",
+  "meaning": "to prevent",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_5",
+  "word": "避ける",
+  "reading": "さける",
+  "meaning": "to avoid",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_6",
+  "word": "述べる",
+  "reading": "のべる",
+  "meaning": "to state, mention",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_7",
+  "word": "認める",
+  "reading": "みとめる",
+  "meaning": "to admit, recognize",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_8",
+  "word": "確かめる",
+  "reading": "たしかめる",
+  "meaning": "to verify",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_9",
+  "word": "比べる",
+  "reading": "くらべる",
+  "meaning": "to compare",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_10",
+  "word": "加える",
+  "reading": "くわえる",
+  "meaning": "to add",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_11",
+  "word": "整える",
+  "reading": "ととのえる",
+  "meaning": "to arrange, put in order",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_12",
+  "word": "抱える",
+  "reading": "かかえる",
+  "meaning": "to hold, be burdened with",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_13",
+  "word": "与える",
+  "reading": "あたえる",
+  "meaning": "to give, grant",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_14",
+  "word": "求める",
+  "reading": "もとめる",
+  "meaning": "to seek, demand",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_15",
+  "word": "訪れる",
+  "reading": "おとずれる",
+  "meaning": "to visit",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_16",
+  "word": "営む",
+  "reading": "いとなむ",
+  "meaning": "to run (a business)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_17",
+  "word": "支える",
+  "reading": "ささえる",
+  "meaning": "to support",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_18",
+  "word": "妨げる",
+  "reading": "さまたげる",
+  "meaning": "to hinder, obstruct",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_19",
+  "word": "及ぼす",
+  "reading": "およぼす",
+  "meaning": "to exert (influence)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_20",
+  "word": "慌てる",
+  "reading": "あわてる",
+  "meaning": "to panic",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_21",
+  "word": "黙る",
+  "reading": "だまる",
+  "meaning": "to fall silent",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_22",
+  "word": "恵まれる",
+  "reading": "めぐまれる",
+  "meaning": "to be blessed with",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_23",
+  "word": "巡る",
+  "reading": "めぐる",
+  "meaning": "to go around",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_24",
+  "word": "費やす",
+  "reading": "ついやす",
+  "meaning": "to spend (time, money)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_25",
+  "word": "扱う",
+  "reading": "あつかう",
+  "meaning": "to handle, treat",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_26",
+  "word": "畳む",
+  "reading": "たたむ",
+  "meaning": "to fold",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_verbs_27",
+  "word": "担う",
+  "reading": "になう",
+  "meaning": "to bear, shoulder",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:verbs",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_0",
+  "word": "鋭い",
+  "reading": "するどい",
+  "meaning": "sharp, keen",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_1",
+  "word": "鈍い",
+  "reading": "にぶい",
+  "meaning": "dull, slow",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_2",
+  "word": "偉い",
+  "reading": "えらい",
+  "meaning": "great, admirable",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_3",
+  "word": "賢い",
+  "reading": "かしこい",
+  "meaning": "wise, clever",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_4",
+  "word": "幼い",
+  "reading": "おさない",
+  "meaning": "very young, childish",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_5",
+  "word": "厳しい",
+  "reading": "きびしい",
+  "meaning": "strict, severe",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_6",
+  "word": "詳しい",
+  "reading": "くわしい",
+  "meaning": "detailed, familiar with",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_7",
+  "word": "等しい",
+  "reading": "ひとしい",
+  "meaning": "equal",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_8",
+  "word": "乏しい",
+  "reading": "とぼしい",
+  "meaning": "scarce",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_9",
+  "word": "著しい",
+  "reading": "いちじるしい",
+  "meaning": "remarkable, striking",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_10",
+  "word": "相応しい",
+  "reading": "ふさわしい",
+  "meaning": "suitable, fitting",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_11",
+  "word": "快い",
+  "reading": "こころよい",
+  "meaning": "pleasant",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_12",
+  "word": "鮮やか",
+  "reading": "あざやか",
+  "meaning": "vivid, brilliant",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_13",
+  "word": "巧み",
+  "reading": "たくみ",
+  "meaning": "skillful, adept",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_14",
+  "word": "円滑",
+  "reading": "えんかつ",
+  "meaning": "smooth (process)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_15",
+  "word": "順調",
+  "reading": "じゅんちょう",
+  "meaning": "favorable, smooth",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_16",
+  "word": "適切",
+  "reading": "てきせつ",
+  "meaning": "appropriate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_17",
+  "word": "妥当",
+  "reading": "だとう",
+  "meaning": "valid, reasonable",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_18",
+  "word": "慎重",
+  "reading": "しんちょう",
+  "meaning": "cautious, careful",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_19",
+  "word": "率直",
+  "reading": "そっちょく",
+  "meaning": "frank, candid",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_20",
+  "word": "豊か",
+  "reading": "ゆたか",
+  "meaning": "abundant, rich",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_21",
+  "word": "明らか",
+  "reading": "あきらか",
+  "meaning": "clear, obvious",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_22",
+  "word": "僅か",
+  "reading": "わずか",
+  "meaning": "slight, just a little",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adj_23",
+  "word": "微妙",
+  "reading": "びみょう",
+  "meaning": "subtle, delicate",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adj",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_0",
+  "word": "あらかじめ",
+  "reading": "あらかじめ",
+  "meaning": "in advance",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_1",
+  "word": "いきなり",
+  "reading": "いきなり",
+  "meaning": "abruptly, suddenly",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_2",
+  "word": "思わず",
+  "reading": "おもわず",
+  "meaning": "unintentionally",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_3",
+  "word": "互いに",
+  "reading": "たがいに",
+  "meaning": "mutually",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_4",
+  "word": "直ちに",
+  "reading": "ただちに",
+  "meaning": "immediately",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_5",
+  "word": "次々と",
+  "reading": "つぎつぎと",
+  "meaning": "one after another",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_6",
+  "word": "一気に",
+  "reading": "いっきに",
+  "meaning": "in one go",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_7",
+  "word": "改めて",
+  "reading": "あらためて",
+  "meaning": "anew, again",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_8",
+  "word": "案の定",
+  "reading": "あんのじょう",
+  "meaning": "just as expected",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_9",
+  "word": "とっくに",
+  "reading": "とっくに",
+  "meaning": "long ago, already",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_10",
+  "word": "せっかく",
+  "reading": "せっかく",
+  "meaning": "taking the trouble to",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_11",
+  "word": "わざと",
+  "reading": "わざと",
+  "meaning": "on purpose",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_12",
+  "word": "かえって",
+  "reading": "かえって",
+  "meaning": "on the contrary",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_13",
+  "word": "めったに",
+  "reading": "めったに",
+  "meaning": "rarely (+ neg)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_14",
+  "word": "てっきり",
+  "reading": "てっきり",
+  "meaning": "surely (mistaken belief)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_15",
+  "word": "何しろ",
+  "reading": "なにしろ",
+  "meaning": "at any rate, after all",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_16",
+  "word": "しきりに",
+  "reading": "しきりに",
+  "meaning": "incessantly, eagerly",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_17",
+  "word": "いまさら",
+  "reading": "いまさら",
+  "meaning": "now (too late)",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_18",
+  "word": "あえて",
+  "reading": "あえて",
+  "meaning": "daringly, deliberately",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_adv_19",
+  "word": "まれに",
+  "reading": "まれに",
+  "meaning": "rarely, seldom",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:adv",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_0",
+  "word": "締め切り",
+  "reading": "しめきり",
+  "meaning": "deadline",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_1",
+  "word": "手間",
+  "reading": "てま",
+  "meaning": "time and effort",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_2",
+  "word": "行方",
+  "reading": "ゆくえ",
+  "meaning": "whereabouts",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_3",
+  "word": "区別",
+  "reading": "くべつ",
+  "meaning": "distinction",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_4",
+  "word": "仕組み",
+  "reading": "しくみ",
+  "meaning": "mechanism, system",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_5",
+  "word": "役目",
+  "reading": "やくめ",
+  "meaning": "role, duty",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_6",
+  "word": "手続き",
+  "reading": "てつづき",
+  "meaning": "procedure",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_7",
+  "word": "物事",
+  "reading": "ものごと",
+  "meaning": "things, matters",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_8",
+  "word": "中身",
+  "reading": "なかみ",
+  "meaning": "contents",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_9",
+  "word": "仲間",
+  "reading": "なかま",
+  "meaning": "companion, peer",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_10",
+  "word": "様子",
+  "reading": "ようす",
+  "meaning": "appearance, state",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_11",
+  "word": "範囲",
+  "reading": "はんい",
+  "meaning": "range, scope",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_12",
+  "word": "限度",
+  "reading": "げんど",
+  "meaning": "limit",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_13",
+  "word": "順番",
+  "reading": "じゅんばん",
+  "meaning": "order, turn",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_14",
+  "word": "場面",
+  "reading": "ばめん",
+  "meaning": "scene, situation",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_15",
+  "word": "姿",
+  "reading": "すがた",
+  "meaning": "figure, appearance",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_16",
+  "word": "癖",
+  "reading": "くせ",
+  "meaning": "habit, quirk",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_17",
+  "word": "噂",
+  "reading": "うわさ",
+  "meaning": "rumor",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_18",
+  "word": "我慢",
+  "reading": "がまん",
+  "meaning": "endurance, patience",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_19",
+  "word": "迷惑",
+  "reading": "めいわく",
+  "meaning": "nuisance, trouble",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_20",
+  "word": "油断",
+  "reading": "ゆだん",
+  "meaning": "carelessness",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_21",
+  "word": "工夫",
+  "reading": "くふう",
+  "meaning": "ingenuity, contrivance",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_22",
+  "word": "苦情",
+  "reading": "くじょう",
+  "meaning": "complaint",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_23",
+  "word": "余裕",
+  "reading": "よゆう",
+  "meaning": "leeway, composure",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_24",
+  "word": "平均",
+  "reading": "へいきん",
+  "meaning": "average",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "v_nouns2_25",
+  "word": "割合",
+  "reading": "わりあい",
+  "meaning": "ratio, proportion",
+  "kind": "word",
+  "jlpt": 2,
+  "tags": [
+   "theme:nouns2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_0",
+  "word": "しかし",
+  "reading": "しかし",
+  "meaning": "however",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_1",
+  "word": "だが",
+  "reading": "だが",
+  "meaning": "but (formal)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_2",
+  "word": "ところが",
+  "reading": "ところが",
+  "meaning": "however (unexpected)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_3",
+  "word": "一方",
+  "reading": "いっぽう",
+  "meaning": "on the other hand",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_4",
+  "word": "反面",
+  "reading": "はんめん",
+  "meaning": "on the other side, while",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_5",
+  "word": "逆に",
+  "reading": "ぎゃくに",
+  "meaning": "conversely",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_6",
+  "word": "むしろ",
+  "reading": "むしろ",
+  "meaning": "rather (preference)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_7",
+  "word": "それにもかかわらず",
+  "reading": "それにもかかわらず",
+  "meaning": "nevertheless",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_8",
+  "word": "にもかかわらず",
+  "reading": "にもかかわらず",
+  "meaning": "despite",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_0_9",
+  "word": "とはいえ",
+  "reading": "とはいえ",
+  "meaning": "even so, having said that",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_0",
+  "word": "したがって",
+  "reading": "したがって",
+  "meaning": "therefore (formal)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_1",
+  "word": "そのため",
+  "reading": "そのため",
+  "meaning": "for that reason",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_2",
+  "word": "その結果",
+  "reading": "そのけっか",
+  "meaning": "as a result",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_3",
+  "word": "よって",
+  "reading": "よって",
+  "meaning": "accordingly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_4",
+  "word": "ゆえに",
+  "reading": "ゆえに",
+  "meaning": "therefore (literary)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_5",
+  "word": "なぜなら",
+  "reading": "なぜなら",
+  "meaning": "because (introduces reason)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_6",
+  "word": "というのは",
+  "reading": "というのは",
+  "meaning": "the reason is…",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_1_7",
+  "word": "だからこそ",
+  "reading": "だからこそ",
+  "meaning": "precisely because",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_2_0",
+  "word": "つまり",
+  "reading": "つまり",
+  "meaning": "in other words",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_2_1",
+  "word": "すなわち",
+  "reading": "すなわち",
+  "meaning": "namely, that is",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_2_2",
+  "word": "要するに",
+  "reading": "ようするに",
+  "meaning": "in short",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_2_3",
+  "word": "言い換えれば",
+  "reading": "いいかえれば",
+  "meaning": "in other words",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_2_4",
+  "word": "いわば",
+  "reading": "いわば",
+  "meaning": "so to speak",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_0",
+  "word": "さらに",
+  "reading": "さらに",
+  "meaning": "furthermore",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_1",
+  "word": "また",
+  "reading": "また",
+  "meaning": "also, again",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_2",
+  "word": "しかも",
+  "reading": "しかも",
+  "meaning": "moreover, on top of that",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_3",
+  "word": "そのうえ",
+  "reading": "そのうえ",
+  "meaning": "on top of that",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_4",
+  "word": "おまけに",
+  "reading": "おまけに",
+  "meaning": "to make matters worse, also",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_3_5",
+  "word": "それに",
+  "reading": "それに",
+  "meaning": "in addition",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:3",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_0",
+  "word": "特に",
+  "reading": "とくに",
+  "meaning": "especially",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_1",
+  "word": "非常に",
+  "reading": "ひじょうに",
+  "meaning": "extremely",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_2",
+  "word": "極めて",
+  "reading": "きわめて",
+  "meaning": "extremely (formal)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_3",
+  "word": "かなり",
+  "reading": "かなり",
+  "meaning": "considerably",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_4",
+  "word": "相当",
+  "reading": "そうとう",
+  "meaning": "quite, considerably",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_5",
+  "word": "ますます",
+  "reading": "ますます",
+  "meaning": "more and more",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_6",
+  "word": "いっそう",
+  "reading": "いっそう",
+  "meaning": "even more",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_7",
+  "word": "やや",
+  "reading": "やや",
+  "meaning": "slightly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_8",
+  "word": "わずか",
+  "reading": "わずか",
+  "meaning": "only, merely",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_4_9",
+  "word": "ほぼ",
+  "reading": "ほぼ",
+  "meaning": "approximately, nearly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:4",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_0",
+  "word": "おそらく",
+  "reading": "おそらく",
+  "meaning": "probably (formal)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_1",
+  "word": "たぶん",
+  "reading": "たぶん",
+  "meaning": "probably",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_2",
+  "word": "もしかしたら",
+  "reading": "もしかしたら",
+  "meaning": "perhaps, maybe",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_3",
+  "word": "必ずしも",
+  "reading": "かならずしも",
+  "meaning": "not necessarily (+ neg)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_4",
+  "word": "決して",
+  "reading": "けっして",
+  "meaning": "never (+ neg)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_5",
+  "word": "まったく",
+  "reading": "まったく",
+  "meaning": "not at all (+ neg)",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_6",
+  "word": "ほとんど",
+  "reading": "ほとんど",
+  "meaning": "almost, mostly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_7",
+  "word": "案外",
+  "reading": "あんがい",
+  "meaning": "unexpectedly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_5_8",
+  "word": "意外と",
+  "reading": "いがいと",
+  "meaning": "surprisingly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:5",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_0",
+  "word": "いずれ",
+  "reading": "いずれ",
+  "meaning": "eventually, either way",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_1",
+  "word": "やがて",
+  "reading": "やがて",
+  "meaning": "soon, before long",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_2",
+  "word": "すでに",
+  "reading": "すでに",
+  "meaning": "already",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_3",
+  "word": "まもなく",
+  "reading": "まもなく",
+  "meaning": "soon, shortly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_4",
+  "word": "かつて",
+  "reading": "かつて",
+  "meaning": "once, formerly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_5",
+  "word": "ようやく",
+  "reading": "ようやく",
+  "meaning": "finally, at last",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_6",
+  "word": "ついに",
+  "reading": "ついに",
+  "meaning": "finally",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_7",
+  "word": "突然",
+  "reading": "とつぜん",
+  "meaning": "suddenly",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_8",
+  "word": "次第に",
+  "reading": "しだいに",
+  "meaning": "gradually",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "n_6_9",
+  "word": "徐々に",
+  "reading": "じょじょに",
+  "meaning": "gradually",
+  "kind": "connector",
+  "jlpt": 2,
+  "tags": [
+   "connector:6",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_0",
+  "word": "不可能",
+  "reading": "ふかのう",
+  "meaning": "impossible",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_1",
+  "word": "不安",
+  "reading": "ふあん",
+  "meaning": "anxiety, uneasiness",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_2",
+  "word": "不足",
+  "reading": "ふそく",
+  "meaning": "insufficient",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_3",
+  "word": "不満",
+  "reading": "ふまん",
+  "meaning": "dissatisfaction",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_4",
+  "word": "不利",
+  "reading": "ふり",
+  "meaning": "disadvantage",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_5",
+  "word": "不正",
+  "reading": "ふせい",
+  "meaning": "injustice, fraud",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_6",
+  "word": "不思議",
+  "reading": "ふしぎ",
+  "meaning": "strange, mysterious",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_7",
+  "word": "無関係",
+  "reading": "むかんけい",
+  "meaning": "unrelated",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_8",
+  "word": "無料",
+  "reading": "むりょう",
+  "meaning": "free of charge",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_9",
+  "word": "無視",
+  "reading": "むし",
+  "meaning": "ignore",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_10",
+  "word": "無駄",
+  "reading": "むだ",
+  "meaning": "waste, pointless",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_11",
+  "word": "無事",
+  "reading": "ぶじ",
+  "meaning": "safe, without incident",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_12",
+  "word": "非常識",
+  "reading": "ひじょうしき",
+  "meaning": "lacking common sense",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_13",
+  "word": "非公式",
+  "reading": "ひこうしき",
+  "meaning": "unofficial",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_14",
+  "word": "未来",
+  "reading": "みらい",
+  "meaning": "future",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_15",
+  "word": "未定",
+  "reading": "みてい",
+  "meaning": "undecided",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_0_16",
+  "word": "未解決",
+  "reading": "みかいけつ",
+  "meaning": "unresolved",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:0",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_0",
+  "word": "国際化",
+  "reading": "こくさいか",
+  "meaning": "internationalization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_1",
+  "word": "情報化",
+  "reading": "じょうほうか",
+  "meaning": "informatization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_2",
+  "word": "民主化",
+  "reading": "みんしゅか",
+  "meaning": "democratization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_3",
+  "word": "活性化",
+  "reading": "かっせいか",
+  "meaning": "activation, revitalization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_4",
+  "word": "合理化",
+  "reading": "ごうりか",
+  "meaning": "rationalization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_5",
+  "word": "近代化",
+  "reading": "きんだいか",
+  "meaning": "modernization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_6",
+  "word": "機械化",
+  "reading": "きかいか",
+  "meaning": "mechanization",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_7",
+  "word": "自動化",
+  "reading": "じどうか",
+  "meaning": "automation",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_8",
+  "word": "可能性",
+  "reading": "かのうせい",
+  "meaning": "possibility",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_9",
+  "word": "重要性",
+  "reading": "じゅうようせい",
+  "meaning": "importance",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_10",
+  "word": "必要性",
+  "reading": "ひつようせい",
+  "meaning": "necessity",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_11",
+  "word": "危険性",
+  "reading": "きけんせい",
+  "meaning": "danger, risk",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_12",
+  "word": "信頼性",
+  "reading": "しんらいせい",
+  "meaning": "reliability",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_13",
+  "word": "関係性",
+  "reading": "かんけいせい",
+  "meaning": "relationality",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_14",
+  "word": "経済的",
+  "reading": "けいざいてき",
+  "meaning": "economic(al)",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_15",
+  "word": "社会的",
+  "reading": "しゃかいてき",
+  "meaning": "social",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_16",
+  "word": "具体的",
+  "reading": "ぐたいてき",
+  "meaning": "concrete",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_17",
+  "word": "一般的",
+  "reading": "いっぱんてき",
+  "meaning": "general, typical",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_18",
+  "word": "積極的",
+  "reading": "せっきょくてき",
+  "meaning": "proactive",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_19",
+  "word": "消極的",
+  "reading": "しょうきょくてき",
+  "meaning": "passive",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_20",
+  "word": "効果的",
+  "reading": "こうかてき",
+  "meaning": "effective",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_21",
+  "word": "客観的",
+  "reading": "きゃっかんてき",
+  "meaning": "objective",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_1_22",
+  "word": "主観的",
+  "reading": "しゅかんてき",
+  "meaning": "subjective",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:1",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_0",
+  "word": "研究者",
+  "reading": "けんきゅうしゃ",
+  "meaning": "researcher",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_1",
+  "word": "記者",
+  "reading": "きしゃ",
+  "meaning": "journalist, reporter",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_2",
+  "word": "著者",
+  "reading": "ちょしゃ",
+  "meaning": "author",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_3",
+  "word": "読者",
+  "reading": "どくしゃ",
+  "meaning": "reader",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_4",
+  "word": "学者",
+  "reading": "がくしゃ",
+  "meaning": "scholar",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_5",
+  "word": "筆者",
+  "reading": "ひっしゃ",
+  "meaning": "writer (of this text)",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_6",
+  "word": "専門家",
+  "reading": "せんもんか",
+  "meaning": "expert, specialist",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_7",
+  "word": "政治家",
+  "reading": "せいじか",
+  "meaning": "politician",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_8",
+  "word": "作家",
+  "reading": "さっか",
+  "meaning": "writer, novelist",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_9",
+  "word": "会社員",
+  "reading": "かいしゃいん",
+  "meaning": "company employee",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_10",
+  "word": "公務員",
+  "reading": "こうむいん",
+  "meaning": "civil servant",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_11",
+  "word": "店員",
+  "reading": "てんいん",
+  "meaning": "store clerk",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "p_2_12",
+  "word": "弁護士",
+  "reading": "べんごし",
+  "meaning": "lawyer",
+  "kind": "affix",
+  "jlpt": 2,
+  "tags": [
+   "affix:2",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": []
+ },
+ {
+  "id": "c0",
+  "word": "取り組む",
+  "reading": "とりくむ",
+  "meaning": "tackle, work on seriously",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "環境[かんきょう]問題[もんだい]に真剣[しんけん]に取[と]り組[く]んでいる。",
+    "en": "They are seriously tackling environmental problems."
+   }
+  ]
+ },
+ {
+  "id": "c1",
+  "word": "取り扱う",
+  "reading": "とりあつかう",
+  "meaning": "handle, deal in",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "この店[みせ]ではアジア食品[しょくひん]を取[と]り扱[あつか]っている。",
+    "en": "This store deals in Asian foods."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "word": "取り入れる",
+  "reading": "とりいれる",
+  "meaning": "adopt, incorporate",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "新[あたら]しい技術[ぎじゅつ]を授業[じゅぎょう]に取[と]り入[い]れた。",
+    "en": "We incorporated new technology into class."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "word": "取り上げる",
+  "reading": "とりあげる",
+  "meaning": "take up (a topic), pick up",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "新聞[しんぶん]がこの事件[じけん]を取[と]り上[あ]げた。",
+    "en": "The newspaper picked up this incident."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "word": "打ち消す",
+  "reading": "うちけす",
+  "meaning": "deny, negate",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "彼[かれ]は噂[うわさ]をはっきりと打[う]ち消[け]した。",
+    "en": "He clearly denied the rumor."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "word": "立ち上げる",
+  "reading": "たちあげる",
+  "meaning": "launch, start up",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "友人[ゆうじん]と新[あたら]しい会社[かいしゃ]を立[た]ち上[あ]げた。",
+    "en": "I launched a new company with a friend."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "word": "立ち止まる",
+  "reading": "たちどまる",
+  "meaning": "stop walking, pause",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "彼女[かのじょ]は急[きゅう]に立[た]ち止[ど]まって振[ふ]り返[かえ]った。",
+    "en": "She suddenly stopped and turned around."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "word": "引き受ける",
+  "reading": "ひきうける",
+  "meaning": "accept, take on a duty",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "その難[むずか]しい仕事[しごと]を引[ひ]き受[う]けた。",
+    "en": "I took on that difficult job."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "word": "引き起こす",
+  "reading": "ひきおこす",
+  "meaning": "cause, bring about",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "不注意[ふちゅうい]が事故[じこ]を引[ひ]き起[お]こした。",
+    "en": "Carelessness caused the accident."
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "word": "受け入れる",
+  "reading": "うけいれる",
+  "meaning": "accept (a proposal, person)",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "彼[かれ]の提案[ていあん]を受[う]け入[い]れることにした。",
+    "en": "I decided to accept his proposal."
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "word": "受け取る",
+  "reading": "うけとる",
+  "meaning": "receive, interpret",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "冗談[じょうだん]を本気[ほんき]と受[う]け取[と]られた。",
+    "en": "My joke was taken seriously."
+   }
+  ]
+ },
+ {
+  "id": "c11",
+  "word": "申し込む",
+  "reading": "もうしこむ",
+  "meaning": "apply for, sign up",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "オンラインで試験[しけん]に申[もう]し込[こ]んだ。",
+    "en": "I applied for the exam online."
+   }
+  ]
+ },
+ {
+  "id": "c12",
+  "word": "思い込む",
+  "reading": "おもいこむ",
+  "meaning": "be convinced (often wrongly)",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "彼[かれ]は自分[じぶん]が正[ただ]しいと思[おも]い込[こ]んでいる。",
+    "en": "He's convinced he's right."
+   }
+  ]
+ },
+ {
+  "id": "c13",
+  "word": "飛び込む",
+  "reading": "とびこむ",
+  "meaning": "jump in, dive into",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "新[あたら]しい分野[ぶんや]に飛[と]び込[こ]む勇気[ゆうき]がある。",
+    "en": "He has the courage to dive into a new field."
+   }
+  ]
+ },
+ {
+  "id": "c14",
+  "word": "追い込む",
+  "reading": "おいこむ",
+  "meaning": "corner, push into",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "締[し]め切[き]りに追[お]い込[こ]まれている。",
+    "en": "I'm being pressed by the deadline."
+   }
+  ]
+ },
+ {
+  "id": "c15",
+  "word": "見直す",
+  "reading": "みなおす",
+  "meaning": "reconsider, re-evaluate",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "計画[けいかく]を一[いち]から見直[みなお]す必要[ひつよう]がある。",
+    "en": "We need to review the plan from scratch."
+   }
+  ]
+ },
+ {
+  "id": "c16",
+  "word": "見落とす",
+  "reading": "みおとす",
+  "meaning": "overlook, miss",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "重要[じゅうよう]な点[てん]を見落[みお]としていた。",
+    "en": "I had overlooked an important point."
+   }
+  ]
+ },
+ {
+  "id": "c17",
+  "word": "言い出す",
+  "reading": "いいだす",
+  "meaning": "bring up, be first to say",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "誰[だれ]がそれを最初[さいしょ]に言[い]い出[だ]したのか。",
+    "en": "Who was the first to bring it up?"
+   }
+  ]
+ },
+ {
+  "id": "c18",
+  "word": "言い切る",
+  "reading": "いいきる",
+  "meaning": "assert definitively",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "彼[かれ]は絶対[ぜったい]に大丈夫[だいじょうぶ]だと言[い]い切[き]った。",
+    "en": "He asserted it would definitely be fine."
+   }
+  ]
+ },
+ {
+  "id": "c19",
+  "word": "出来上がる",
+  "reading": "できあがる",
+  "meaning": "be completed, be ready",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "ようやく報告書[ほうこくしょ]が出来上[できあ]がった。",
+    "en": "The report is finally complete."
+   }
+  ]
+ },
+ {
+  "id": "c20",
+  "word": "落ち着く",
+  "reading": "おちつく",
+  "meaning": "calm down, settle",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "深呼吸[しんこきゅう]をして落[お]ち着[つ]いてください。",
+    "en": "Take a deep breath and calm down."
+   }
+  ]
+ },
+ {
+  "id": "c21",
+  "word": "気付く",
+  "reading": "きづく",
+  "meaning": "notice, realize",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "自分[じぶん]の間違[まちが]いにすぐ気付[きづ]いた。",
+    "en": "I quickly realized my mistake."
+   }
+  ]
+ },
+ {
+  "id": "c22",
+  "word": "近づく",
+  "reading": "ちかづく",
+  "meaning": "approach, get close",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "大型[おおがた]の台風[たいふう]が近[ちか]づいている。",
+    "en": "A large typhoon is approaching."
+   }
+  ]
+ },
+ {
+  "id": "c23",
+  "word": "振り返る",
+  "reading": "ふりかえる",
+  "meaning": "look back, reflect on",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "今年[ことし]一年[いちねん]を振[ふ]り返[かえ]ると感慨[かんがい]深[ぶか]い。",
+    "en": "Looking back on this year, I feel deeply moved."
+   }
+  ]
+ },
+ {
+  "id": "c24",
+  "word": "乗り越える",
+  "reading": "のりこえる",
+  "meaning": "overcome, get past",
+  "kind": "compound",
+  "jlpt": 2,
+  "tags": [
+   "compound",
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "examples": [
+   {
+    "jp": "多[おお]くの困難[こんなん]を乗[の]り越[こ]えてきた。",
+    "en": "I have overcome many difficulties."
+   }
+  ]
+ }
+]

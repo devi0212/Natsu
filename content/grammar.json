@@ -1,0 +1,791 @@
+[
+ {
+  "id": "g0",
+  "pattern": "～ものの",
+  "meaning": "although, but",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "勉強[べんきょう]したものの、合格[ごうかく]できなかった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g1",
+  "pattern": "～とはいえ",
+  "meaning": "even though, having said that",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "春[はる]とはいえ、まだ寒[さむ]い。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g2",
+  "pattern": "～にもかかわらず",
+  "meaning": "despite, in spite of",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "雨[あめ]にもかかわらず出[で]かけた。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g3",
+  "pattern": "～からといって",
+  "meaning": "just because… doesn't mean",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "高[たか]いからといって良[よ]いとは限[かぎ]らない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g4",
+  "pattern": "～ながら(も)",
+  "meaning": "although, while",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "知[し]っていながら教[おし]えてくれなかった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g5",
+  "pattern": "～つつ(も)",
+  "meaning": "while, although (formal)",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "悪[わる]いと知[し]りつつ、やってしまった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g6",
+  "pattern": "～くせに",
+  "meaning": "even though (criticism)",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "知[し]らないくせに偉[えら]そうだ。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g7",
+  "pattern": "～にひきかえ",
+  "meaning": "in contrast to (subjective)",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "兄[あに]にひきかえ、弟[おとうと]は明[あか]るい。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g8",
+  "pattern": "～に対して",
+  "meaning": "in contrast, regarding",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "兄[あに]に対[たい]して、弟[おとうと]はおとなしい。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g9",
+  "pattern": "～にしては",
+  "meaning": "for, considering (it is)",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "新人[しんじん]にしては上手[じょうず]だ。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g10",
+  "pattern": "～わりに(は)",
+  "meaning": "considering, despite",
+  "group": "逆接・譲歩 Contrast",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "値段[ねだん]のわりにおいしい。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g11",
+  "pattern": "～ばかりか",
+  "meaning": "not only… but also",
+  "group": "追加・包含 Addition",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "彼[かれ]は英語[えいご]ばかりか中国語[ちゅうごくご]も話[はな]せる。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g12",
+  "pattern": "～だけでなく",
+  "meaning": "not only… but also",
+  "group": "追加・包含 Addition",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "見[み]るだけでなく聞[き]いてください。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g13",
+  "pattern": "～のみならず",
+  "meaning": "not only (formal)",
+  "group": "追加・包含 Addition",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "学生[がくせい]のみならず教師[きょうし]も参加[さんか]した。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g14",
+  "pattern": "～うえに",
+  "meaning": "in addition to, on top of",
+  "group": "追加・包含 Addition",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "安[やす]いうえにおいしい。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g15",
+  "pattern": "～ばかりに",
+  "meaning": "just because (negative result)",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "言[い]わなかったばかりに誤解[ごかい]された。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g16",
+  "pattern": "～だけに",
+  "meaning": "precisely because",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "プロだけに、技術[ぎじゅつ]が違[ちが]う。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g17",
+  "pattern": "～からこそ",
+  "meaning": "precisely because",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "君[きみ]だからこそ頼[たの]んでいる。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g18",
+  "pattern": "～おかげで",
+  "meaning": "thanks to (positive)",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "先生[せんせい]のおかげで合格[ごうかく]した。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g19",
+  "pattern": "～せいで",
+  "meaning": "because of (negative)",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "雨[あめ]のせいで遅[おく]れた。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g20",
+  "pattern": "～あまり",
+  "meaning": "too much, out of (emotion)",
+  "group": "原因・結果 Cause",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "心配[しんぱい]のあまり眠[ねむ]れなかった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g21",
+  "pattern": "～ほど",
+  "meaning": "to the extent that",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "泣[な]くほど嬉[うれ]しかった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g22",
+  "pattern": "～くらい／ぐらい",
+  "meaning": "to the extent of (lighter)",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "歩[ある]けないくらい疲[つか]れた。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g23",
+  "pattern": "～さえ",
+  "meaning": "even, if only",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "子供[こども]さえ知[し]っている。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g24",
+  "pattern": "～すら",
+  "meaning": "even (formal, emphatic)",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "名前[なまえ]すら覚[おぼ]えていない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g25",
+  "pattern": "～こそ",
+  "meaning": "precisely, for sure",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "今度[こんど]こそ合格[ごうかく]する。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g26",
+  "pattern": "～だらけ",
+  "meaning": "covered with (negative)",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "間違[まちが]いだらけの文章[ぶんしょう]。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g27",
+  "pattern": "～まみれ",
+  "meaning": "covered in (physical)",
+  "group": "程度 Extent",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "泥[どろ]まみれになった。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "match": [
+   [
+    {
+     "suffix": "まみれ"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "g28",
+  "pattern": "～かぎり(は)",
+  "meaning": "as long as, as far as",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "知[し]っているかぎりお答[こた]えします。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g29",
+  "pattern": "～うえで",
+  "meaning": "upon doing, after",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "確認[かくにん]したうえで返事[へんじ]します。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g30",
+  "pattern": "～うえは",
+  "meaning": "now that, since",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "決[き]めたうえはやり遂[と]げる。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g31",
+  "pattern": "～かねる",
+  "meaning": "cannot (politely)",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "お答[こた]えしかねます。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g32",
+  "pattern": "～かねない",
+  "meaning": "might (negative possibility)",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "事故[じこ]になりかねない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g33",
+  "pattern": "～ずにはいられない",
+  "meaning": "cannot help but",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "笑[わら]わずにはいられない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g34",
+  "pattern": "～ことになっている",
+  "meaning": "it is arranged that",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "9時[じ]に集[あつ]まることになっている。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g35",
+  "pattern": "～ことはない",
+  "meaning": "no need to",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "心配[しんぱい]することはない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g36",
+  "pattern": "～わけにはいかない",
+  "meaning": "cannot (social/moral)",
+  "group": "限定・必要 Limitation",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "休[やす]むわけにはいかない。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g37",
+  "pattern": "～にあたって／にあたり",
+  "meaning": "on the occasion of",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "卒業[そつぎょう]にあたって、一言[ひとこと]お礼[れい]を。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g38",
+  "pattern": "～について",
+  "meaning": "regarding, about",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "環境[かんきょう]問題[もんだい]について話[はな]す。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g39",
+  "pattern": "～にかんして",
+  "meaning": "regarding (formal)",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "事件[じけん]に関[かん]して報道[ほうどう]された。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g40",
+  "pattern": "～にかけて",
+  "meaning": "over (period), extending to",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "夏[なつ]から秋[あき]にかけて咲[さ]く。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g41",
+  "pattern": "～にわたって",
+  "meaning": "over (range, duration)",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "10年[ねん]にわたって研究[けんきゅう]した。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g42",
+  "pattern": "～を通じて／を通して",
+  "meaning": "throughout, via",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "一年[いちねん]を通[つう]じて温[あたた]かい。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g43",
+  "pattern": "～をもとに",
+  "meaning": "based on",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "事実[じじつ]をもとに書[か]いた。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g44",
+  "pattern": "～を中心に",
+  "meaning": "centered on",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "東京[とうきょう]を中心[ちゅうしん]に活動[かつどう]する。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "g45",
+  "pattern": "～において",
+  "meaning": "in, at (formal)",
+  "group": "話題・範囲 Topic",
+  "jlpt": 2,
+  "examples": [
+   {
+    "jp": "会議[かいぎ]において発表[はっぴょう]する。",
+    "en": ""
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ }
+]

@@ -1,0 +1,2812 @@
+[
+ {
+  "id": "k0",
+  "char": "政",
+  "on": [
+   "セイ"
+  ],
+  "kun": [
+   "まつりごと"
+  ],
+  "meaning": "government",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "政治",
+   "reading": "せいじ",
+   "meaning": "politics",
+   "wordId": "v_society_2"
+  },
+  "examples": [
+   {
+    "jp": "政治[せいじ]に関心[かんしん]を持[も]つ若者[わかもの]が増[ふ]えてきた。",
+    "en": "More young people are taking an interest in politics."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k1",
+  "char": "治",
+  "on": [
+   "ジ",
+   "チ"
+  ],
+  "kun": [
+   "おさ(める)"
+  ],
+  "meaning": "govern, cure",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "政治",
+   "reading": "せいじ",
+   "meaning": "politics",
+   "wordId": "v_society_2"
+  },
+  "examples": [
+   {
+    "jp": "政治[せいじ]に関心[かんしん]を持[も]つ若者[わかもの]が増[ふ]えてきた。",
+    "en": "More young people are taking an interest in politics."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k2",
+  "char": "党",
+  "on": [
+   "トウ"
+  ],
+  "kun": [],
+  "meaning": "party (political)",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "政党",
+   "reading": "せいとう",
+   "meaning": "political party",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "新[あたら]しい政党[せいとう]が選挙[せんきょ]で勝[か]った。",
+    "en": "A new political party won the election."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k3",
+  "char": "民",
+  "on": [
+   "ミン"
+  ],
+  "kun": [
+   "たみ"
+  ],
+  "meaning": "people, nation",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "国民",
+   "reading": "こくみん",
+   "meaning": "citizens",
+   "wordId": "v_society_4"
+  },
+  "examples": [
+   {
+    "jp": "国民[こくみん]の多[おお]くがその政策[せいさく]に反対[はんたい]した。",
+    "en": "Many citizens opposed the policy."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k4",
+  "char": "税",
+  "on": [
+   "ゼイ"
+  ],
+  "kun": [],
+  "meaning": "tax",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "税金",
+   "reading": "ぜいきん",
+   "meaning": "tax",
+   "wordId": "v_society_11"
+  },
+  "examples": [
+   {
+    "jp": "私[わたし]たちは毎年[まいとし]税金[ぜいきん]を払[はら]っている。",
+    "en": "We pay taxes every year."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k5",
+  "char": "費",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "つい(やす)"
+  ],
+  "meaning": "expense",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "費用",
+   "reading": "ひよう",
+   "meaning": "cost, expense",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "引[ひ]っ越[こ]しには思[おも]ったより費用[ひよう]がかかった。",
+    "en": "Moving cost more than I expected."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k6",
+  "char": "価",
+  "on": [
+   "カ"
+  ],
+  "kun": [
+   "あたい"
+  ],
+  "meaning": "value, price",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "価値",
+   "reading": "かち",
+   "meaning": "value",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "この古[ふる]い絵[え]には高[たか]い価値[かち]がある。",
+    "en": "This old painting has high value."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k7",
+  "char": "富",
+  "on": [
+   "フ"
+  ],
+  "kun": [
+   "と(む)"
+  ],
+  "meaning": "wealth",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "豊富",
+   "reading": "ほうふ",
+   "meaning": "abundant",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は経験[けいけん]が豊富[ほうふ]だ。",
+    "en": "He has abundant experience."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k8",
+  "char": "貧",
+  "on": [
+   "ヒン"
+  ],
+  "kun": [
+   "まず(しい)"
+  ],
+  "meaning": "poor",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "貧困",
+   "reading": "ひんこん",
+   "meaning": "poverty",
+   "wordId": "v_society_20"
+  },
+  "examples": [
+   {
+    "jp": "世界[せかい]には貧困[ひんこん]に苦[くる]しむ人[ひと]が多[おお]い。",
+    "en": "Many people in the world suffer from poverty."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k9",
+  "char": "収",
+  "on": [
+   "シュウ"
+  ],
+  "kun": [
+   "おさ(める)"
+  ],
+  "meaning": "income, gather",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "収入",
+   "reading": "しゅうにゅう",
+   "meaning": "income",
+   "wordId": "v_society_18"
+  },
+  "examples": [
+   {
+    "jp": "収入[しゅうにゅう]の一部[いちぶ]を毎月[まいつき]貯金[ちょきん]している。",
+    "en": "I save part of my income every month."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k10",
+  "char": "益",
+  "on": [
+   "エキ"
+  ],
+  "kun": [],
+  "meaning": "benefit, profit",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "利益",
+   "reading": "りえき",
+   "meaning": "profit",
+   "wordId": "v_work_24"
+  },
+  "examples": [
+   {
+    "jp": "会社[かいしゃ]の利益[りえき]が大幅[おおはば]に増[ふ]えた。",
+    "en": "The company's profit rose sharply."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k11",
+  "char": "損",
+  "on": [
+   "ソン"
+  ],
+  "kun": [
+   "そこ(なう)"
+  ],
+  "meaning": "loss",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "損失",
+   "reading": "そんしつ",
+   "meaning": "loss",
+   "wordId": "v_work_25"
+  },
+  "examples": [
+   {
+    "jp": "台風[たいふう]で農家[のうか]は大[おお]きな損失[そんしつ]を受[う]けた。",
+    "en": "Farmers suffered great losses from the typhoon."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k12",
+  "char": "増",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [
+   "ふ(える)"
+  ],
+  "meaning": "increase",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "増加",
+   "reading": "ぞうか",
+   "meaning": "increase",
+   "wordId": "v_change_9"
+  },
+  "examples": [
+   {
+    "jp": "観光客[かんこうきゃく]の増加[ぞうか]が続[つづ]いている。",
+    "en": "The number of tourists keeps increasing."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k13",
+  "char": "減",
+  "on": [
+   "ゲン"
+  ],
+  "kun": [
+   "へ(る)"
+  ],
+  "meaning": "decrease",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "減少",
+   "reading": "げんしょう",
+   "meaning": "decrease",
+   "wordId": "v_change_8"
+  },
+  "examples": [
+   {
+    "jp": "子供[こども]の数[かず]が年々[ねんねん]減少[げんしょう]している。",
+    "en": "The number of children decreases year by year."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k14",
+  "char": "差",
+  "on": [
+   "サ"
+  ],
+  "kun": [
+   "さ(す)"
+  ],
+  "meaning": "difference",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "格差",
+   "reading": "かくさ",
+   "meaning": "disparity",
+   "wordId": "v_society_21"
+  },
+  "examples": [
+   {
+    "jp": "都市[とし]と地方[ちほう]の格差[かくさ]が問題[もんだい]になっている。",
+    "en": "The urban-rural gap has become a problem."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k15",
+  "char": "境",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "さかい"
+  ],
+  "meaning": "boundary",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "環境",
+   "reading": "かんきょう",
+   "meaning": "environment",
+   "wordId": "v_environment_0"
+  },
+  "examples": [
+   {
+    "jp": "私[わたし]たちは自然[しぜん]環境[かんきょう]を守[まも]る必要[ひつよう]がある。",
+    "en": "We need to protect the natural environment."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k16",
+  "char": "球",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "たま"
+  ],
+  "meaning": "sphere, ball",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "地球",
+   "reading": "ちきゅう",
+   "meaning": "earth",
+   "wordId": "v_environment_3"
+  },
+  "examples": [
+   {
+    "jp": "地球[ちきゅう]の温暖化[おんだんか]が年々[ねんねん]進[すす]んでいる。",
+    "en": "Global warming advances year by year."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k17",
+  "char": "資",
+  "on": [
+   "シ"
+  ],
+  "kun": [],
+  "meaning": "resources, capital",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "資源",
+   "reading": "しげん",
+   "meaning": "resources",
+   "wordId": "v_environment_7"
+  },
+  "examples": [
+   {
+    "jp": "限[かぎ]りある資源[しげん]を大切[たいせつ]に使[つか]おう。",
+    "en": "Let's use our limited resources carefully."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k18",
+  "char": "源",
+  "on": [
+   "ゲン"
+  ],
+  "kun": [
+   "みなもと"
+  ],
+  "meaning": "source, origin",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "資源",
+   "reading": "しげん",
+   "meaning": "resources",
+   "wordId": "v_environment_7"
+  },
+  "examples": [
+   {
+    "jp": "限[かぎ]りある資源[しげん]を大切[たいせつ]に使[つか]おう。",
+    "en": "Let's use our limited resources carefully."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k19",
+  "char": "護",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [],
+  "meaning": "protect",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "保護",
+   "reading": "ほご",
+   "meaning": "protection",
+   "wordId": "v_environment_12"
+  },
+  "examples": [
+   {
+    "jp": "この地域[ちいき]では野生[やせい]動物[どうぶつ]を保護[ほご]している。",
+    "en": "This area protects wild animals."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k20",
+  "char": "災",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "わざわ(い)"
+  ],
+  "meaning": "disaster",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "災害",
+   "reading": "さいがい",
+   "meaning": "disaster",
+   "wordId": "v_environment_15"
+  },
+  "examples": [
+   {
+    "jp": "地震[じしん]などの災害[さいがい]に日頃[ひごろ]から備[そな]える。",
+    "en": "Prepare in advance for disasters like earthquakes."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k21",
+  "char": "害",
+  "on": [
+   "ガイ"
+  ],
+  "kun": [],
+  "meaning": "harm",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "被害",
+   "reading": "ひがい",
+   "meaning": "damage",
+   "wordId": "v_environment_16"
+  },
+  "examples": [
+   {
+    "jp": "大雨[おおあめ]で町[まち]は大[おお]きな被害[ひがい]を受[う]けた。",
+    "en": "The town suffered great damage from heavy rain."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k22",
+  "char": "被",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "こうむ(る)"
+  ],
+  "meaning": "suffer, incur",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "被害",
+   "reading": "ひがい",
+   "meaning": "damage",
+   "wordId": "v_environment_16"
+  },
+  "examples": [
+   {
+    "jp": "大雨[おおあめ]で町[まち]は大[おお]きな被害[ひがい]を受[う]けた。",
+    "en": "The town suffered great damage from heavy rain."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k23",
+  "char": "響",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [
+   "ひび(く)"
+  ],
+  "meaning": "echo, affect",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "影響",
+   "reading": "えいきょう",
+   "meaning": "influence",
+   "wordId": "v_environment_17"
+  },
+  "examples": [
+   {
+    "jp": "天気[てんき]は人[ひと]の気分[きぶん]に影響[えいきょう]を与[あた]える。",
+    "en": "Weather affects people's moods."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k24",
+  "char": "善",
+  "on": [
+   "ゼン"
+  ],
+  "kun": [
+   "よ(い)"
+  ],
+  "meaning": "good, virtue",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "改善",
+   "reading": "かいぜん",
+   "meaning": "improvement",
+   "wordId": "v_environment_19"
+  },
+  "examples": [
+   {
+    "jp": "生活[せいかつ]の質[しつ]を改善[かいぜん]したいと思[おも]っている。",
+    "en": "I want to improve my quality of life."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k25",
+  "char": "策",
+  "on": [
+   "サク"
+  ],
+  "kun": [],
+  "meaning": "plan, scheme",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "対策",
+   "reading": "たいさく",
+   "meaning": "countermeasure",
+   "wordId": "v_environment_18"
+  },
+  "examples": [
+   {
+    "jp": "政府[せいふ]は新[あたら]しい対策[たいさく]を発表[はっぴょう]した。",
+    "en": "The government announced new countermeasures."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k26",
+  "char": "究",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "きわ(める)"
+  ],
+  "meaning": "investigate",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "研究",
+   "reading": "けんきゅう",
+   "meaning": "research",
+   "wordId": "v_education_2"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は長年[ながねん]、癌[がん]の研究[けんきゅう]をしている。",
+    "en": "He has researched cancer for many years."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k27",
+  "char": "査",
+  "on": [
+   "サ"
+  ],
+  "kun": [],
+  "meaning": "investigate",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "調査",
+   "reading": "ちょうさ",
+   "meaning": "survey",
+   "wordId": "v_education_3"
+  },
+  "examples": [
+   {
+    "jp": "会社[かいしゃ]はアンケート調査[ちょうさ]を行[おこな]った。",
+    "en": "The company conducted a questionnaire survey."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k28",
+  "char": "験",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "meaning": "verify, test",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "試験",
+   "reading": "しけん",
+   "meaning": "exam",
+   "wordId": "v_education_21"
+  },
+  "examples": [
+   {
+    "jp": "来週[らいしゅう]、大切[たいせつ]な試験[しけん]がある。",
+    "en": "I have an important exam next week."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k29",
+  "char": "論",
+  "on": [
+   "ロン"
+  ],
+  "kun": [],
+  "meaning": "argument, theory",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "理論",
+   "reading": "りろん",
+   "meaning": "theory",
+   "wordId": "v_education_8"
+  },
+  "examples": [
+   {
+    "jp": "その理論[りろん]はまだ十分[じゅうぶん]に証明[しょうめい]されていない。",
+    "en": "That theory has not been fully proven yet."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k30",
+  "char": "証",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "あかし"
+  ],
+  "meaning": "proof",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "証明",
+   "reading": "しょうめい",
+   "meaning": "proof",
+   "wordId": "v_education_10"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]はついに自分[じぶん]の無実[むじつ]を証明[しょうめい]した。",
+    "en": "He finally proved his innocence."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k31",
+  "char": "識",
+  "on": [
+   "シキ"
+  ],
+  "kun": [],
+  "meaning": "discern, know",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "知識",
+   "reading": "ちしき",
+   "meaning": "knowledge",
+   "wordId": "v_education_16"
+  },
+  "examples": [
+   {
+    "jp": "この仕事[しごと]には専門[せんもん]的[てき]な知識[ちしき]が必要[ひつよう]だ。",
+    "en": "This job requires specialized knowledge."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k32",
+  "char": "評",
+  "on": [
+   "ヒョウ"
+  ],
+  "kun": [],
+  "meaning": "evaluate, criticize",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "評価",
+   "reading": "ひょうか",
+   "meaning": "evaluation",
+   "wordId": "v_education_20"
+  },
+  "examples": [
+   {
+    "jp": "上司[じょうし]は彼[かれ]の仕事[しごと]を高[たか]く評価[ひょうか]した。",
+    "en": "The boss rated his work highly."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k33",
+  "char": "析",
+  "on": [
+   "セキ"
+  ],
+  "kun": [],
+  "meaning": "analyze, divide",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "分析",
+   "reading": "ぶんせき",
+   "meaning": "analysis",
+   "wordId": "v_education_5"
+  },
+  "examples": [
+   {
+    "jp": "集[あつ]めたデータを詳[くわ]しく分析[ぶんせき]する。",
+    "en": "Analyze the collected data in detail."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k34",
+  "char": "察",
+  "on": [
+   "サツ"
+  ],
+  "kun": [],
+  "meaning": "observe, guess",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "観察",
+   "reading": "かんさつ",
+   "meaning": "observation",
+   "wordId": "v_education_25"
+  },
+  "examples": [
+   {
+    "jp": "研究者[けんきゅうしゃ]は鳥[とり]の行動[こうどう]を観察[かんさつ]した。",
+    "en": "The researcher observed the birds' behavior."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k35",
+  "char": "観",
+  "on": [
+   "カン"
+  ],
+  "kun": [
+   "み(る)"
+  ],
+  "meaning": "view, outlook",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "観点",
+   "reading": "かんてん",
+   "meaning": "viewpoint",
+   "wordId": "v_education_26"
+  },
+  "examples": [
+   {
+    "jp": "別[べつ]の観点[かんてん]から考[かんが]えてみよう。",
+    "en": "Let's think about it from a different viewpoint."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k36",
+  "char": "技",
+  "on": [
+   "ギ"
+  ],
+  "kun": [
+   "わざ"
+  ],
+  "meaning": "skill",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "技術",
+   "reading": "ぎじゅつ",
+   "meaning": "technology",
+   "wordId": "v_education_18"
+  },
+  "examples": [
+   {
+    "jp": "日本[にほん]は高[たか]い技術[ぎじゅつ]を持[も]っている。",
+    "en": "Japan has advanced technology."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k37",
+  "char": "術",
+  "on": [
+   "ジュツ"
+  ],
+  "kun": [
+   "すべ"
+  ],
+  "meaning": "technique, art",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "技術",
+   "reading": "ぎじゅつ",
+   "meaning": "technology",
+   "wordId": "v_education_18"
+  },
+  "examples": [
+   {
+    "jp": "日本[にほん]は高[たか]い技術[ぎじゅつ]を持[も]っている。",
+    "en": "Japan has advanced technology."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k38",
+  "char": "能",
+  "on": [
+   "ノウ"
+  ],
+  "kun": [],
+  "meaning": "ability",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "能力",
+   "reading": "のうりょく",
+   "meaning": "ability",
+   "wordId": "v_education_17"
+  },
+  "examples": [
+   {
+    "jp": "彼女[かのじょ]には人[ひと]をまとめる能力[のうりょく]がある。",
+    "en": "She has the ability to bring people together."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k39",
+  "char": "格",
+  "on": [
+   "カク"
+  ],
+  "kun": [],
+  "meaning": "status, rank",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "資格",
+   "reading": "しかく",
+   "meaning": "qualification",
+   "wordId": "v_education_22"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は看護[かんご]師[し]の資格[しかく]を取[と]った。",
+    "en": "He obtained a nursing qualification."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k40",
+  "char": "企",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "くわだ(てる)"
+  ],
+  "meaning": "plan, undertake",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "企業",
+   "reading": "きぎょう",
+   "meaning": "enterprise",
+   "wordId": "v_work_0"
+  },
+  "examples": [
+   {
+    "jp": "多[おお]くの企業[きぎょう]が海外[かいがい]に進出[しんしゅつ]している。",
+    "en": "Many companies are expanding overseas."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k41",
+  "char": "業",
+  "on": [
+   "ギョウ"
+  ],
+  "kun": [
+   "わざ"
+  ],
+  "meaning": "occupation, deed",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "作業",
+   "reading": "さぎょう",
+   "meaning": "work, task",
+   "wordId": "v_work_2"
+  },
+  "examples": [
+   {
+    "jp": "この作業[さぎょう]は思[おも]ったより時間[じかん]がかかる。",
+    "en": "This task takes more time than expected."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k42",
+  "char": "職",
+  "on": [
+   "ショク"
+  ],
+  "kun": [],
+  "meaning": "occupation, post",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "職場",
+   "reading": "しょくば",
+   "meaning": "workplace",
+   "wordId": "v_work_4"
+  },
+  "examples": [
+   {
+    "jp": "新[あたら]しい職場[しょくば]にようやく慣[な]れてきた。",
+    "en": "I've finally gotten used to my new workplace."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k43",
+  "char": "契",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "ちぎ(る)"
+  ],
+  "meaning": "pledge",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "契約",
+   "reading": "けいやく",
+   "meaning": "contract",
+   "wordId": "v_work_9"
+  },
+  "examples": [
+   {
+    "jp": "来月[らいげつ]、新[あたら]しい契約[けいやく]を結[むす]ぶ予定[よてい]だ。",
+    "en": "We plan to sign a new contract next month."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k44",
+  "char": "約",
+  "on": [
+   "ヤク"
+  ],
+  "kun": [],
+  "meaning": "promise, approx.",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "契約",
+   "reading": "けいやく",
+   "meaning": "contract",
+   "wordId": "v_work_9"
+  },
+  "examples": [
+   {
+    "jp": "来月[らいげつ]、新[あたら]しい契約[けいやく]を結[むす]ぶ予定[よてい]だ。",
+    "en": "We plan to sign a new contract next month."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k45",
+  "char": "担",
+  "on": [
+   "タン"
+  ],
+  "kun": [
+   "にな(う)"
+  ],
+  "meaning": "bear, carry",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "担当",
+   "reading": "たんとう",
+   "meaning": "in charge",
+   "wordId": "v_work_12"
+  },
+  "examples": [
+   {
+    "jp": "この件[けん]は私[わたし]が担当[たんとう]いたします。",
+    "en": "I will be in charge of this matter."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k46",
+  "char": "責",
+  "on": [
+   "セキ"
+  ],
+  "kun": [
+   "せ(める)"
+  ],
+  "meaning": "responsibility, blame",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "責任",
+   "reading": "せきにん",
+   "meaning": "responsibility",
+   "wordId": "v_work_13"
+  },
+  "examples": [
+   {
+    "jp": "リーダーには大[おお]きな責任[せきにん]がある。",
+    "en": "A leader carries great responsibility."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k47",
+  "char": "任",
+  "on": [
+   "ニン"
+  ],
+  "kun": [
+   "まか(せる)"
+  ],
+  "meaning": "entrust, duty",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "責任",
+   "reading": "せきにん",
+   "meaning": "responsibility",
+   "wordId": "v_work_13"
+  },
+  "examples": [
+   {
+    "jp": "リーダーには大[おお]きな責任[せきにん]がある。",
+    "en": "A leader carries great responsibility."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k48",
+  "char": "営",
+  "on": [
+   "エイ"
+  ],
+  "kun": [
+   "いとな(む)"
+  ],
+  "meaning": "manage, operate",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "営業",
+   "reading": "えいぎょう",
+   "meaning": "sales, business",
+   "wordId": "v_work_18"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は十年[じゅうねん]間[かん]、営業[えいぎょう]の仕事[しごと]をしている。",
+    "en": "He has worked in sales for ten years."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k49",
+  "char": "顧",
+  "on": [
+   "コ"
+  ],
+  "kun": [
+   "かえり(みる)"
+  ],
+  "meaning": "look back, regard",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "顧客",
+   "reading": "こきゃく",
+   "meaning": "customer",
+   "wordId": "v_work_23"
+  },
+  "examples": [
+   {
+    "jp": "私[わたし]たちは顧客[こきゃく]の意見[いけん]を大切[たいせつ]にしている。",
+    "en": "We value our customers' opinions."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k50",
+  "char": "製",
+  "on": [
+   "セイ"
+  ],
+  "kun": [],
+  "meaning": "manufacture",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "製品",
+   "reading": "せいひん",
+   "meaning": "product",
+   "wordId": "v_work_22"
+  },
+  "examples": [
+   {
+    "jp": "この製品[せいひん]は品質[ひんしつ]がとても良[よ]い。",
+    "en": "This product is of very high quality."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k51",
+  "char": "造",
+  "on": [
+   "ゾウ"
+  ],
+  "kun": [
+   "つく(る)"
+  ],
+  "meaning": "create, build",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "製造",
+   "reading": "せいぞう",
+   "meaning": "manufacturing",
+   "wordId": "v_work_20"
+  },
+  "examples": [
+   {
+    "jp": "この工場[こうじょう]では自動車[じどうしゃ]を製造[せいぞう]している。",
+    "en": "This factory manufactures automobiles."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k52",
+  "char": "態",
+  "on": [
+   "タイ"
+  ],
+  "kun": [],
+  "meaning": "attitude, condition",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "態度",
+   "reading": "たいど",
+   "meaning": "attitude",
+   "wordId": "v_human_2"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]の失礼[しつれい]な態度[たいど]に腹[はら]が立[た]った。",
+    "en": "I got angry at his rude attitude."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k53",
+  "char": "性",
+  "on": [
+   "セイ",
+   "ショウ"
+  ],
+  "kun": [],
+  "meaning": "nature, gender",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "性格",
+   "reading": "せいかく",
+   "meaning": "personality",
+   "wordId": "v_human_3"
+  },
+  "examples": [
+   {
+    "jp": "彼女[かのじょ]は明[あか]るくて優[やさ]しい性格[せいかく]だ。",
+    "en": "She has a cheerful, kind personality."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k54",
+  "char": "感",
+  "on": [
+   "カン"
+  ],
+  "kun": [],
+  "meaning": "feeling",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "感情",
+   "reading": "かんじょう",
+   "meaning": "emotion",
+   "wordId": "v_human_4"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は自分[じぶん]の感情[かんじょう]をうまく表現[ひょうげん]できない。",
+    "en": "He can't express his emotions well."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k55",
+  "char": "情",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [
+   "なさ(け)"
+  ],
+  "meaning": "emotion, circumstance",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "感情",
+   "reading": "かんじょう",
+   "meaning": "emotion",
+   "wordId": "v_human_4"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は自分[じぶん]の感情[かんじょう]をうまく表現[ひょうげん]できない。",
+    "en": "He can't express his emotions well."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k56",
+  "char": "誤",
+  "on": [
+   "ゴ"
+  ],
+  "kun": [
+   "あやま(る)"
+  ],
+  "meaning": "mistake",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "誤解",
+   "reading": "ごかい",
+   "meaning": "misunderstanding",
+   "wordId": "v_human_8"
+  },
+  "examples": [
+   {
+    "jp": "説明[せつめい]不足[ぶそく]が誤解[ごかい]を招[まね]いた。",
+    "en": "A lack of explanation caused a misunderstanding."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k57",
+  "char": "頼",
+  "on": [
+   "ライ"
+  ],
+  "kun": [
+   "たの(む)"
+  ],
+  "meaning": "request, rely on",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "信頼",
+   "reading": "しんらい",
+   "meaning": "trust",
+   "wordId": "v_human_9"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]はみんなから信頼[しんらい]されている。",
+    "en": "He is trusted by everyone."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k58",
+  "char": "協",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [],
+  "meaning": "cooperate",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "協力",
+   "reading": "きょうりょく",
+   "meaning": "cooperation",
+   "wordId": "v_human_10"
+  },
+  "examples": [
+   {
+    "jp": "みんなで協力[きょうりょく]して問題[もんだい]を解決[かいけつ]した。",
+    "en": "We cooperated to solve the problem."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k59",
+  "char": "傾",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [
+   "かたむ(く)"
+  ],
+  "meaning": "lean, incline",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "傾向",
+   "reading": "けいこう",
+   "meaning": "tendency",
+   "wordId": "v_human_13"
+  },
+  "examples": [
+   {
+    "jp": "最近[さいきん]、物価[ぶっか]が上[あ]がる傾向[けいこう]にある。",
+    "en": "Lately, prices tend to be rising."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k60",
+  "char": "徴",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [],
+  "meaning": "sign, symptom",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "特徴",
+   "reading": "とくちょう",
+   "meaning": "characteristic",
+   "wordId": "v_human_14"
+  },
+  "examples": [
+   {
+    "jp": "この製品[せいひん]の特徴[とくちょう]を簡単[かんたん]に説明[せつめい]します。",
+    "en": "I'll briefly explain this product's features."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k61",
+  "char": "値",
+  "on": [
+   "チ"
+  ],
+  "kun": [
+   "ね",
+   "あたい"
+  ],
+  "meaning": "value, worth",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "価値観",
+   "reading": "かちかん",
+   "meaning": "values",
+   "wordId": "v_human_16"
+  },
+  "examples": [
+   {
+    "jp": "人[ひと]によって価値観[かちかん]は大[おお]きく異[こと]なる。",
+    "en": "Values differ greatly from person to person."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k62",
+  "char": "徳",
+  "on": [
+   "トク"
+  ],
+  "kun": [],
+  "meaning": "virtue",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "道徳",
+   "reading": "どうとく",
+   "meaning": "morals",
+   "wordId": "v_human_17"
+  },
+  "examples": [
+   {
+    "jp": "小学校[しょうがっこう]では道徳[どうとく]も教[おし]える。",
+    "en": "Morals are also taught in elementary school."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k63",
+  "char": "偏",
+  "on": [
+   "ヘン"
+  ],
+  "kun": [
+   "かたよ(る)"
+  ],
+  "meaning": "biased, partial",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "偏見",
+   "reading": "へんけん",
+   "meaning": "prejudice",
+   "wordId": "v_human_19"
+  },
+  "examples": [
+   {
+    "jp": "偏見[へんけん]を持[も]たずに人[ひと]を見[み]るようにしている。",
+    "en": "I try to see people without prejudice."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k64",
+  "char": "等",
+  "on": [
+   "トウ"
+  ],
+  "kun": [
+   "ひと(しい)"
+  ],
+  "meaning": "equal, grade",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "平等",
+   "reading": "びょうどう",
+   "meaning": "equality",
+   "wordId": "v_human_21"
+  },
+  "examples": [
+   {
+    "jp": "すべての人[ひと]は法[ほう]の下[もと]で平等[びょうどう]であるべきだ。",
+    "en": "All people should be equal under the law."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k65",
+  "char": "化",
+  "on": [
+   "カ",
+   "ケ"
+  ],
+  "kun": [
+   "ば(ける)"
+  ],
+  "meaning": "change, -ize",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "変化",
+   "reading": "へんか",
+   "meaning": "change",
+   "wordId": "v_change_0"
+  },
+  "examples": [
+   {
+    "jp": "季節[きせつ]の変化[へんか]を肌[はだ]で感[かん]じる。",
+    "en": "I feel the change of seasons on my skin."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k66",
+  "char": "更",
+  "on": [
+   "コウ"
+  ],
+  "kun": [
+   "さら",
+   "ふ(ける)"
+  ],
+  "meaning": "renew, again",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "変更",
+   "reading": "へんこう",
+   "meaning": "change",
+   "wordId": "v_change_1"
+  },
+  "examples": [
+   {
+    "jp": "会議[かいぎ]の日程[にってい]が急[きゅう]に変更[へんこう]された。",
+    "en": "The meeting schedule was suddenly changed."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k67",
+  "char": "普",
+  "on": [
+   "フ"
+  ],
+  "kun": [],
+  "meaning": "universal, widely",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "普及",
+   "reading": "ふきゅう",
+   "meaning": "spread",
+   "wordId": "v_change_7"
+  },
+  "examples": [
+   {
+    "jp": "スマートフォンは急速[きゅうそく]に普及[ふきゅう]した。",
+    "en": "Smartphones spread rapidly."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k68",
+  "char": "及",
+  "on": [
+   "キュウ"
+  ],
+  "kun": [
+   "およ(ぶ)"
+  ],
+  "meaning": "reach, extend",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "普及",
+   "reading": "ふきゅう",
+   "meaning": "spread",
+   "wordId": "v_change_7"
+  },
+  "examples": [
+   {
+    "jp": "スマートフォンは急速[きゅうそく]に普及[ふきゅう]した。",
+    "en": "Smartphones spread rapidly."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k69",
+  "char": "拡",
+  "on": [
+   "カク"
+  ],
+  "kun": [],
+  "meaning": "expand",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "拡大",
+   "reading": "かくだい",
+   "meaning": "expansion",
+   "wordId": "v_change_10"
+  },
+  "examples": [
+   {
+    "jp": "会社[かいしゃ]は事業[じぎょう]を海外[かいがい]に拡大[かくだい]している。",
+    "en": "The company is expanding its business overseas."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k70",
+  "char": "縮",
+  "on": [
+   "シュク"
+  ],
+  "kun": [
+   "ちぢ(む)"
+  ],
+  "meaning": "shrink",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "縮小",
+   "reading": "しゅくしょう",
+   "meaning": "reduction",
+   "wordId": "v_change_11"
+  },
+  "examples": [
+   {
+    "jp": "来年[らいねん]の予算[よさん]は縮小[しゅくしょう]される見込[みこ]みだ。",
+    "en": "Next year's budget is expected to be reduced."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k71",
+  "char": "将",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [],
+  "meaning": "future, general",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "将来",
+   "reading": "しょうらい",
+   "meaning": "future",
+   "wordId": "v_change_13"
+  },
+  "examples": [
+   {
+    "jp": "将来[しょうらい]は医者[いしゃ]になりたいと思[おも]っている。",
+    "en": "I want to become a doctor in the future."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k72",
+  "char": "歴",
+  "on": [
+   "レキ"
+  ],
+  "kun": [],
+  "meaning": "history, pass through",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "歴史",
+   "reading": "れきし",
+   "meaning": "history",
+   "wordId": "v_change_16"
+  },
+  "examples": [
+   {
+    "jp": "この町[まち]には千年[せんねん]の長[なが]い歴史[れきし]がある。",
+    "en": "This town has a thousand-year history."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k73",
+  "char": "程",
+  "on": [
+   "テイ"
+  ],
+  "kun": [
+   "ほど"
+  ],
+  "meaning": "extent, degree",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "過程",
+   "reading": "かてい",
+   "meaning": "process",
+   "wordId": "v_change_17"
+  },
+  "examples": [
+   {
+    "jp": "結果[けっか]よりも、その過程[かてい]が大切[たいせつ]だ。",
+    "en": "The process matters more than the result."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k74",
+  "char": "階",
+  "on": [
+   "カイ"
+  ],
+  "kun": [],
+  "meaning": "floor, stage",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "段階",
+   "reading": "だんかい",
+   "meaning": "stage",
+   "wordId": "v_change_18"
+  },
+  "examples": [
+   {
+    "jp": "計画[けいかく]はまだ初[はじ]めの段階[だんかい]にある。",
+    "en": "The plan is still at an early stage."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k75",
+  "char": "段",
+  "on": [
+   "ダン"
+  ],
+  "kun": [],
+  "meaning": "step, grade",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "手段",
+   "reading": "しゅだん",
+   "meaning": "means",
+   "wordId": "v_cause_8"
+  },
+  "examples": [
+   {
+    "jp": "相手[あいて]と連絡[れんらく]する手段[しゅだん]がない。",
+    "en": "There's no means of contacting them."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k76",
+  "char": "背",
+  "on": [
+   "ハイ"
+  ],
+  "kun": [
+   "せ",
+   "せい"
+  ],
+  "meaning": "back, behind",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "背景",
+   "reading": "はいけい",
+   "meaning": "background",
+   "wordId": "v_cause_3"
+  },
+  "examples": [
+   {
+    "jp": "その事件[じけん]の背景[はいけい]を詳[くわ]しく調[しら]べた。",
+    "en": "I investigated the background of the incident in detail."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k77",
+  "char": "景",
+  "on": [
+   "ケイ"
+  ],
+  "kun": [],
+  "meaning": "scenery",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "背景",
+   "reading": "はいけい",
+   "meaning": "background",
+   "wordId": "v_cause_3"
+  },
+  "examples": [
+   {
+    "jp": "その事件[じけん]の背景[はいけい]を詳[くわ]しく調[しら]べた。",
+    "en": "I investigated the background of the incident in detail."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k78",
+  "char": "基",
+  "on": [
+   "キ"
+  ],
+  "kun": [
+   "もと"
+  ],
+  "meaning": "foundation",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "基本",
+   "reading": "きほん",
+   "meaning": "basics",
+   "wordId": "v_cause_4"
+  },
+  "examples": [
+   {
+    "jp": "何事[なにごと]も、まず基本[きほん]から学[まな]ぶべきだ。",
+    "en": "With anything, you should learn the basics first."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k79",
+  "char": "準",
+  "on": [
+   "ジュン"
+  ],
+  "kun": [],
+  "meaning": "standard, semi-",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "基準",
+   "reading": "きじゅん",
+   "meaning": "standard",
+   "wordId": "v_cause_5"
+  },
+  "examples": [
+   {
+    "jp": "この会社[かいしゃ]の採用[さいよう]基準[きじゅん]は厳[きび]しい。",
+    "en": "This company's hiring standards are strict."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k80",
+  "char": "拠",
+  "on": [
+   "キョ"
+  ],
+  "kun": [],
+  "meaning": "basis",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "根拠",
+   "reading": "こんきょ",
+   "meaning": "grounds",
+   "wordId": "v_cause_6"
+  },
+  "examples": [
+   {
+    "jp": "その主張[しゅちょう]には何[なん]の根拠[こんきょ]もない。",
+    "en": "That claim has no basis whatsoever."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k81",
+  "char": "根",
+  "on": [
+   "コン"
+  ],
+  "kun": [
+   "ね"
+  ],
+  "meaning": "root",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "根拠",
+   "reading": "こんきょ",
+   "meaning": "grounds",
+   "wordId": "v_cause_6"
+  },
+  "examples": [
+   {
+    "jp": "その主張[しゅちょう]には何[なん]の根拠[こんきょ]もない。",
+    "en": "That claim has no basis whatsoever."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k82",
+  "char": "的",
+  "on": [
+   "テキ"
+  ],
+  "kun": [
+   "まと"
+  ],
+  "meaning": "target, -ic",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "目的",
+   "reading": "もくてき",
+   "meaning": "purpose",
+   "wordId": "v_cause_7"
+  },
+  "examples": [
+   {
+    "jp": "今回[こんかい]の旅行[りょこう]の目的[もくてき]は何[なん]ですか。",
+    "en": "What is the purpose of this trip?"
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k83",
+  "char": "象",
+  "on": [
+   "ショウ",
+   "ゾウ"
+  ],
+  "kun": [],
+  "meaning": "phenomenon, elephant",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "現象",
+   "reading": "げんしょう",
+   "meaning": "phenomenon",
+   "wordId": "v_cause_13"
+  },
+  "examples": [
+   {
+    "jp": "昨夜[ゆうべ]、空[そら]で不思議[ふしぎ]な現象[げんしょう]が起[お]きた。",
+    "en": "A strange phenomenon occurred in the sky last night."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k84",
+  "char": "状",
+  "on": [
+   "ジョウ"
+  ],
+  "kun": [],
+  "meaning": "condition, form",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "状況",
+   "reading": "じょうきょう",
+   "meaning": "situation",
+   "wordId": "v_change_19"
+  },
+  "examples": [
+   {
+    "jp": "今[いま]の状況[じょうきょう]を詳[くわ]しく説明[せつめい]してください。",
+    "en": "Please explain the current situation in detail."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k85",
+  "char": "況",
+  "on": [
+   "キョウ"
+  ],
+  "kun": [],
+  "meaning": "circumstance",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "状況",
+   "reading": "じょうきょう",
+   "meaning": "situation",
+   "wordId": "v_change_19"
+  },
+  "examples": [
+   {
+    "jp": "今[いま]の状況[じょうきょう]を詳[くわ]しく説明[せつめい]してください。",
+    "en": "Please explain the current situation in detail."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k86",
+  "char": "報",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "むく(いる)"
+  ],
+  "meaning": "report, reward",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "情報",
+   "reading": "じょうほう",
+   "meaning": "information",
+   "wordId": "v_info_0"
+  },
+  "examples": [
+   {
+    "jp": "インターネットで正[ただ]しい情報[じょうほう]を集[あつ]める。",
+    "en": "Gather accurate information on the internet."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k87",
+  "char": "詳",
+  "on": [
+   "ショウ"
+  ],
+  "kun": [
+   "くわ(しい)"
+  ],
+  "meaning": "detailed",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "詳細",
+   "reading": "しょうさい",
+   "meaning": "details",
+   "wordId": "v_info_3"
+  },
+  "examples": [
+   {
+    "jp": "詳細[しょうさい]については後[あと]ほどメールでお送[おく]りします。",
+    "en": "I'll send the details by email later."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k88",
+  "char": "細",
+  "on": [
+   "サイ"
+  ],
+  "kun": [
+   "ほそ(い)"
+  ],
+  "meaning": "fine, thin",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "詳細",
+   "reading": "しょうさい",
+   "meaning": "details",
+   "wordId": "v_info_3"
+  },
+  "examples": [
+   {
+    "jp": "詳細[しょうさい]については後[あと]ほどメールでお送[おく]りします。",
+    "en": "I'll send the details by email later."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k89",
+  "char": "録",
+  "on": [
+   "ロク"
+  ],
+  "kun": [],
+  "meaning": "record",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "記録",
+   "reading": "きろく",
+   "meaning": "record",
+   "wordId": "v_info_7"
+  },
+  "examples": [
+   {
+    "jp": "コーチは選手[せんしゅ]の記録[きろく]をノートに残[のこ]した。",
+    "en": "The coach kept a record of the athletes' times."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k90",
+  "char": "摘",
+  "on": [
+   "テキ"
+  ],
+  "kun": [
+   "つ(む)"
+  ],
+  "meaning": "pick, pluck",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "指摘",
+   "reading": "してき",
+   "meaning": "pointing out",
+   "wordId": "v_info_13"
+  },
+  "examples": [
+   {
+    "jp": "先生[せんせい]は私[わたし]の文章[ぶんしょう]の間違[まちが]いを指摘[してき]した。",
+    "en": "The teacher pointed out the mistakes in my writing."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k91",
+  "char": "張",
+  "on": [
+   "チョウ"
+  ],
+  "kun": [
+   "は(る)"
+  ],
+  "meaning": "stretch, claim",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "主張",
+   "reading": "しゅちょう",
+   "meaning": "assertion",
+   "wordId": "v_info_12"
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は最後[さいご]まで自分[じぶん]の主張[しゅちょう]を変[か]えなかった。",
+    "en": "He never changed his assertion to the end."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k92",
+  "char": "述",
+  "on": [
+   "ジュツ"
+  ],
+  "kun": [
+   "の(べる)"
+  ],
+  "meaning": "state, mention",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "記述",
+   "reading": "きじゅつ",
+   "meaning": "description",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "この問題[もんだい]には詳[くわ]しい記述[きじゅつ]が求[もと]められる。",
+    "en": "This question calls for a detailed description."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k93",
+  "char": "疑",
+  "on": [
+   "ギ"
+  ],
+  "kun": [
+   "うたが(う)"
+  ],
+  "meaning": "doubt",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "疑問",
+   "reading": "ぎもん",
+   "meaning": "doubt",
+   "wordId": "v_info_19"
+  },
+  "examples": [
+   {
+    "jp": "その説明[せつめい]には、まだ疑問[ぎもん]が残[のこ]っている。",
+    "en": "Doubts still remain about that explanation."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k94",
+  "char": "豊",
+  "on": [
+   "ホウ"
+  ],
+  "kun": [
+   "ゆた(か)"
+  ],
+  "meaning": "abundant",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "豊富",
+   "reading": "ほうふ",
+   "meaning": "abundant",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "彼[かれ]は経験[けいけん]が豊富[ほうふ]だ。",
+    "en": "He has abundant experience."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k95",
+  "char": "突",
+  "on": [
+   "トツ"
+  ],
+  "kun": [
+   "つ(く)"
+  ],
+  "meaning": "sudden, thrust",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "突然",
+   "reading": "とつぜん",
+   "meaning": "suddenly",
+   "wordId": "n_6_7"
+  },
+  "examples": [
+   {
+    "jp": "会議[かいぎ]の途中[とちゅう]で、突然[とつぜん]電気[でんき]が消[き]えた。",
+    "en": "The lights suddenly went out in the middle of the meeting."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k96",
+  "char": "較",
+  "on": [
+   "カク"
+  ],
+  "kun": [],
+  "meaning": "compare",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "比較",
+   "reading": "ひかく",
+   "meaning": "comparison",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "二[ふた]つの案[あん]をよく比較[ひかく]してから決[き]める。",
+    "en": "I'll decide after carefully comparing the two proposals."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k97",
+  "char": "比",
+  "on": [
+   "ヒ"
+  ],
+  "kun": [
+   "くら(べる)"
+  ],
+  "meaning": "compare, ratio",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "比較",
+   "reading": "ひかく",
+   "meaning": "comparison",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "二[ふた]つの案[あん]をよく比較[ひかく]してから決[き]める。",
+    "en": "I'll decide after carefully comparing the two proposals."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k98",
+  "char": "占",
+  "on": [
+   "セン"
+  ],
+  "kun": [
+   "し(める)",
+   "うらな(う)"
+  ],
+  "meaning": "occupy, divine",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "占領",
+   "reading": "せんりょう",
+   "meaning": "occupation",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "その国[くに]は長[なが]い間[あいだ]、外国[がいこく]に占領[せんりょう]されていた。",
+    "en": "That country was occupied by a foreign nation for a long time."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k99",
+  "char": "許",
+  "on": [
+   "キョ"
+  ],
+  "kun": [
+   "ゆる(す)"
+  ],
+  "meaning": "permit",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "許可",
+   "reading": "きょか",
+   "meaning": "permission",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "この部屋[へや]に入[はい]るには許可[きょか]が必要[ひつよう]だ。",
+    "en": "Permission is required to enter this room."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k100",
+  "char": "律",
+  "on": [
+   "リツ"
+  ],
+  "kun": [],
+  "meaning": "law, rhythm",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "法律",
+   "reading": "ほうりつ",
+   "meaning": "law",
+   "wordId": "v_society_27"
+  },
+  "examples": [
+   {
+    "jp": "法律[ほうりつ]を守[まも]るのは国民[こくみん]の義務[ぎむ]である。",
+    "en": "Obeying the law is a citizen's duty."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k101",
+  "char": "権",
+  "on": [
+   "ケン"
+  ],
+  "kun": [],
+  "meaning": "authority, right",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "権利",
+   "reading": "けんり",
+   "meaning": "right (legal)",
+   "wordId": "v_society_29"
+  },
+  "examples": [
+   {
+    "jp": "誰[だれ]にでも自由[じゆう]に生[い]きる権利[けんり]がある。",
+    "en": "Everyone has the right to live freely."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ },
+ {
+  "id": "k102",
+  "char": "導",
+  "on": [
+   "ドウ"
+  ],
+  "kun": [
+   "みちび(く)"
+  ],
+  "meaning": "guide, lead",
+  "jlpt": 2,
+  "keyWord": {
+   "word": "指導",
+   "reading": "しどう",
+   "meaning": "guidance",
+   "wordId": null
+  },
+  "examples": [
+   {
+    "jp": "コーチが選手[せんしゅ]を熱心[ねっしん]に指導[しどう]している。",
+    "en": "The coach is enthusiastically instructing the players."
+   }
+  ],
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ]
+ }
+]

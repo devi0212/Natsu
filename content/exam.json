@@ -1,0 +1,2716 @@
+[
+ {
+  "id": "m1_0",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "議論[ぎろん]＝discussion.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "環境問題について",
+   "target": "議論",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "ぎろん",
+    "correct": true
+   },
+   {
+    "text": "ろんぎ",
+    "correct": false
+   },
+   {
+    "text": "ぎいん",
+    "correct": false
+   },
+   {
+    "text": "りろん",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_info_17"
+   }
+  ]
+ },
+ {
+  "id": "m1_1",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "責任[せきにん]＝responsibility.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は自分の",
+   "target": "責任",
+   "after": "を果たした。"
+  },
+  "choices": [
+   {
+    "text": "せきにん",
+    "correct": true
+   },
+   {
+    "text": "せきじん",
+    "correct": false
+   },
+   {
+    "text": "せいにん",
+    "correct": false
+   },
+   {
+    "text": "せきい",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_work_13"
+   }
+  ]
+ },
+ {
+  "id": "m1_2",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "制度[せいど]＝system.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "政府は新しい",
+   "target": "制度",
+   "after": "を作った。"
+  },
+  "choices": [
+   {
+    "text": "せいど",
+    "correct": true
+   },
+   {
+    "text": "せいと",
+    "correct": false
+   },
+   {
+    "text": "せいどう",
+    "correct": false
+   },
+   {
+    "text": "ぜいど",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_society_26"
+   }
+  ]
+ },
+ {
+  "id": "m1_3",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "高齢化[こうれいか]＝aging.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この町は",
+   "target": "高齢化",
+   "after": "が進んでいる。"
+  },
+  "choices": [
+   {
+    "text": "こうれいか",
+    "correct": true
+   },
+   {
+    "text": "こうれか",
+    "correct": false
+   },
+   {
+    "text": "こうりょうか",
+    "correct": false
+   },
+   {
+    "text": "たかれいか",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_society_6"
+   }
+  ]
+ },
+ {
+  "id": "m1_4",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "資源[しげん]＝resources.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "自然",
+   "target": "資源",
+   "after": "を大切にする。"
+  },
+  "choices": [
+   {
+    "text": "しげん",
+    "correct": true
+   },
+   {
+    "text": "しけん",
+    "correct": false
+   },
+   {
+    "text": "じげん",
+    "correct": false
+   },
+   {
+    "text": "しえん",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_environment_7"
+   }
+  ]
+ },
+ {
+  "id": "m1_5",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "格差[かくさ]＝disparity.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "経済の",
+   "target": "格差",
+   "after": "が広がっている。"
+  },
+  "choices": [
+   {
+    "text": "かくさ",
+    "correct": true
+   },
+   {
+    "text": "かくし",
+    "correct": false
+   },
+   {
+    "text": "きゃくさ",
+    "correct": false
+   },
+   {
+    "text": "こうさ",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_society_21"
+   }
+  ]
+ },
+ {
+  "id": "m1_6",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "原因[げんいん]＝cause.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "事故の",
+   "target": "原因",
+   "after": "を調べる。"
+  },
+  "choices": [
+   {
+    "text": "げんいん",
+    "correct": true
+   },
+   {
+    "text": "げいいん",
+    "correct": false
+   },
+   {
+    "text": "がんいん",
+    "correct": false
+   },
+   {
+    "text": "げんにん",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_cause_0"
+   }
+  ]
+ },
+ {
+  "id": "m1_7",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "慎重[しんちょう]＝cautious.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼女は",
+   "target": "慎重",
+   "after": "に判断した。"
+  },
+  "choices": [
+   {
+    "text": "しんちょう",
+    "correct": true
+   },
+   {
+    "text": "しんじゅう",
+    "correct": false
+   },
+   {
+    "text": "ちんちょう",
+    "correct": false
+   },
+   {
+    "text": "しんちゅう",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_adj_18"
+   }
+  ]
+ },
+ {
+  "id": "m1_8",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "対立[たいりつ]＝conflict.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "会議で意見が",
+   "target": "対立",
+   "after": "した。"
+  },
+  "choices": [
+   {
+    "text": "たいりつ",
+    "correct": true
+   },
+   {
+    "text": "たいりゅう",
+    "correct": false
+   },
+   {
+    "text": "ついりつ",
+    "correct": false
+   },
+   {
+    "text": "たいりち",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_human_11"
+   }
+  ]
+ },
+ {
+  "id": "m1_9",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "報[むく]われる＝to be rewarded.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "長年の努力が",
+   "target": "報われた",
+   "after": "。"
+  },
+  "choices": [
+   {
+    "text": "むくわれた",
+    "correct": true
+   },
+   {
+    "text": "まよわれた",
+    "correct": false
+   },
+   {
+    "text": "おわれた",
+    "correct": false
+   },
+   {
+    "text": "やしなわれた",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m1_10",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "取[と]り入[い]れる＝to incorporate.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "新しい技術を授業に",
+   "target": "取り入れた",
+   "after": "。"
+  },
+  "choices": [
+   {
+    "text": "とりいれた",
+    "correct": true
+   },
+   {
+    "text": "とりいられた",
+    "correct": false
+   },
+   {
+    "text": "しゅにゅうした",
+    "correct": false
+   },
+   {
+    "text": "とりいけた",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m1_11",
+  "section": "kanji_reading",
+  "jlpt": 2,
+  "explanation": "乗[の]り越[こ]える＝to overcome.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "多くの困難を",
+   "target": "乗り越えて",
+   "after": "きた。"
+  },
+  "choices": [
+   {
+    "text": "のりこえて",
+    "correct": true
+   },
+   {
+    "text": "じょうえつして",
+    "correct": false
+   },
+   {
+    "text": "のりごえて",
+    "correct": false
+   },
+   {
+    "text": "のりこして",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m2_0",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "環境[かんきょう]＝environment.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "自然",
+   "target": "かんきょう",
+   "after": "を守る。"
+  },
+  "choices": [
+   {
+    "text": "環境",
+    "correct": true
+   },
+   {
+    "text": "環協",
+    "correct": false
+   },
+   {
+    "text": "還境",
+    "correct": false
+   },
+   {
+    "text": "環況",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_environment_0"
+   }
+  ]
+ },
+ {
+  "id": "m2_1",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "責任[せきにん]＝responsibility.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は",
+   "target": "せきにん",
+   "after": "感が強い。"
+  },
+  "choices": [
+   {
+    "text": "責任",
+    "correct": true
+   },
+   {
+    "text": "積任",
+    "correct": false
+   },
+   {
+    "text": "責仕",
+    "correct": false
+   },
+   {
+    "text": "績任",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_work_13"
+   }
+  ]
+ },
+ {
+  "id": "m2_2",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "利益[りえき]＝profit.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "会社の",
+   "target": "りえき",
+   "after": "が増えた。"
+  },
+  "choices": [
+   {
+    "text": "利益",
+    "correct": true
+   },
+   {
+    "text": "利易",
+    "correct": false
+   },
+   {
+    "text": "理益",
+    "correct": false
+   },
+   {
+    "text": "利訳",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_work_24"
+   }
+  ]
+ },
+ {
+  "id": "m2_3",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "解決[かいけつ]＝solution.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "問題を",
+   "target": "かいけつ",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "解決",
+    "correct": true
+   },
+   {
+    "text": "改決",
+    "correct": false
+   },
+   {
+    "text": "解結",
+    "correct": false
+   },
+   {
+    "text": "開決",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m2_4",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "態度[たいど]＝attitude.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の",
+   "target": "たいど",
+   "after": "は失礼だ。"
+  },
+  "choices": [
+   {
+    "text": "態度",
+    "correct": true
+   },
+   {
+    "text": "体度",
+    "correct": false
+   },
+   {
+    "text": "態席",
+    "correct": false
+   },
+   {
+    "text": "能度",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_human_2"
+   }
+  ]
+ },
+ {
+  "id": "m2_5",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "分析[ぶんせき]＝analysis.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "データを",
+   "target": "ぶんせき",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "分析",
+    "correct": true
+   },
+   {
+    "text": "分折",
+    "correct": false
+   },
+   {
+    "text": "文析",
+    "correct": false
+   },
+   {
+    "text": "分祈",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_education_5"
+   }
+  ]
+ },
+ {
+  "id": "m2_6",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "変更[へんこう]＝change.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "計画を",
+   "target": "へんこう",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "変更",
+    "correct": true
+   },
+   {
+    "text": "変効",
+    "correct": false
+   },
+   {
+    "text": "返更",
+    "correct": false
+   },
+   {
+    "text": "変構",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_change_1"
+   }
+  ]
+ },
+ {
+  "id": "m2_7",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "発展[はってん]＝development.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "経済が",
+   "target": "はってん",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "発展",
+    "correct": true
+   },
+   {
+    "text": "発転",
+    "correct": false
+   },
+   {
+    "text": "発典",
+    "correct": false
+   },
+   {
+    "text": "初展",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_change_2"
+   }
+  ]
+ },
+ {
+  "id": "m2_8",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "情報[じょうほう]＝information.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "新しい",
+   "target": "じょうほう",
+   "after": "を集める。"
+  },
+  "choices": [
+   {
+    "text": "情報",
+    "correct": true
+   },
+   {
+    "text": "状報",
+    "correct": false
+   },
+   {
+    "text": "情服",
+    "correct": false
+   },
+   {
+    "text": "精報",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_info_0"
+   }
+  ]
+ },
+ {
+  "id": "m2_9",
+  "section": "orthography",
+  "jlpt": 2,
+  "explanation": "賛成[さんせい]＝agreement.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の意見に",
+   "target": "さんせい",
+   "after": "する。"
+  },
+  "choices": [
+   {
+    "text": "賛成",
+    "correct": true
+   },
+   {
+    "text": "賛盛",
+    "correct": false
+   },
+   {
+    "text": "参成",
+    "correct": false
+   },
+   {
+    "text": "賛誠",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_0",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "国際化[こくさいか]＝internationalization.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "国際",
+   "after": "が進んでいる。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "化",
+    "correct": true
+   },
+   {
+    "text": "性",
+    "correct": false
+   },
+   {
+    "text": "的",
+    "correct": false
+   },
+   {
+    "text": "感",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_1",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "安全性[あんぜんせい]＝safety (-ness).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "製品の安全",
+   "after": "を確認する。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "性",
+    "correct": true
+   },
+   {
+    "text": "化",
+    "correct": false
+   },
+   {
+    "text": "的",
+    "correct": false
+   },
+   {
+    "text": "員",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_2",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "具体的[ぐたいてき]＝concrete (-ic).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "もっと具体",
+   "after": "な例を挙げてください。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "的",
+    "correct": true
+   },
+   {
+    "text": "性",
+    "correct": false
+   },
+   {
+    "text": "化",
+    "correct": false
+   },
+   {
+    "text": "者",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_3",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "不可能[ふかのう]＝impossible.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "それは実現",
+   "after": "可能な計画だ。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "不",
+    "correct": true
+   },
+   {
+    "text": "無",
+    "correct": false
+   },
+   {
+    "text": "非",
+    "correct": false
+   },
+   {
+    "text": "未",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_4",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "無関係[むかんけい]＝unrelated.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "それは私とは",
+   "after": "関係な話だ。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "無",
+    "correct": true
+   },
+   {
+    "text": "不",
+    "correct": false
+   },
+   {
+    "text": "非",
+    "correct": false
+   },
+   {
+    "text": "未",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_5",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "非常識[ひじょうしき]＝lacking common sense.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の",
+   "after": "常識な行動に驚いた。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "非",
+    "correct": true
+   },
+   {
+    "text": "不",
+    "correct": false
+   },
+   {
+    "text": "無",
+    "correct": false
+   },
+   {
+    "text": "未",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_6",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "未解決[みかいけつ]＝unresolved.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "それはまだ",
+   "after": "解決の問題だ。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "未",
+    "correct": true
+   },
+   {
+    "text": "不",
+    "correct": false
+   },
+   {
+    "text": "無",
+    "correct": false
+   },
+   {
+    "text": "非",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_7",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "研究者[けんきゅうしゃ]＝researcher.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は研究",
+   "after": "として働いている。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "者",
+    "correct": true
+   },
+   {
+    "text": "家",
+    "correct": false
+   },
+   {
+    "text": "員",
+    "correct": false
+   },
+   {
+    "text": "士",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_8",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "専門家[せんもんか]＝expert.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "専門",
+   "after": "に相談する。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "家",
+    "correct": true
+   },
+   {
+    "text": "者",
+    "correct": false
+   },
+   {
+    "text": "員",
+    "correct": false
+   },
+   {
+    "text": "士",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m3_9",
+  "section": "word_formation",
+  "jlpt": 2,
+  "explanation": "公務員[こうむいん]＝civil servant.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は公務",
+   "after": "になった。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "員",
+    "correct": true
+   },
+   {
+    "text": "者",
+    "correct": false
+   },
+   {
+    "text": "家",
+    "correct": false
+   },
+   {
+    "text": "士",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_0",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "ますます＝more and more.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この地域は高齢化が",
+   "after": "進んでいる。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "ますます",
+    "correct": true
+   },
+   {
+    "text": "わずか",
+    "correct": false
+   },
+   {
+    "text": "めったに",
+    "correct": false
+   },
+   {
+    "text": "かえって",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_1",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "具体的＝concrete.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の説明は",
+   "after": "で、例も多く分かりやすい。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "具体的",
+    "correct": true
+   },
+   {
+    "text": "消極的",
+    "correct": false
+   },
+   {
+    "text": "主観的",
+    "correct": false
+   },
+   {
+    "text": "抽象的",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_2",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "そのため＝for that reason.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "大雨が降った。",
+   "after": "、試合は中止になった。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "そのため",
+    "correct": true
+   },
+   {
+    "text": "しかし",
+    "correct": false
+   },
+   {
+    "text": "つまり",
+    "correct": false
+   },
+   {
+    "text": "ところが",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_3",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "積極的＝proactive.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は新しい仕事に",
+   "after": "に取り組む。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "積極的",
+    "correct": true
+   },
+   {
+    "text": "消極的",
+    "correct": false
+   },
+   {
+    "text": "客観的",
+    "correct": false
+   },
+   {
+    "text": "一般的",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_4",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "しかも＝moreover.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この店は値段が高い。",
+   "after": "、品質も良い。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "しかも",
+    "correct": true
+   },
+   {
+    "text": "しかし",
+    "correct": false
+   },
+   {
+    "text": "つまり",
+    "correct": false
+   },
+   {
+    "text": "それで",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_5",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "矛盾[むじゅん]＝contradiction.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "二人の話には",
+   "after": "がある。前と後で内容が違う。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "矛盾",
+    "correct": true
+   },
+   {
+    "text": "信頼",
+    "correct": false
+   },
+   {
+    "text": "協力",
+    "correct": false
+   },
+   {
+    "text": "平等",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_6",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "個性[こせい]＝individuality.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼女は強い",
+   "after": "の持ち主で、人とよくぶつかる。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "個性",
+    "correct": true
+   },
+   {
+    "text": "常識",
+    "correct": false
+   },
+   {
+    "text": "義務",
+    "correct": false
+   },
+   {
+    "text": "制度",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_7",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "突然[とつぜん]＝suddenly.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "予報では晴れだったが、",
+   "after": "雨が降ってきた。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "突然",
+    "correct": true
+   },
+   {
+    "text": "すでに",
+    "correct": false
+   },
+   {
+    "text": "やがて",
+    "correct": false
+   },
+   {
+    "text": "ついに",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_8",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "決して〜ない＝never.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は約束を",
+   "after": "破らない、信頼できる人だ。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "決して",
+    "correct": true
+   },
+   {
+    "text": "必ずしも",
+    "correct": false
+   },
+   {
+    "text": "せっかく",
+    "correct": false
+   },
+   {
+    "text": "かえって",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m4_9",
+  "section": "context",
+  "jlpt": 2,
+  "explanation": "普及[ふきゅう]＝spread.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "新しい技術が社会に",
+   "after": "した。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "普及",
+    "correct": true
+   },
+   {
+    "text": "削減",
+    "correct": false
+   },
+   {
+    "text": "絶滅",
+    "correct": false
+   },
+   {
+    "text": "縮小",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m5_0",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "めったに〜ない ≒ ほとんど〜ない.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は",
+   "target": "めったに",
+   "after": "怒らない。"
+  },
+  "choices": [
+   {
+    "text": "ほとんど",
+    "correct": true
+   },
+   {
+    "text": "よく",
+    "correct": false
+   },
+   {
+    "text": "必ず",
+    "correct": false
+   },
+   {
+    "text": "すぐに",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_adv_13"
+   }
+  ]
+ },
+ {
+  "id": "m5_1",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "非常に ≒ とても.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この問題は",
+   "target": "非常に",
+   "after": "難しい。"
+  },
+  "choices": [
+   {
+    "text": "とても",
+    "correct": true
+   },
+   {
+    "text": "少し",
+    "correct": false
+   },
+   {
+    "text": "あまり",
+    "correct": false
+   },
+   {
+    "text": "全然",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "n_4_1"
+   }
+  ]
+ },
+ {
+  "id": "m5_2",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "賛成 ≒ 同意.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の意見に",
+   "target": "賛成",
+   "after": "した。"
+  },
+  "choices": [
+   {
+    "text": "同意",
+    "correct": true
+   },
+   {
+    "text": "反対",
+    "correct": false
+   },
+   {
+    "text": "無視",
+    "correct": false
+   },
+   {
+    "text": "質問",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m5_3",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "見直す ≒ もう一度考える.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "計画を",
+   "target": "見直す",
+   "after": "必要がある。"
+  },
+  "choices": [
+   {
+    "text": "もう一度考える",
+    "correct": true
+   },
+   {
+    "text": "すぐ捨てる",
+    "correct": false
+   },
+   {
+    "text": "そのまま続ける",
+    "correct": false
+   },
+   {
+    "text": "人に任せる",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "c15"
+   }
+  ]
+ },
+ {
+  "id": "m5_4",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "引き受ける ≒ 受け入れる.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "その仕事を",
+   "target": "引き受けた",
+   "after": "。"
+  },
+  "choices": [
+   {
+    "text": "受け入れた",
+    "correct": true
+   },
+   {
+    "text": "断った",
+    "correct": false
+   },
+   {
+    "text": "忘れた",
+    "correct": false
+   },
+   {
+    "text": "失敗した",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m5_5",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "おそらく ≒ たぶん.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "",
+   "target": "おそらく",
+   "after": "彼は来ないだろう。"
+  },
+  "choices": [
+   {
+    "text": "たぶん",
+    "correct": true
+   },
+   {
+    "text": "必ず",
+    "correct": false
+   },
+   {
+    "text": "決して",
+    "correct": false
+   },
+   {
+    "text": "すでに",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "n_5_0"
+   }
+  ]
+ },
+ {
+  "id": "m5_6",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "次第に ≒ だんだん.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "",
+   "target": "次第に",
+   "after": "暗くなってきた。"
+  },
+  "choices": [
+   {
+    "text": "だんだん",
+    "correct": true
+   },
+   {
+    "text": "急に",
+    "correct": false
+   },
+   {
+    "text": "すっかり",
+    "correct": false
+   },
+   {
+    "text": "たまに",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "n_6_8"
+   }
+  ]
+ },
+ {
+  "id": "m5_7",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "慎重 ≒ 注意深い.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は",
+   "target": "慎重",
+   "after": "な性格だ。"
+  },
+  "choices": [
+   {
+    "text": "注意深い",
+    "correct": true
+   },
+   {
+    "text": "明るい",
+    "correct": false
+   },
+   {
+    "text": "大胆な",
+    "correct": false
+   },
+   {
+    "text": "怠ける",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "v_adj_18"
+   }
+  ]
+ },
+ {
+  "id": "m5_8",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "解決する ≒ 片付く.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "ようやく問題が",
+   "target": "解決",
+   "after": "した。"
+  },
+  "choices": [
+   {
+    "text": "片付いた",
+    "correct": true
+   },
+   {
+    "text": "増えた",
+    "correct": false
+   },
+   {
+    "text": "残った",
+    "correct": false
+   },
+   {
+    "text": "始まった",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m5_9",
+  "section": "paraphrase",
+  "jlpt": 2,
+  "explanation": "案外 ≒ 思ったより(意外と).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は",
+   "target": "案外",
+   "after": "早く来た。"
+  },
+  "choices": [
+   {
+    "text": "思ったより",
+    "correct": true
+   },
+   {
+    "text": "やはり",
+    "correct": false
+   },
+   {
+    "text": "少しずつ",
+    "correct": false
+   },
+   {
+    "text": "めったに",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "word",
+    "id": "n_5_7"
+   }
+  ]
+ },
+ {
+  "id": "m7_0",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～ものの＝although.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "努力した",
+   "after": "、合格できなかった。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "ものの",
+    "correct": true
+   },
+   {
+    "text": "からこそ",
+    "correct": false
+   },
+   {
+    "text": "おかげで",
+    "correct": false
+   },
+   {
+    "text": "だけに",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g0"
+   }
+  ]
+ },
+ {
+  "id": "m7_1",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～とはいえ＝even though.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "春",
+   "after": "、まだ雪が残っている。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "とはいえ",
+    "correct": true
+   },
+   {
+    "text": "だけに",
+    "correct": false
+   },
+   {
+    "text": "によって",
+    "correct": false
+   },
+   {
+    "text": "のもとで",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g1"
+   }
+  ]
+ },
+ {
+  "id": "m7_2",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～にもかかわらず＝despite.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "雨",
+   "after": "、試合は行われた。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "にもかかわらず",
+    "correct": true
+   },
+   {
+    "text": "のおかげで",
+    "correct": false
+   },
+   {
+    "text": "によって",
+    "correct": false
+   },
+   {
+    "text": "どころか",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g2"
+   }
+  ]
+ },
+ {
+  "id": "m7_3",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～からといって＝just because.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "値段が高い",
+   "after": "、品質が良いとは限らない。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "からといって",
+    "correct": true
+   },
+   {
+    "text": "からこそ",
+    "correct": false
+   },
+   {
+    "text": "ばかりに",
+    "correct": false
+   },
+   {
+    "text": "ところで",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g3"
+   }
+  ]
+ },
+ {
+  "id": "m7_4",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～ばかりか＝not only.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は英語",
+   "after": "、中国語も話せる。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "ばかりか",
+    "correct": true
+   },
+   {
+    "text": "どころか",
+    "correct": false
+   },
+   {
+    "text": "といっても",
+    "correct": false
+   },
+   {
+    "text": "にしては",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g11"
+   }
+  ]
+ },
+ {
+  "id": "m7_5",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～ばかりに＝just because (neg.).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "一言も言わなかった",
+   "after": "、誤解されてしまった。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "ばかりに",
+    "correct": true
+   },
+   {
+    "text": "おかげで",
+    "correct": false
+   },
+   {
+    "text": "うえに",
+    "correct": false
+   },
+   {
+    "text": "ながら",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g15"
+   }
+  ]
+ },
+ {
+  "id": "m7_6",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～あまり＝out of (too much).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "心配の",
+   "after": "、夜も眠れなかった。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "あまり",
+    "correct": true
+   },
+   {
+    "text": "ものの",
+    "correct": false
+   },
+   {
+    "text": "うえに",
+    "correct": false
+   },
+   {
+    "text": "かぎり",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g20"
+   }
+  ]
+ },
+ {
+  "id": "m7_7",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～うえで＝after doing.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "よく確認した",
+   "after": "、お返事いたします。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "うえで",
+    "correct": true
+   },
+   {
+    "text": "うえは",
+    "correct": false
+   },
+   {
+    "text": "かぎり",
+    "correct": false
+   },
+   {
+    "text": "どころか",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g29"
+   }
+  ]
+ },
+ {
+  "id": "m7_8",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～ことになっている＝it is arranged that.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "会議は9時に始まる",
+   "after": "。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "ことになっている",
+    "correct": true
+   },
+   {
+    "text": "ことはない",
+    "correct": false
+   },
+   {
+    "text": "わけがない",
+    "correct": false
+   },
+   {
+    "text": "どころではない",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g34"
+   }
+  ]
+ },
+ {
+  "id": "m7_9",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～さえ＝even.",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "子供",
+   "after": "知っているような簡単なことだ。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "さえ",
+    "correct": true
+   },
+   {
+    "text": "こそ",
+    "correct": false
+   },
+   {
+    "text": "だけに",
+    "correct": false
+   },
+   {
+    "text": "ながら",
+    "correct": false
+   }
+  ],
+  "tests": [
+   {
+    "kind": "grammar",
+    "id": "g23"
+   }
+  ]
+ },
+ {
+  "id": "m7_10",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～かねる＝cannot (politely).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "申し訳ありませんが、お答え",
+   "after": "。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "しかねます",
+    "correct": true
+   },
+   {
+    "text": "しかねません",
+    "correct": false
+   },
+   {
+    "text": "しきれません",
+    "correct": false
+   },
+   {
+    "text": "せざるをえません",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m7_11",
+  "section": "grammar_form",
+  "jlpt": 2,
+  "explanation": "～かねない＝might (neg. possibility).",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "事故が",
+   "after": "ので、運転には注意してください。",
+   "blank": true
+  },
+  "choices": [
+   {
+    "text": "起こりかねない",
+    "correct": true
+   },
+   {
+    "text": "起こりかねる",
+    "correct": false
+   },
+   {
+    "text": "起こるまい",
+    "correct": false
+   },
+   {
+    "text": "起こりっこない",
+    "correct": false
+   }
+  ],
+  "tests": []
+ },
+ {
+  "id": "m8_0",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「仕事は→最後まで→やり遂げる→べきだ」。★は「やり遂げる」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は引き受けた",
+   "after": "と考えている。",
+   "blank": true
+  },
+  "parts": [
+   "仕事は",
+   "最後まで",
+   "やり遂げる",
+   "べきだ"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "仕事は",
+    "correct": false
+   },
+   {
+    "text": "最後まで",
+    "correct": false
+   },
+   {
+    "text": "やり遂げる",
+    "correct": true
+   },
+   {
+    "text": "べきだ",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_1",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「時間が→かかる→ものの→実現できる」。★は「ものの」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この計画は",
+   "after": "だろう。",
+   "blank": true
+  },
+  "parts": [
+   "時間が",
+   "かかる",
+   "ものの",
+   "実現できる"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "時間が",
+    "correct": false
+   },
+   {
+    "text": "かかる",
+    "correct": false
+   },
+   {
+    "text": "ものの",
+    "correct": true
+   },
+   {
+    "text": "実現できる",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_2",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「忙しい→にもかかわらず→毎日→運動している」。★は「毎日」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼女は",
+   "after": "。",
+   "blank": true
+  },
+  "parts": [
+   "忙しい",
+   "にもかかわらず",
+   "毎日",
+   "運動している"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "忙しい",
+    "correct": false
+   },
+   {
+    "text": "にもかかわらず",
+    "correct": false
+   },
+   {
+    "text": "毎日",
+    "correct": true
+   },
+   {
+    "text": "運動している",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_3",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「ために→私たちに→できることを→考えよう」。★は「できることを」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "環境を守る",
+   "after": "。",
+   "blank": true
+  },
+  "parts": [
+   "ために",
+   "私たちに",
+   "できることを",
+   "考えよう"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "ために",
+    "correct": false
+   },
+   {
+    "text": "私たちに",
+    "correct": false
+   },
+   {
+    "text": "できることを",
+    "correct": true
+   },
+   {
+    "text": "考えよう",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_4",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「プロ→だけに→技術が→ちがう」。★は「技術が」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼は",
+   "after": "。",
+   "blank": true
+  },
+  "parts": [
+   "プロ",
+   "だけに",
+   "技術が",
+   "ちがう"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "プロ",
+    "correct": false
+   },
+   {
+    "text": "だけに",
+    "correct": false
+   },
+   {
+    "text": "技術が",
+    "correct": true
+   },
+   {
+    "text": "ちがう",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_5",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「難しい→ながらも→最後まで→読み終えた」。★は「最後まで」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "この本は",
+   "after": "。",
+   "blank": true
+  },
+  "parts": [
+   "難しい",
+   "ながらも",
+   "最後まで",
+   "読み終えた"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "難しい",
+    "correct": false
+   },
+   {
+    "text": "ながらも",
+    "correct": false
+   },
+   {
+    "text": "最後まで",
+    "correct": true
+   },
+   {
+    "text": "読み終えた",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_6",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「多い→からこそ→正しく→選ぶ」。★は「正しく」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "情報が",
+   "after": "必要がある。",
+   "blank": true
+  },
+  "parts": [
+   "多い",
+   "からこそ",
+   "正しく",
+   "選ぶ"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "多い",
+    "correct": false
+   },
+   {
+    "text": "からこそ",
+    "correct": false
+   },
+   {
+    "text": "正しく",
+    "correct": true
+   },
+   {
+    "text": "選ぶ",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "id": "m8_7",
+  "section": "sentence_order",
+  "jlpt": 2,
+  "explanation": "正順「具体的で→とても→分かり→やすかった」。★は「分かり」。",
+  "tags": [
+   "jlpt:n2",
+   "source:n2-dojo"
+  ],
+  "stem": {
+   "before": "彼の説明は",
+   "after": "。",
+   "blank": true
+  },
+  "parts": [
+   "具体的で",
+   "とても",
+   "分かり",
+   "やすかった"
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "star": 2,
+  "choices": [
+   {
+    "text": "具体的で",
+    "correct": false
+   },
+   {
+    "text": "とても",
+    "correct": false
+   },
+   {
+    "text": "分かり",
+    "correct": true
+   },
+   {
+    "text": "やすかった",
+    "correct": false
+   }
+  ]
+ }
+]

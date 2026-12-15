@@ -1,0 +1,97 @@
+{
+ "theme:society": {
+  "jp": "社会・経済",
+  "en": "Society & Economy"
+ },
+ "theme:environment": {
+  "jp": "環境",
+  "en": "Environment"
+ },
+ "theme:education": {
+  "jp": "教育・研究",
+  "en": "Education & Research"
+ },
+ "theme:work": {
+  "jp": "仕事",
+  "en": "Business & Work"
+ },
+ "theme:human": {
+  "jp": "人間関係・心理",
+  "en": "Human Relations & Psychology"
+ },
+ "theme:change": {
+  "jp": "変化・時間",
+  "en": "Change & Time"
+ },
+ "theme:cause": {
+  "jp": "原因・理由・方法",
+  "en": "Cause, Reason & Method"
+ },
+ "theme:info": {
+  "jp": "情報・コミュニケーション",
+  "en": "Information & Communication"
+ },
+ "theme:verbs": {
+  "jp": "重要動詞＋",
+  "en": "Common N2 Verbs"
+ },
+ "theme:adj": {
+  "jp": "形容詞＋",
+  "en": "Common N2 Adjectives"
+ },
+ "theme:adv": {
+  "jp": "副詞＋",
+  "en": "Common N2 Adverbs"
+ },
+ "theme:nouns2": {
+  "jp": "日常名詞＋",
+  "en": "Everyday N2 Nouns"
+ },
+ "connector:0": {
+  "jp": "逆接",
+  "en": "Contrast (main point often follows)"
+ },
+ "connector:1": {
+  "jp": "因果",
+  "en": "Cause / Effect"
+ },
+ "connector:2": {
+  "jp": "言い換え",
+  "en": "Restatement (main point follows)"
+ },
+ "connector:3": {
+  "jp": "追加",
+  "en": "Addition"
+ },
+ "connector:4": {
+  "jp": "程度・強調",
+  "en": "Degree / Emphasis"
+ },
+ "connector:5": {
+  "jp": "可能性・否定",
+  "en": "Probability / Negation"
+ },
+ "connector:6": {
+  "jp": "時・順序",
+  "en": "Time / Sequence"
+ },
+ "affix:0": {
+  "jp": "否定の接頭辞",
+  "en": "Negation Prefixes",
+  "note": "不 = not · 無 = without · 非 = non- · 未 = not yet"
+ },
+ "affix:1": {
+  "jp": "抽象の接尾辞",
+  "en": "Abstraction Suffixes",
+  "note": "〜化 = -ization · 〜性 = -ness · 〜的 = -al / -ic"
+ },
+ "affix:2": {
+  "jp": "人の接尾辞",
+  "en": "Person Suffixes",
+  "note": "〜者 = -er · 〜家 = expert · 〜員 = staff · 〜士 = certified pro"
+ },
+ "compound": {
+  "jp": "複合動詞",
+  "en": "Compound verbs"
+ }
+}

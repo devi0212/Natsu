@@ -1,0 +1,334 @@
+[
+ {
+  "id": "kw_saru",
+  "text": "猿[さる]も木[き]から落[お]ちる",
+  "literal": "Even monkeys fall from trees.",
+  "meaning": "Even experts make mistakes.",
+  "equivalent": "Even Homer nods.",
+  "example": {
+   "jp": "「プロの料理人でも失敗するんだね。」「猿も木から落ちるって言うでしょう。」",
+   "en": "\"So even professional chefs mess up.\" \"Well, even monkeys fall from trees.\""
+  },
+  "tags": [
+   "kotowaza",
+   "theme:mistakes"
+  ]
+ },
+ {
+  "id": "kw_ishi",
+  "text": "石[いし]の上[うえ]にも三年[さんねん]",
+  "literal": "Even a cold stone warms up if you sit on it for three years.",
+  "meaning": "Patience and perseverance pay off.",
+  "equivalent": "Perseverance prevails.",
+  "example": {
+   "jp": "最初は大変でも、石の上にも三年だよ。",
+   "en": "It's hard at first, but patience pays off."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:effort"
+  ]
+ },
+ {
+  "id": "kw_nanakorobi",
+  "text": "七転[ななころ]び八起[やお]き",
+  "literal": "Fall down seven times, get up eight.",
+  "meaning": "Keep getting back up after failure.",
+  "equivalent": "If at first you don't succeed, try, try again.",
+  "example": {
+   "jp": "何[なん]度[ど]失敗[しっぱい]しても、七転[ななころ]び八起[やお]きの気持[きも]ちでがんばろう。",
+   "en": "However many times we fail, let's keep going and get back up every time."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:effort"
+  ]
+ },
+ {
+  "id": "kw_hanayori",
+  "text": "花[はな]より団子[だんご]",
+  "literal": "Dumplings over flowers.",
+  "meaning": "Preferring practical things (like food) to beauty.",
+  "equivalent": "Bread is better than the songs of birds.",
+  "example": {
+   "jp": "花見に行ったのに、友達は花より団子で食べてばかりいた。",
+   "en": "We went cherry-blossom viewing, but my friend just kept eating."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:food"
+  ]
+ },
+ {
+  "id": "kw_isogaba",
+  "text": "急[いそ]がば回[まわ]れ",
+  "literal": "If you're in a hurry, take the long way round.",
+  "meaning": "The safe, careful way is often the fastest.",
+  "equivalent": "More haste, less speed.",
+  "example": {
+   "jp": "急がば回れで、基本からしっかり勉強しよう。",
+   "en": "Slow and steady: let's study the basics properly."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:effort"
+  ]
+ },
+ {
+  "id": "kw_nekonikoban",
+  "text": "猫[ねこ]に小判[こばん]",
+  "literal": "Gold coins to a cat.",
+  "meaning": "Giving something valuable to someone who can't appreciate it.",
+  "equivalent": "Pearls before swine.",
+  "example": {
+   "jp": "高いカメラを買っても使わないなら、猫に小判だ。",
+   "en": "An expensive camera you never use is wasted on you."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:animals"
+  ]
+ },
+ {
+  "id": "kw_juunin",
+  "text": "十人[じゅうにん]十色[といろ]",
+  "literal": "Ten people, ten colours.",
+  "meaning": "Everyone has their own tastes and ideas.",
+  "equivalent": "To each their own.",
+  "example": {
+   "jp": "好[す]きな音楽[おんがく]は十人[じゅうにん]十色[といろ]だ。",
+   "en": "Everyone likes different music."
+  },
+  "tags": [
+   "kotowaza",
+   "yojijukugo",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_chiri",
+  "text": "塵[ちり]も積[つ]もれば山[やま]となる",
+  "literal": "Even dust, piled up, becomes a mountain.",
+  "meaning": "Small things add up.",
+  "equivalent": "Many a little makes a mickle.",
+  "example": {
+   "jp": "毎日[まいにち]少[すこ]しずつ貯金[ちょきん]すれば、塵[ちり]も積[つ]もれば山[やま]となるよ。",
+   "en": "Save a little every day and it adds up."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:effort"
+  ]
+ },
+ {
+  "id": "kw_inonaka",
+  "text": "井[い]の中[なか]の蛙[かわず]大海[たいかい]を知[し]らず",
+  "literal": "A frog in a well knows nothing of the great ocean.",
+  "meaning": "Someone with a narrow view of the world.",
+  "equivalent": "A big fish in a small pond.",
+  "example": {
+   "jp": "海外に住んでみて、井の中の蛙だったと気づいた。",
+   "en": "Living abroad, I realised how small my world had been."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:animals"
+  ]
+ },
+ {
+  "id": "kw_amefutte",
+  "text": "雨[あめ]降[ふ]って地[じ]固[かた]まる",
+  "literal": "After rain, the ground hardens.",
+  "meaning": "Things become stronger after trouble.",
+  "equivalent": "After a storm comes a calm.",
+  "example": {
+   "jp": "けんかした後[あと]、二人[ふたり]はもっと仲良[なかよ]くなった。雨[あめ]降[ふ]って地[じ]固[かた]まるだね。",
+   "en": "After their fight, the two became even closer."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_isseki",
+  "text": "一石[いっせき]二鳥[にちょう]",
+  "literal": "One stone, two birds.",
+  "meaning": "Getting two results from one action.",
+  "equivalent": "Kill two birds with one stone.",
+  "example": {
+   "jp": "歩[ある]いて通勤[つうきん]すれば、運動[うんどう]にもなるし交通費[こうつうひ]も節約[せつやく]できて一石[いっせき]二鳥[にちょう]だ。",
+   "en": "Walking to work is exercise and saves on fares: two birds with one stone."
+  },
+  "tags": [
+   "kotowaza",
+   "yojijukugo"
+  ]
+ },
+ {
+  "id": "kw_kuchiwa",
+  "text": "口[くち]は災[わざわ]いの元[もと]",
+  "literal": "The mouth is the source of disaster.",
+  "meaning": "Careless words cause trouble.",
+  "equivalent": "Loose lips sink ships.",
+  "example": {
+   "jp": "余計なことは言わないほうがいい。口は災いの元だよ。",
+   "en": "Better not say too much. Careless words cause trouble."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_deru",
+  "text": "出[で]る杭[くい]は打[う]たれる",
+  "literal": "The nail that sticks out gets hammered down.",
+  "meaning": "People who stand out get criticised.",
+  "equivalent": "The tall poppy gets cut down.",
+  "example": {
+   "jp": "出る杭は打たれると言うけど、自分の意見は大切にしたい。",
+   "en": "They say the nail that sticks out gets hammered, but I want to stand by my opinions."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_narau",
+  "text": "習[なら]うより慣[な]れろ",
+  "literal": "Get used to it rather than learn it.",
+  "meaning": "You learn by doing, not by studying.",
+  "equivalent": "Practice makes perfect.",
+  "example": {
+   "jp": "習うより慣れろで、間違えてもたくさん話してみよう。",
+   "en": "You learn by doing, so let's talk a lot, mistakes and all."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:learning"
+  ]
+ },
+ {
+  "id": "kw_hyakubun",
+  "text": "百聞[ひゃくぶん]は一見[いっけん]に如[し]かず",
+  "literal": "Hearing a hundred times is not as good as seeing once.",
+  "meaning": "Seeing for yourself beats hearing about it.",
+  "equivalent": "Seeing is believing.",
+  "example": {
+   "jp": "百聞は一見に如かず。京都は写真よりずっときれいだった。",
+   "en": "Seeing is believing: Kyoto was far more beautiful than in photos."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:learning"
+  ]
+ },
+ {
+  "id": "kw_keizoku",
+  "text": "継続[けいぞく]は力[ちから]なり",
+  "literal": "Continuing is strength.",
+  "meaning": "Keeping at something is what makes you strong.",
+  "equivalent": "Slow and steady wins the race.",
+  "example": {
+   "jp": "毎日[まいにち]十[じゅっ]分[ぷん]でもいいから続[つづ]けよう。継続[けいぞく]は力[ちから]なりだ。",
+   "en": "Even ten minutes a day is fine: keep going. Persistence is power."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:learning"
+  ]
+ },
+ {
+  "id": "kw_warau",
+  "text": "笑[わら]う門[かど]には福[ふく]来[きた]る",
+  "literal": "Good fortune comes to the gate of those who laugh.",
+  "meaning": "Happiness comes to cheerful people.",
+  "equivalent": "Laugh and the world laughs with you.",
+  "example": {
+   "jp": "あの家族[かぞく]はいつも笑[わら]っている。笑[わら]う門[かど]には福[ふく]来[きた]るだね。",
+   "en": "That family is always laughing. Good luck follows cheerful people."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_nito",
+  "text": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ず",
+  "literal": "Chase two rabbits and you won't catch even one.",
+  "meaning": "Trying to do two things at once, you achieve neither.",
+  "equivalent": "Jack of all trades, master of none.",
+  "example": {
+   "jp": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ず。まずは一[ひと]つの試験[しけん]に集中[しゅうちゅう]しよう。",
+   "en": "Chase two rabbits and you catch none. Let's focus on one exam first."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:animals"
+  ]
+ },
+ {
+  "id": "kw_anzuru",
+  "text": "案[あん]ずるより産[う]むが易[やす]し",
+  "literal": "Giving birth is easier than worrying about it.",
+  "meaning": "Doing something is easier than worrying about it.",
+  "equivalent": "The anticipation is worse than the event.",
+  "example": {
+   "jp": "心配していたけど、やってみたら簡単だった。案ずるより産むが易しだね。",
+   "en": "I was worried, but it was easy once I tried."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:effort"
+  ]
+ },
+ {
+  "id": "kw_nekonote",
+  "text": "猫[ねこ]の手[て]も借[か]りたい",
+  "literal": "So busy you'd even borrow a cat's paws.",
+  "meaning": "Extremely busy; you'd take any help.",
+  "equivalent": "Rushed off your feet.",
+  "example": {
+   "jp": "年末は忙しくて、猫の手も借りたいくらいだ。",
+   "en": "The end of the year is so busy I'd take help from a cat."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:animals"
+  ]
+ },
+ {
+  "id": "kw_shiranuga",
+  "text": "知[し]らぬが仏[ほとけ]",
+  "literal": "Not knowing is Buddha.",
+  "meaning": "Some things are better not known.",
+  "equivalent": "Ignorance is bliss.",
+  "example": {
+   "jp": "本当[ほんとう]の値段[ねだん]は聞[き]かないでおこう。知[し]らぬが仏[ほとけ]だよ。",
+   "en": "Let's not ask the real price. Ignorance is bliss."
+  },
+  "tags": [
+   "kotowaza",
+   "theme:people"
+  ]
+ },
+ {
+  "id": "kw_ichigo",
+  "text": "一期[いちご]一会[いちえ]",
+  "literal": "One time, one meeting.",
+  "meaning": "Treasure each meeting, because it will never happen the same way again.",
+  "equivalent": "Cherish the moment.",
+  "example": {
+   "jp": "旅[たび]で出会[であ]った人[ひと]との時間[じかん]は一期[いちご]一会[いちえ]だと思[おも]う。",
+   "en": "I think time with people you meet while travelling is a once-in-a-lifetime thing."
+  },
+  "tags": [
+   "kotowaza",
+   "yojijukugo",
+   "theme:people"
+  ]
+ }
+]

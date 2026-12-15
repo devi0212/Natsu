@@ -1,0 +1,4 @@
+{
+ "_comment": "Hand-written grammar match rules, used where deriving from the pattern text is not enough. Merged into grammar.json by scripts/import_n2dojo.mjs. Step keys: surface, suffix, lemma, text, pos, optional (see core/src/natsu_core/grammar.py).",
+ "g27": [[{"suffix": "まみれ"}]]
+}
