@@ -11,8 +11,9 @@ from pathlib import Path
 DEFAULT_DIR = Path(__file__).resolve().parents[2] / "content"
 
 # Files the app may fetch through /api/content/{name}. Sources and overrides stay private.
-PUBLIC = ["words", "kanji", "grammar", "grammar_more", "readings", "stories", "listening",
-          "exam", "exam_sections", "kotowaza", "tags", "decks"]
+PUBLIC = ["words", "words_more", "vocab", "kanji", "kanji_jlpt", "grammar", "grammar_more",
+          "readings", "stories", "listening", "exam", "exam_sections", "kotowaza", "phrases",
+          "tags", "decks"]
 
 
 @dataclass
@@ -43,10 +44,12 @@ def load(root: Path | None = None) -> Content:
     c.grammar_info = {g["id"]: {"pattern": g["pattern"], "meaning": g["meaning"],
                                 "group": g.get("group", ""), "jlpt": g.get("jlpt")}
                       for g in c.grammar}
-    for w in c.files.get("words", []):
-        c.word_ids.setdefault(w["word"], w["id"])
-        if w.get("jlpt"):
-            c.word_levels.setdefault(w["word"], w["jlpt"])
+    # vocab (graded N5–N2) first, so a word's level is its JLPT list level
+    for name in ("vocab", "words", "words_more"):
+        for w in c.files.get(name, []):
+            c.word_ids.setdefault(w["word"], w["id"])
+            if w.get("jlpt"):
+                c.word_levels.setdefault(w["word"], w["jlpt"])
     return c
 
 

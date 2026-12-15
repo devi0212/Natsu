@@ -38,6 +38,25 @@ def test_furigana_matches_handwritten_content():
     assert nc.furigana("振り返ると感慨深い。") == "振[ふ]り返[かえ]ると感慨[かんがい]深[ぶか]い。"
 
 
+@pytest.mark.parametrize("text,expected", [
+    ("一匹", "一[いっ]匹[ぴき]"), ("三匹", "三[さん]匹[びき]"), ("六本", "六[ろっ]本[ぽん]"),
+    ("五本", "五[ご]本[ほん]"), ("三十分", "三十[さんじゅっ]分[ぷん]"), ("四分", "四[よん]分[ぷん]"),
+    ("一回", "一[いっ]回[かい]"), ("三階", "三[さん]階[がい]"), ("十杯", "十[じゅっ]杯[ぱい]"),
+    ("九回", "九[きゅう]回[かい]"),
+])
+def test_counter_readings(text, expected):
+    assert nc.furigana(text) == expected
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("私は", "私[わたし]は"), ("明日", "明日[あした]"), ("日曜日", "日曜[にちよう]日[び]"),
+    ("富士山", "富士[ふじ]山[さん]"), ("何も", "何[なに]も"), ("何と", "何[なん]と"),
+    ("和菓子", "和[わ]菓子[がし]"), ("一期一会", "一[いち]期[ご]一会[いちえ]"),
+])
+def test_context_readings(text, expected):
+    assert nc.furigana(text) == expected
+
+
 def test_nihon_not_nippon():
     assert nc.furigana("日本語を勉強する") == "日本[にほん]語[ご]を勉強[べんきょう]する"
     assert nc.furigana("日本に行く").startswith("日本[にほん]")
@@ -107,12 +126,17 @@ def test_every_grammar_point_is_found_in_its_own_example():
 @pytest.mark.skipif(not (CONTENT / "grammar.json").exists(), reason="run the importer first")
 def test_examples_have_no_surprise_grammar_hits():
     grammar = _all_grammar()
+    levels = {g["id"]: g.get("jlpt") for g in grammar}
     surprises = []
     for g in grammar:
         text = furi.strip(g["examples"][0]["jp"])
+        allowed = {g["id"], *g["examples"][0].get("also", [])}
+        level = g.get("jlpt") or 1
         for h in nc.find_in_text(text, grammar):
-            if h.grammar_id != g["id"]:
-                surprises.append((g["pattern"], h.grammar_id, text[h.start:h.end]))
+            # harder sentences naturally contain easier grammar (N2 examples use ～ている)
+            if h.grammar_id in allowed or (levels.get(h.grammar_id) or 1) > level:
+                continue
+            surprises.append((g["pattern"], h.grammar_id, text[h.start:h.end]))
     assert surprises == []
 
 

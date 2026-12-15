@@ -1,0 +1,182 @@
+[
+ {
+  "id": "ph_0_0",
+  "jp": "私はベジタリアンです。肉や魚は食べられません。",
+  "kana": "わたし は べじたりあん です。にく や さかな は たべられません。",
+  "en": "I am vegetarian. I cannot eat meat or fish.",
+  "note": "",
+  "scene": "Vegetarian & Dietary Safety",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_0_1",
+  "jp": "このスープにかつお出汁や豚骨は入っていますか？",
+  "kana": "この すーぷ に かつおだし や とんこつ は はいっていますか？",
+  "en": "Does this soup contain bonito dashi or pork bone broth?",
+  "note": "Crucial question for ramen, udon, and miso soups!",
+  "scene": "Vegetarian & Dietary Safety",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_0_2",
+  "jp": "肉や魚、出汁を抜いて作っていただけますか？",
+  "kana": "にく や さかな、だし を ぬいて つくって いただけますか？",
+  "en": "Could you please prepare this without meat, fish, or dashi?",
+  "note": "",
+  "scene": "Vegetarian & Dietary Safety",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_0_3",
+  "jp": "昆布だしや野菜のスープはありますか？",
+  "kana": "こんぶだし や やさい の すーぷ は ありますか？",
+  "en": "Do you have kelp dashi or vegetable soup options?",
+  "note": "",
+  "scene": "Vegetarian & Dietary Safety",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_0_4",
+  "jp": "このデザートにゼラチンは入っていますか？",
+  "kana": "この でざーと に ぜらちん は はいっていますか？",
+  "en": "Does this dessert contain gelatin?",
+  "note": "Common in puddings, mousses, and jellies.",
+  "scene": "Vegetarian & Dietary Safety",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_1_0",
+  "jp": "駅への一番近い出口はどちらですか？",
+  "kana": "えき への いちばん ちかい でぐち は どちら ですか？",
+  "en": "Which exit is closest towards the station?",
+  "note": "",
+  "scene": "Commute & Navigation",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_1_1",
+  "jp": "日本橋のオフィスへ行きたいのですが、どの改札ですか？",
+  "kana": "にほんばし の おふぃす へ いきたい のですが、どの かいさつ ですか？",
+  "en": "I need to get to Nihonbashi, which ticket gate should I use?",
+  "note": "",
+  "scene": "Commute & Navigation",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_1_2",
+  "jp": "東京メトロ東西線（または日比谷線）の乗り場はどこですか？",
+  "kana": "とうきょう めとろ とうざいせん（または ひびやせん）の のりば は どこ ですか？",
+  "en": "Where is the Tokyo Metro Tozai Line (or Hibiya Line) platform?",
+  "note": "",
+  "scene": "Commute & Navigation",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_2_0",
+  "jp": "BL（ボーイズラブ）や同人誌の売り場は何階ですか？",
+  "kana": "びーえる（ぼーいずらぶ）や どうじんし の うりば は なんかい ですか？",
+  "en": "Which floor is the Boys Love (BL) and doujinshi section on?",
+  "note": "Essential for Animate Ikebukuro Flagship & K-Books!",
+  "scene": "Anime, BL, Otome & Fandom",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_2_1",
+  "jp": "『恋と深空』のグッズはどこにありますか？",
+  "kana": "『こい と しんくう』の ぐっず は どこ に ありますか？",
+  "en": "Where is the merchandise for 'Love and Deepspace'?",
+  "note": "",
+  "scene": "Anime, BL, Otome & Fandom",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_2_2",
+  "jp": "免税（Tax-Free）の手続きは可能ですか？",
+  "kana": "めんぜい（たくすふりー）の てつづき は かのう ですか？",
+  "en": "Can I process tax-free shopping here?",
+  "note": "",
+  "scene": "Anime, BL, Otome & Fandom",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_2_3",
+  "jp": "取り置きや予約はできますか？",
+  "kana": "とりおき や よやく は できますか？",
+  "en": "Can I place a reservation or hold on this item?",
+  "note": "",
+  "scene": "Anime, BL, Otome & Fandom",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_3_0",
+  "jp": "予約なしでも入れますか？",
+  "kana": "よやく なし でも はいれますか？",
+  "en": "Can I enter without a reservation?",
+  "note": "",
+  "scene": "Wagashi & Cafe Etiquette",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_3_1",
+  "jp": "秋限定の和菓子やお茶のおすすめは何ですか？",
+  "kana": "あき げんてい の わがし や おちゃ の おすすめ は なん ですか？",
+  "en": "What seasonal autumn wagashi sweets or tea do you recommend?",
+  "note": "",
+  "scene": "Wagashi & Cafe Etiquette",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ },
+ {
+  "id": "ph_3_2",
+  "jp": "お持ち帰りでお願いします。",
+  "kana": "おもちかえり で おねがいします。",
+  "en": "Take-out, please.",
+  "note": "",
+  "scene": "Wagashi & Cafe Etiquette",
+  "tags": [
+   "phrase",
+   "source:momiji"
+  ]
+ }
+]

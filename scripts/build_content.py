@@ -48,10 +48,27 @@ def build_stories(log: list[str]) -> list[dict]:
 
 
 def build_grammar_more(log: list[str]) -> list[dict]:
-    items = json.loads((SRC / "grammar_more.json").read_text(encoding="utf-8"))
+    items = []
+    for name in ("grammar_basic.json", "grammar_more.json"):
+        items += json.loads((SRC / name).read_text(encoding="utf-8"))
     for g in items:
         for ex in g["examples"]:
             ex["jp"] = furi(ex["jp"], log)
+    return items
+
+
+def build_words_more(log: list[str]) -> list[dict]:
+    items = json.loads((SRC / "momiji_words.json").read_text(encoding="utf-8"))
+    for w in items:
+        for ex in w.get("examples", []):
+            ex["jp"] = furi(ex["jp"], log)
+    return items
+
+
+def build_phrases(log: list[str]) -> list[dict]:
+    items = json.loads((SRC / "phrases.json").read_text(encoding="utf-8"))
+    for p in items:
+        p["jp"] = furi(p["jp"], log)
     return items
 
 
@@ -65,6 +82,8 @@ def main() -> int:
     write("kotowaza.json", build_kotowaza(log))
     write("stories.json", build_stories(log))
     write("grammar_more.json", build_grammar_more(log))
+    write("words_more.json", build_words_more(log))
+    write("phrases.json", build_phrases(log))
     if "-v" in sys.argv:
         print("\n--- generated readings (check these) ---")
         print("\n".join(log))

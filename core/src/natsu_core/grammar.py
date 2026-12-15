@@ -10,6 +10,7 @@ list of steps, and each step matches ONE token:
     {"text": ["で", "だ"]}     any of surface/lemma/readings is listed
                                 (what derive() produces)
     {"pos": "Verb"}            English part of speech
+    {"pos2": "接続助詞"}        UniDic's finer class (から "because" vs から "from")
     {"optional": true}         may be skipped
 
 Matches must start and end on token boundaries, so ながら never fires inside
@@ -94,6 +95,8 @@ def _step_ok(step: Step, tok: Token) -> bool:
     if "lemma" in step and tok.lemma != step["lemma"]:
         return False
     if "pos" in step and tok.pos != step["pos"]:
+        return False
+    if "pos2" in step and (len(tok.pos_detail) < 2 or tok.pos_detail[1] != step["pos2"]):
         return False
     return True
 

@@ -51,7 +51,85 @@ def _f(feature, name: str) -> str:
 # surface -> (UniDic's reading, the usual one)
 _LEARNER_READINGS = {
     "日本": ("にっぽん", "にほん"),
+    "私": ("わたくし", "わたし"),
+    "明日": ("あす", "あした"),
 }
+
+# Readings that depend on the neighbouring token.
+# (surfaces of a token run, index of the token to fix, new reading)
+_SEQUENCE_READINGS = [
+    (("富士", "山"), 1, "さん"),
+    (("和", "菓子"), 1, "がし"),
+    (("一", "期", "一会"), 1, "ご"),
+    (("何", "も"), 0, "なに"),
+]
+
+# Counter sound changes. For each counter: the counter's reading after a number
+# ending in 1/3/4/6/8/10, and which of those numbers become small-っ (いっ, ろっ…).
+_NUM_LAST = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+_SOKUON = {1: ("いち", "いっ"), 6: ("ろく", "ろっ"), 8: ("はち", "はっ"), 10: ("じゅう", "じゅっ")}
+_NUM_READING = {1: "いち", 2: "に", 3: "さん", 4: "よん", 5: "ご", 6: "ろく", 7: "なな", 8: "はち", 9: "きゅう", 10: "じゅう"}
+_COUNTER_BASE = {"匹": "ひき", "本": "ほん", "杯": "はい", "分": "ふん", "回": "かい", "個": "こ",
+                 "階": "かい", "軒": "けん", "冊": "さつ", "歳": "さい", "足": "そく"}
+_COUNTERS: dict[str, tuple[dict[int, str], set[int]]] = {
+    #        counter reading by number                       numbers that take っ
+    "匹": ({1: "ぴき", 3: "びき", 6: "ぴき", 8: "ぴき", 10: "ぴき"}, {1, 6, 8, 10}),
+    "本": ({1: "ぽん", 3: "ぼん", 6: "ぽん", 8: "ぽん", 10: "ぽん"}, {1, 6, 8, 10}),
+    "杯": ({1: "ぱい", 3: "ばい", 6: "ぱい", 8: "ぱい", 10: "ぱい"}, {1, 6, 8, 10}),
+    "分": ({1: "ぷん", 3: "ぷん", 4: "ぷん", 6: "ぷん", 8: "ぷん", 10: "ぷん"}, {1, 6, 8, 10}),
+    "回": ({}, {1, 6, 8, 10}),
+    "個": ({}, {1, 6, 8, 10}),
+    "階": ({3: "がい"}, {1, 6, 8, 10}),
+    "軒": ({3: "げん"}, {1, 6, 8, 10}),
+    "冊": ({}, {1, 8, 10}),
+    "歳": ({}, {1, 8, 10}),
+    "足": ({3: "ぞく"}, {1, 8, 10}),
+}
+
+
+def _retoken(t: "Token", reading: str) -> None:
+    t.reading = reading
+    t.furi = furi.to_markup(furi.align(t.surface, reading)) if reading != t.surface else t.surface
+
+
+def _fix_sequences(toks: list["Token"]) -> None:
+    for seq, idx, new in _SEQUENCE_READINGS:
+        n = len(seq)
+        for i in range(len(toks) - n + 1):
+            if tuple(t.surface for t in toks[i:i + n]) == seq:
+                _retoken(toks[i + idx], new)
+    # one token that is number + counter (UniDic reads 三本 as the surname みもと)
+    for t in toks:
+        s = t.surface
+        if len(s) == 2 and s[0] in _NUM_LAST and s[1] in _COUNTERS:
+            n = _NUM_LAST[s[0]]
+            num = _NUM_READING[n]
+            counter_readings, sokuon = _COUNTERS[s[1]]
+            if n in sokuon:
+                num = _SOKUON[n][1]
+            _retoken(t, num + counter_readings.get(n, _COUNTER_BASE[s[1]]))
+    for i in range(1, len(toks)):
+        prev, cur = toks[i - 1], toks[i]
+        if prev.end != cur.start:
+            continue
+        # 日曜日, 金曜日 …: 日 after ～曜 is び
+        if cur.surface == "日" and prev.surface.endswith("曜") and cur.reading == "ひ":
+            _retoken(cur, "び")
+            continue
+        rule = _COUNTERS.get(cur.surface)
+        if not rule or not prev.surface or prev.surface[-1] not in _NUM_LAST:
+            continue
+        n = _NUM_LAST[prev.surface[-1]]
+        counter_readings, sokuon = rule
+        _retoken(cur, counter_readings.get(n, _COUNTER_BASE[cur.surface]))
+        if n == 4 and prev.reading.endswith("し"):
+            _retoken(prev, prev.reading[:-1] + "よん")
+        elif n == 9 and prev.reading.endswith("く") and not prev.reading.endswith("きゅう"):
+            _retoken(prev, prev.reading[:-1] + "きゅう")
+        if n in sokuon:
+            plain, small = _SOKUON[n]
+            if prev.reading.endswith(plain):
+                _retoken(prev, prev.reading[: -len(plain)] + small)
 
 
 def _fix_reading(lemma: str, surface: str, reading: str) -> str:
@@ -91,6 +169,7 @@ def tokenize(text: str) -> list[Token]:
             start=start,
             end=pos,
         ))
+    _fix_sequences(out)
     return out
 
 

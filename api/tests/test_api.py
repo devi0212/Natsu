@@ -14,6 +14,7 @@ def test_health_counts_content():
     assert r.status_code == 200
     counts = r.json()["counts"]
     assert counts["words"] == 424 and counts["grammar"] == 46 and counts["kotowaza"] >= 20
+    assert counts["vocab"] > 4000 and counts["kanji_jlpt"] > 800 and counts["phrases"] >= 10
 
 
 def test_analyze_returns_reader_data():
@@ -80,3 +81,13 @@ def test_cors_allows_local_web_app():
     r = client.options("/api/analyze", headers={
         "Origin": "http://localhost:5173", "Access-Control-Request-Method": "POST"})
     assert r.headers.get("access-control-allow-origin") == "http://localhost:5173"
+
+
+def test_content_is_gzipped():
+    r = client.get("/api/content/vocab", headers={"Accept-Encoding": "gzip"})
+    assert r.headers.get("content-encoding") == "gzip"
+
+
+def test_word_levels_come_from_jlpt_lists():
+    d = client.post("/api/analyze", json={"text": "青い空を見る。"}).json()
+    assert d["level"]["jlpt"].get("5", 0) >= 2

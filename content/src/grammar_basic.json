@@ -1,0 +1,1017 @@
+[
+ {
+  "id": "gb_masen",
+  "pattern": "～ません",
+  "meaning": "polite negative: don't / won't",
+  "group": "丁寧形 Polite forms",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "私は肉を食べません。",
+    "en": "I don't eat meat."
+   }
+  ],
+  "match": [
+   [
+    {
+     "lemma": "ます"
+    },
+    {
+     "surface": "ん"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_mashita",
+  "pattern": "～ました",
+  "meaning": "polite past: did",
+  "group": "丁寧形 Polite forms",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "昨日、映画を見ました。",
+    "en": "I watched a film yesterday."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "まし"
+    },
+    {
+     "surface": "た"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_mashou",
+  "pattern": "～ましょう",
+  "meaning": "let's ~ (polite suggestion)",
+  "group": "丁寧形 Polite forms",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "一緒に帰りましょう。",
+    "en": "Let's go home together."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "ましょ"
+    },
+    {
+     "surface": "う"
+    }
+   ],
+   [
+    {
+     "surface": "ましょう"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tai",
+  "pattern": "～たい",
+  "meaning": "want to ~",
+  "group": "希望 Wanting",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "日本へ行きたいです。",
+    "en": "I want to go to Japan."
+   }
+  ],
+  "match": [
+   [
+    {
+     "lemma": "たい",
+     "pos": "Auxiliary"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tekudasai",
+  "pattern": "～てください",
+  "meaning": "please do ~",
+  "group": "依頼 Requests",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "ここに名前を書いてください。",
+    "en": "Please write your name here."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "lemma": "くださる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_naidekudasai",
+  "pattern": "～ないでください",
+  "meaning": "please don't ~",
+  "group": "依頼 Requests",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "ここでたばこを吸わないでください。",
+    "en": "Please don't smoke here."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "ない"
+    },
+    {
+     "text": [
+      "で"
+     ]
+    },
+    {
+     "lemma": "くださる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_teiru",
+  "pattern": "～ている",
+  "meaning": "be ~ing (ongoing action) / resulting state",
+  "group": "て形 Te-form",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "今、雨が降っている。",
+    "en": "It's raining now."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ],
+     "pos": "Particle"
+    },
+    {
+     "lemma": "いる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_temoii",
+  "pattern": "～てもいい",
+  "meaning": "may ~, it's OK to ~ (permission)",
+  "group": "許可 Permission",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "ここで写真を撮ってもいいですか。",
+    "en": "May I take photos here?"
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "surface": "も"
+    },
+    {
+     "text": [
+      "いい",
+      "よい",
+      "良い"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_kara_reason",
+  "pattern": "～から（理由）",
+  "meaning": "because ~ (reason comes first)",
+  "group": "理由 Reasons",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "暑いから、窓を開けました。",
+    "en": "It was hot, so I opened the window.",
+    "also": [
+     "gb_mashita"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "から",
+     "pos2": "接続助詞"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_maeni",
+  "pattern": "～前に",
+  "meaning": "before ~",
+  "group": "時 Time",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "寝る前に歯を磨きます。",
+    "en": "I brush my teeth before I sleep."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "前"
+    },
+    {
+     "surface": "に"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_atode",
+  "pattern": "～後で",
+  "meaning": "after ~",
+  "group": "時 Time",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "食事の後で、散歩しましょう。",
+    "en": "Let's take a walk after the meal.",
+    "also": [
+     "gb_mashou"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "後"
+    },
+    {
+     "surface": "で"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_nohouga",
+  "pattern": "～のほうが",
+  "meaning": "~ is more … (comparison: AよりBのほうが)",
+  "group": "比較 Comparing",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "犬より猫のほうが好きです。",
+    "en": "I like cats more than dogs."
+   }
+  ]
+ },
+ {
+  "id": "gb_deshou",
+  "pattern": "～でしょう",
+  "meaning": "probably ~; ~, right?",
+  "group": "推量 Guessing",
+  "jlpt": 5,
+  "examples": [
+   {
+    "jp": "明日は晴れるでしょう。",
+    "en": "It will probably be sunny tomorrow."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "でしょ"
+    },
+    {
+     "surface": "う"
+    }
+   ],
+   [
+    {
+     "surface": "でしょう"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tsumori",
+  "pattern": "～つもり",
+  "meaning": "intend to ~, plan to ~",
+  "group": "意志 Intention",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "来年、日本に行くつもりです。",
+    "en": "I plan to go to Japan next year."
+   }
+  ]
+ },
+ {
+  "id": "gb_tara",
+  "pattern": "～たら",
+  "meaning": "if ~ / when ~ (after it happens)",
+  "group": "条件 Conditions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "雨が降ったら、家にいます。",
+    "en": "If it rains, I'll stay home."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "たら"
+    }
+   ],
+   [
+    {
+     "surface": "だら"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_ba",
+  "pattern": "～ば",
+  "meaning": "if ~ (conditional)",
+  "group": "条件 Conditions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "安ければ、買います。",
+    "en": "If it's cheap, I'll buy it."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "ば",
+     "pos": "Particle"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_nara",
+  "pattern": "～なら",
+  "meaning": "if it's ~ / if you're going to ~",
+  "group": "条件 Conditions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "京都に行くなら、秋がいいですよ。",
+    "en": "If you're going to Kyoto, autumn is best."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "なら"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_temo",
+  "pattern": "～ても",
+  "meaning": "even if ~",
+  "group": "条件 Conditions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "雨が降っても、行きます。",
+    "en": "Even if it rains, I'll go."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ],
+     "pos": "Particle"
+    },
+    {
+     "surface": "も"
+    },
+    {
+     "surface": "、"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_teoku",
+  "pattern": "～ておく",
+  "meaning": "do ~ in advance / leave it ~",
+  "group": "て形 Te-form",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "旅行の前にホテルを予約しておく。",
+    "en": "I'll book the hotel before the trip.",
+    "also": [
+     "gb_maeni"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "text": [
+      "おく",
+      "置く"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_temiru",
+  "pattern": "～てみる",
+  "meaning": "try doing ~",
+  "group": "て形 Te-form",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "この服を着てみてもいいですか。",
+    "en": "May I try on these clothes?",
+    "also": [
+     "gb_temoii"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "text": [
+      "みる",
+      "見る"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tekureru",
+  "pattern": "～てくれる",
+  "meaning": "someone does ~ for me",
+  "group": "授受 Giving & receiving",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "友達が本を貸してくれた。",
+    "en": "My friend lent me a book."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "lemma": "くれる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_temorau",
+  "pattern": "～てもらう",
+  "meaning": "have someone do ~ (for me)",
+  "group": "授受 Giving & receiving",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "先生に作文を直してもらった。",
+    "en": "I had my teacher correct my essay."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "lemma": "もらう"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_teageru",
+  "pattern": "～てあげる",
+  "meaning": "do ~ for someone",
+  "group": "授受 Giving & receiving",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "妹に宿題を教えてあげた。",
+    "en": "I helped my little sister with her homework."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "lemma": "あげる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_noni",
+  "pattern": "～のに",
+  "meaning": "although ~ (with surprise or regret)",
+  "group": "逆接 Contrast",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "日曜日なのに、仕事に行った。",
+    "en": "Even though it was Sunday, I went to work."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "のに"
+    }
+   ],
+   [
+    {
+     "surface": "の"
+    },
+    {
+     "surface": "に"
+    },
+    {
+     "surface": "、"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_shi",
+  "pattern": "～し",
+  "meaning": "and also ~ (listing reasons)",
+  "group": "理由 Reasons",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "この店は安いし、おいしい。",
+    "en": "This shop is cheap, and it's tasty too."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "し",
+     "pos": "Particle"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_youda",
+  "pattern": "～ようだ",
+  "meaning": "it seems ~ (judging from what you see)",
+  "group": "推量 Guessing",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "誰もいないようだ。",
+    "en": "It seems nobody is here."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "よう"
+    },
+    {
+     "surface": "だ"
+    }
+   ],
+   [
+    {
+     "surface": "よう"
+    },
+    {
+     "surface": "です"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_rashii",
+  "pattern": "～らしい",
+  "meaning": "I hear ~ / apparently ~",
+  "group": "推量 Guessing",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "あの店はおいしいらしい。",
+    "en": "Apparently that shop is good."
+   }
+  ]
+ },
+ {
+  "id": "gb_kotoninaru",
+  "pattern": "～ことになる",
+  "meaning": "it has been decided that ~ (not by me)",
+  "group": "決定 Decisions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "来月、大阪に転勤することになった。",
+    "en": "It's been decided I'll transfer to Osaka next month."
+   }
+  ]
+ },
+ {
+  "id": "gb_saseru",
+  "pattern": "～させる",
+  "meaning": "make / let someone ~ (causative)",
+  "group": "使役・受身 Causative & passive",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "母は弟に野菜を食べさせた。",
+    "en": "Mum made my little brother eat his vegetables."
+   }
+  ],
+  "match": [
+   [
+    {
+     "lemma": "させる"
+    }
+   ],
+   [
+    {
+     "lemma": "せる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_rareru",
+  "pattern": "～られる",
+  "meaning": "be ~ed (passive) / can ~ (potential)",
+  "group": "使役・受身 Causative & passive",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "先生に褒められた。",
+    "en": "I was praised by my teacher."
+   }
+  ],
+  "match": [
+   [
+    {
+     "lemma": "られる"
+    }
+   ],
+   [
+    {
+     "lemma": "れる"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_kadouka",
+  "pattern": "～かどうか",
+  "meaning": "whether or not ~",
+  "group": "疑問 Questions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "行くかどうか、まだ決めていない。",
+    "en": "I haven't decided yet whether to go.",
+    "also": [
+     "gb_teiru"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gb_madeni",
+  "pattern": "～までに",
+  "meaning": "by (a deadline)",
+  "group": "時 Time",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "金曜日までにレポートを出してください。",
+    "en": "Please hand in the report by Friday.",
+    "also": [
+     "gb_tekudasai"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "まで"
+    },
+    {
+     "surface": "に"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tokoro",
+  "pattern": "～ところだ",
+  "meaning": "be just about to / in the middle of / have just ~",
+  "group": "時 Time",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "今、ご飯を食べているところです。",
+    "en": "I'm in the middle of eating right now.",
+    "also": [
+     "gb_teiru"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "ところ"
+    },
+    {
+     "text": [
+      "だ",
+      "です"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_sugiru",
+  "pattern": "～すぎる",
+  "meaning": "too much ~, over-",
+  "group": "程度 Degree",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "昨日は食べすぎてしまった。",
+    "en": "I ate too much yesterday.",
+    "also": [
+     "gb_teshimau"
+    ]
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "すぎる",
+      "過ぎる"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_tekara",
+  "pattern": "～てから",
+  "meaning": "after doing ~ (then …)",
+  "group": "時 Time",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "宿題をしてから、テレビを見る。",
+    "en": "I'll watch TV after doing my homework."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "surface": "から"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_kotogaaru",
+  "pattern": "～たことがある",
+  "meaning": "have done ~ before (experience)",
+  "group": "経験 Experience",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "富士山に登ったことがある。",
+    "en": "I have climbed Mt Fuji."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "た",
+      "だ"
+     ]
+    },
+    {
+     "surface": "こと"
+    },
+    {
+     "surface": "が"
+    },
+    {
+     "lemma": "ある"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_kotogadekiru",
+  "pattern": "～ことができる",
+  "meaning": "can ~, be able to ~",
+  "group": "可能 Ability",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "彼女は三か国語を話すことができる。",
+    "en": "She can speak three languages."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "こと"
+    },
+    {
+     "surface": "が"
+    },
+    {
+     "text": [
+      "できる",
+      "出来る"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_nakereba",
+  "pattern": "～なければならない",
+  "meaning": "must ~, have to ~",
+  "group": "義務 Obligation",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "明日は早く起きなければならない。",
+    "en": "I have to get up early tomorrow."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "なけれ"
+    },
+    {
+     "surface": "ば"
+    },
+    {
+     "text": [
+      "なら",
+      "いけ"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_teshimau",
+  "pattern": "～てしまう",
+  "meaning": "end up ~ing; do completely (often with regret)",
+  "group": "て形 Te-form",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "財布を忘れてしまった。",
+    "en": "I (accidentally) forgot my wallet."
+   }
+  ],
+  "match": [
+   [
+    {
+     "text": [
+      "て",
+      "で"
+     ]
+    },
+    {
+     "lemma": "しまう"
+    }
+   ],
+   [
+    {
+     "surface": "ちゃっ"
+    }
+   ],
+   [
+    {
+     "surface": "ちゃう"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "gb_kamoshirenai",
+  "pattern": "～かもしれない",
+  "meaning": "might ~, maybe ~",
+  "group": "推量 Guessing",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "午後から雪が降るかもしれない。",
+    "en": "It might snow from the afternoon."
+   }
+  ]
+ },
+ {
+  "id": "gb_hazu",
+  "pattern": "～はずだ",
+  "meaning": "should be ~, is expected to ~ (reasoning)",
+  "group": "推量 Guessing",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "もうすぐ電車が来るはずだ。",
+    "en": "The train should be here soon."
+   }
+  ],
+  "match": [
+   [
+    {
+     "surface": "はず"
+    }
+   ]
+  ]
+ }
+]

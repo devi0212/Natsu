@@ -10,6 +10,7 @@ from functools import lru_cache
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 from pydantic import BaseModel, Field
 
 import natsu_core as nc
@@ -24,6 +25,7 @@ app = FastAPI(title="Natsu API", version="0.1.0",
 
 origins = [o for o in os.environ.get(
     "NATSU_CORS", "http://localhost:5173,http://127.0.0.1:5173").split(",") if o]
+app.add_middleware(GZipMiddleware, minimum_size=1000)
 app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"],
                    allow_headers=["*"])
 

@@ -1,0 +1,1340 @@
+[
+ {
+  "id": "mw_yorimichi",
+  "word": "寄り道",
+  "reading": "よりみち",
+  "meaning": "taking a pleasant detour on the way somewhere",
+  "kind": "word",
+  "note": "A gentle word with a playful feel — invites the idea that the journey matters, not just the destination.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "帰りに、ちょっと寄り道しよう。",
+    "en": "Let's take a little detour on the way home."
+   }
+  ]
+ },
+ {
+  "id": "mw_komorebi",
+  "word": "木漏れ日",
+  "reading": "こもれび",
+  "meaning": "sunlight filtering through the leaves of trees",
+  "kind": "word",
+  "note": "One of those untranslatable Japanese words — a single term for a specific, beloved moment.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "公園の木漏れ日がきれいだね。",
+    "en": "The sunlight through the trees in the park is beautiful."
+   }
+  ]
+ },
+ {
+  "id": "mw_ichigo-ichie",
+  "word": "一期一会",
+  "reading": "いちごいちえ",
+  "meaning": "treasure every encounter — it will never recur in the same form",
+  "kind": "word",
+  "note": "From tea-ceremony philosophy. Said at farewells and special moments to mark their uniqueness.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "今日の出会いは一期一会です。",
+    "en": "Today's encounter is a once-in-a-lifetime moment."
+   }
+  ]
+ },
+ {
+  "id": "mw_ganbatte",
+  "word": "頑張って",
+  "reading": "がんばって",
+  "meaning": "do your best / hang in there / you can do it",
+  "kind": "word",
+  "note": "The most essential word of encouragement in Japanese — used for everything from exams to marathons.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "試験、頑張ってね！",
+    "en": "Good luck with your exam!"
+   }
+  ]
+ },
+ {
+  "id": "mw_otsukaresama",
+  "word": "お疲れ様",
+  "reading": "おつかれさま",
+  "meaning": "thanks for your hard work / good job",
+  "kind": "word",
+  "note": "Said at the end of the workday, after collaborating, or to acknowledge effort. More culturally loaded than 'thanks.'",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "今日もお疲れ様でした。",
+    "en": "Thanks for your hard work today."
+   }
+  ]
+ },
+ {
+  "id": "mw_omotenashi",
+  "word": "おもてなし",
+  "reading": "おもてなし",
+  "meaning": "wholehearted hospitality, anticipating needs before they're voiced",
+  "kind": "word",
+  "note": "Unlike 'service,' omotenashi expects nothing in return — it's generosity as its own reward.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "日本のおもてなしは素晴らしい。",
+    "en": "Japanese hospitality is wonderful."
+   }
+  ]
+ },
+ {
+  "id": "mw_natsukashii",
+  "word": "懐かしい",
+  "reading": "なつかしい",
+  "meaning": "nostalgic / fondly familiar",
+  "kind": "word",
+  "note": "Positive nostalgia — the warm kind, not the sad kind. Reserve for things you remember with affection.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "この曲、懐かしい！",
+    "en": "This song is so nostalgic!"
+   }
+  ]
+ },
+ {
+  "id": "mw_mottainai",
+  "word": "もったいない",
+  "reading": "もったいない",
+  "meaning": "what a waste / too good to throw away",
+  "kind": "word",
+  "note": "Carries Buddhist roots — a sense of regret at not honoring the value of a thing.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "こんな素敵な服、捨てるのはもったいない。",
+    "en": "It would be a waste to throw away such lovely clothes."
+   }
+  ]
+ },
+ {
+  "id": "mw_shibui",
+  "word": "渋い",
+  "reading": "しぶい",
+  "meaning": "understated / tastefully austere / subtly cool",
+  "kind": "word",
+  "note": "The opposite of flashy. A compliment for things with quiet depth — a shop, a style, an older man's demeanor.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "あのお店、渋いね。",
+    "en": "That shop has a subtly cool vibe."
+   }
+  ]
+ },
+ {
+  "id": "mw_kaizen",
+  "word": "改善",
+  "reading": "かいぜん",
+  "meaning": "continuous, incremental improvement",
+  "kind": "word",
+  "note": "Famous worldwide as a business philosophy, but used in everyday life too — about always-getting-better.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "毎日の改善が大切です。",
+    "en": "Daily improvement is important."
+   }
+  ]
+ },
+ {
+  "id": "mw_wa",
+  "word": "和",
+  "reading": "わ",
+  "meaning": "harmony / peace / Japanese-style",
+  "kind": "word",
+  "note": "A single character holding a whole philosophy — group harmony as a social foundation.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "和を大切にする。",
+    "en": "Value harmony."
+   }
+  ]
+ },
+ {
+  "id": "mw_ikigai",
+  "word": "生き甲斐",
+  "reading": "いきがい",
+  "meaning": "a reason for being / what makes life worth living",
+  "kind": "word",
+  "note": "Not grand purpose — the small, repeating thing that gets you out of bed.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "料理が私の生き甲斐です。",
+    "en": "Cooking is my reason for being."
+   }
+  ]
+ },
+ {
+  "id": "mw_itadakimasu",
+  "word": "いただきます",
+  "reading": "いただきます",
+  "meaning": "I humbly receive (said before eating)",
+  "kind": "word",
+  "note": "A ritual phrase of gratitude — for the farmer, the cook, the ingredients, the moment.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "いただきます！",
+    "en": "Thanks for the food! (literally: I receive)"
+   }
+  ]
+ },
+ {
+  "id": "mw_gochisousama",
+  "word": "ごちそうさま",
+  "reading": "ごちそうさま",
+  "meaning": "thank you for the meal (said after eating)",
+  "kind": "word",
+  "note": "Said to the cook or the restaurant, closing the ritual that itadakimasu opens.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "ごちそうさまでした。",
+    "en": "That was a wonderful meal, thank you."
+   }
+  ]
+ },
+ {
+  "id": "mw_sumimasen",
+  "word": "すみません",
+  "reading": "すみません",
+  "meaning": "excuse me / sorry / thank you",
+  "kind": "word",
+  "note": "The Swiss army knife of politeness — apology, attention-getter, and thanks rolled into one.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "すみません、水をお願いします。",
+    "en": "Excuse me, could I have water please?"
+   }
+  ]
+ },
+ {
+  "id": "mw_shouganai",
+  "word": "しょうがない",
+  "reading": "しょうがない",
+  "meaning": "it can't be helped / what can you do",
+  "kind": "word",
+  "note": "Said with a shrug and a soft smile — graceful acceptance of what you can't change.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "雨だからしょうがない。",
+    "en": "It's raining, so nothing to be done."
+   }
+  ]
+ },
+ {
+  "id": "mw_ganbaru",
+  "word": "頑張る",
+  "reading": "がんばる",
+  "meaning": "to persevere / to try one's best",
+  "kind": "word",
+  "note": "The verb form — effort as a cultural value, applied to everything from study to life itself.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "明日も頑張ります。",
+    "en": "I'll do my best again tomorrow."
+   }
+  ]
+ },
+ {
+  "id": "mw_wabi-sabi",
+  "word": "侘び寂び",
+  "reading": "わびさび",
+  "meaning": "beauty in imperfection, impermanence, and simplicity",
+  "kind": "word",
+  "note": "The aesthetic philosophy at the heart of Japanese design — a crack glazed with gold rather than hidden.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "この茶碗は侘び寂びを感じる。",
+    "en": "This tea bowl has a wabi-sabi quality."
+   }
+  ]
+ },
+ {
+  "id": "mw_kuuki-wo-yomu",
+  "word": "空気を読む",
+  "reading": "くうきをよむ",
+  "meaning": "to read the air (sense the social atmosphere)",
+  "kind": "word",
+  "note": "A crucial social skill — knowing when to speak and when the silence itself is the right answer.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "空気を読んで、何も言わなかった。",
+    "en": "I read the room and said nothing."
+   }
+  ]
+ },
+ {
+  "id": "mw_tsundoku",
+  "word": "積ん読",
+  "reading": "つんどく",
+  "meaning": "buying books and letting them pile up unread",
+  "kind": "word",
+  "note": "A gentle self-mocking word for every book lover's quiet shame.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "また本を買っちゃった。完全に積ん読だね。",
+    "en": "I bought more books. Total tsundoku."
+   }
+  ]
+ },
+ {
+  "id": "mw_shinrinyoku",
+  "word": "森林浴",
+  "reading": "しんりんよく",
+  "meaning": "forest bathing — immersing oneself in woodland",
+  "kind": "word",
+  "note": "Now a global wellness term, but born in Japan in the 1980s — walking slowly through trees to restore the mind.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "週末は森林浴に行こう。",
+    "en": "Let's go forest bathing this weekend."
+   }
+  ]
+ },
+ {
+  "id": "mw_kirei",
+  "word": "きれい",
+  "reading": "きれい",
+  "meaning": "pretty / clean / beautiful",
+  "kind": "word",
+  "note": "Covers both tidy-clean and visually lovely — context tells you which.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "ここの景色、本当にきれいだね。",
+    "en": "The view here is really beautiful."
+   }
+  ]
+ },
+ {
+  "id": "mw_oishii",
+  "word": "美味しい",
+  "reading": "おいしい",
+  "meaning": "delicious / tasty",
+  "kind": "word",
+  "note": "The go-to word to compliment any food. Add 'ne' at the end to invite agreement.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "このラーメン、美味しい！",
+    "en": "This ramen is delicious!"
+   }
+  ]
+ },
+ {
+  "id": "mw_kawaii",
+  "word": "可愛い",
+  "reading": "かわいい",
+  "meaning": "cute / adorable",
+  "kind": "word",
+  "note": "Perhaps Japan's most exported word. Covers everything from pandas to small bowls.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "あの猫、可愛い！",
+    "en": "That cat is so cute!"
+   }
+  ]
+ },
+ {
+  "id": "mw_meccha",
+  "word": "めっちゃ",
+  "reading": "めっちゃ",
+  "meaning": "super / really (casual intensifier)",
+  "kind": "word",
+  "note": "Osaka-born slang that spread nationwide. Casual, friendly, slightly playful.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "今日めっちゃ寒い！",
+    "en": "It's super cold today!"
+   }
+  ]
+ },
+ {
+  "id": "mw_yappari",
+  "word": "やっぱり",
+  "reading": "やっぱり",
+  "meaning": "as I thought / after all / knew it",
+  "kind": "word",
+  "note": "Three uses: confirming a hunch, changing your mind back, or acknowledging an unsurprising outcome.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "やっぱりコーヒーにする。",
+    "en": "I'll go with coffee after all."
+   }
+  ]
+ },
+ {
+  "id": "mw_otaku",
+  "word": "オタク",
+  "reading": "おたく",
+  "meaning": "a passionate enthusiast (often of anime/manga/games)",
+  "kind": "word",
+  "note": "Once mildly pejorative, now often worn with pride. Can modify anything — camera otaku, train otaku.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "彼はアニメオタクです。",
+    "en": "He's an anime otaku."
+   }
+  ]
+ },
+ {
+  "id": "mw_kakkoii",
+  "word": "かっこいい",
+  "reading": "かっこいい",
+  "meaning": "cool / stylish / impressive",
+  "kind": "word",
+  "note": "The male counterpart to kawaii — cool in a composed, admirable sense.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "そのジャケット、かっこいいね。",
+    "en": "That jacket is cool."
+   }
+  ]
+ },
+ {
+  "id": "mw_daijoubu",
+  "word": "大丈夫",
+  "reading": "だいじょうぶ",
+  "meaning": "okay / fine / no problem",
+  "kind": "word",
+  "note": "Can be a question (are you okay?), an answer (I'm fine), or a decline (I'm good, thanks).",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "大丈夫？手伝おうか？",
+    "en": "Are you okay? Should I help?"
+   }
+  ]
+ },
+ {
+  "id": "mw_hidamari",
+  "word": "陽だまり",
+  "reading": "ひだまり",
+  "meaning": "a sunny spot / a pool of sunlight",
+  "kind": "word",
+  "note": "A small, cozy word — the kind of place a cat would choose on a cool afternoon.",
+  "tags": [
+   "theme:beautiful",
+   "source:momiji"
+  ],
+  "examples": [
+   {
+    "jp": "猫が陽だまりで寝ている。",
+    "en": "The cat is sleeping in a sunny spot."
+   }
+  ]
+ },
+ {
+  "id": "mf_0",
+  "word": "かつお節",
+  "reading": "かつおぶし",
+  "meaning": "Bonito Flakes",
+  "kind": "word",
+  "note": "Avoid: Dried skipjack tuna flakes commonly sprinkled on tofu, okonomiyaki, or boiled greens",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_1",
+  "word": "鰹節",
+  "reading": "かつおぶし",
+  "meaning": "Bonito Flakes",
+  "kind": "word",
+  "note": "Avoid: Dried skipjack tuna flakes",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_2",
+  "word": "出汁",
+  "reading": "だし",
+  "meaning": "Dashi (Broth)",
+  "kind": "word",
+  "note": "Check: Standard dashi is brewed from fish (bonito/sardine). Ask if kelp (昆布) dashi was used",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_3",
+  "word": "だし",
+  "reading": "だし",
+  "meaning": "Dashi",
+  "kind": "word",
+  "note": "Check: Unless specified as kelp (昆布), dashi in Japan usually contains fish",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_4",
+  "word": "煮干し",
+  "reading": "にぼし",
+  "meaning": "Niboshi (Dried Sardines)",
+  "kind": "word",
+  "note": "Avoid: Small dried sardines heavily used in ramen broths and miso soups",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_5",
+  "word": "魚粉",
+  "reading": "ぎょふん",
+  "meaning": "Fish Powder",
+  "kind": "word",
+  "note": "Avoid: Ground dried fish used to intensify ramen or soup seasoning",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_6",
+  "word": "めんつゆ",
+  "reading": "めんつゆ",
+  "meaning": "Noodle Dipping Sauce",
+  "kind": "word",
+  "note": "Check: Soba and udon dipping sauces are almost always made with fish dashi",
+  "tags": [
+   "theme:food-labels",
+   "food:dashi",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_7",
+  "word": "豚肉",
+  "reading": "ぶたにく",
+  "meaning": "Pork",
+  "kind": "word",
+  "note": "Avoid: Pork meat",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_8",
+  "word": "ポーク",
+  "reading": "ぽーく",
+  "meaning": "Pork",
+  "kind": "word",
+  "note": "Avoid: Pork",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_9",
+  "word": "チャーシュー",
+  "reading": "ちゃーしゅー",
+  "meaning": "Chashu Pork",
+  "kind": "word",
+  "note": "Avoid: Braised pork slices on ramen",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_10",
+  "word": "豚骨",
+  "reading": "とんこつ",
+  "meaning": "Tonkotsu (Pork Bone)",
+  "kind": "word",
+  "note": "Avoid: Heavy pork bone broth",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_11",
+  "word": "ラード",
+  "reading": "らーど",
+  "meaning": "Lard (Pork Fat)",
+  "kind": "word",
+  "note": "Avoid: Animal fat used for frying, pastries, and ramen aromatics",
+  "tags": [
+   "theme:food-labels",
+   "food:additive",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_12",
+  "word": "ゼラチン",
+  "reading": "ぜらちん",
+  "meaning": "Gelatin",
+  "kind": "word",
+  "note": "Avoid: Animal-derived collagen common in puddings, mousses, and jellies",
+  "tags": [
+   "theme:food-labels",
+   "food:additive",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_13",
+  "word": "牛肉",
+  "reading": "ぎゅうにく",
+  "meaning": "Beef",
+  "kind": "word",
+  "note": "Avoid: Beef meat",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_14",
+  "word": "ビーフ",
+  "reading": "びーふ",
+  "meaning": "Beef",
+  "kind": "word",
+  "note": "Avoid: Beef",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_15",
+  "word": "牛脂",
+  "reading": "ぎゅうし",
+  "meaning": "Beef Tallow",
+  "kind": "word",
+  "note": "Avoid: Beef fat used in cooking",
+  "tags": [
+   "theme:food-labels",
+   "food:additive",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_16",
+  "word": "鶏肉",
+  "reading": "とりにく",
+  "meaning": "Chicken",
+  "kind": "word",
+  "note": "Avoid: Chicken meat",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_17",
+  "word": "チキン",
+  "reading": "ちきん",
+  "meaning": "Chicken",
+  "kind": "word",
+  "note": "Avoid: Chicken",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_18",
+  "word": "鶏がら",
+  "reading": "とりがら",
+  "meaning": "Chicken Bone Broth",
+  "kind": "word",
+  "note": "Avoid: Chicken carcass soup base",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_19",
+  "word": "肉エキス",
+  "reading": "にくえきす",
+  "meaning": "Meat Extract",
+  "kind": "word",
+  "note": "Avoid: Concentrated meat essence in sauces and instant seasonings",
+  "tags": [
+   "theme:food-labels",
+   "food:meat",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_20",
+  "word": "サーモン",
+  "reading": "さーもん",
+  "meaning": "Salmon",
+  "kind": "word",
+  "note": "Avoid: Salmon fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_21",
+  "word": "鮭",
+  "reading": "さけ",
+  "meaning": "Salmon",
+  "kind": "word",
+  "note": "Avoid: Salmon fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_22",
+  "word": "マグロ",
+  "reading": "まぐろ",
+  "meaning": "Tuna",
+  "kind": "word",
+  "note": "Avoid: Tuna fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_23",
+  "word": "鮪",
+  "reading": "まぐろ",
+  "meaning": "Tuna",
+  "kind": "word",
+  "note": "Avoid: Tuna fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_24",
+  "word": "トロ",
+  "reading": "とろ",
+  "meaning": "Fatty Tuna (Toro)",
+  "kind": "word",
+  "note": "Avoid: Fatty cut of tuna",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_25",
+  "word": "ツナ",
+  "reading": "つな",
+  "meaning": "Tuna",
+  "kind": "word",
+  "note": "Avoid: Tuna fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_26",
+  "word": "イクラ",
+  "reading": "いくら",
+  "meaning": "Salmon Roe",
+  "kind": "word",
+  "note": "Avoid: Fish roe",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_27",
+  "word": "いくら",
+  "reading": "いくら",
+  "meaning": "Salmon Roe",
+  "kind": "word",
+  "note": "Avoid: Fish roe",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_28",
+  "word": "白魚",
+  "reading": "しらうお",
+  "meaning": "Whitebait",
+  "kind": "word",
+  "note": "Avoid: Small juvenile fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_29",
+  "word": "しらす",
+  "reading": "しらす",
+  "meaning": "Shirasu (Whitebait)",
+  "kind": "word",
+  "note": "Avoid: Small whitebait fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_30",
+  "word": "アジ",
+  "reading": "あじ",
+  "meaning": "Horse Mackerel",
+  "kind": "word",
+  "note": "Avoid: Mackerel fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_31",
+  "word": "鯵",
+  "reading": "あじ",
+  "meaning": "Horse Mackerel",
+  "kind": "word",
+  "note": "Avoid: Mackerel fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_32",
+  "word": "イワシ",
+  "reading": "いわし",
+  "meaning": "Sardine",
+  "kind": "word",
+  "note": "Avoid: Sardine fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_33",
+  "word": "鰯",
+  "reading": "いわし",
+  "meaning": "Sardine",
+  "kind": "word",
+  "note": "Avoid: Sardine fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_34",
+  "word": "サバ",
+  "reading": "さば",
+  "meaning": "Mackerel",
+  "kind": "word",
+  "note": "Avoid: Mackerel fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_35",
+  "word": "鯖",
+  "reading": "さば",
+  "meaning": "Mackerel",
+  "kind": "word",
+  "note": "Avoid: Mackerel fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_36",
+  "word": "コハダ",
+  "reading": "こはだ",
+  "meaning": "Gizzard Shad",
+  "kind": "word",
+  "note": "Avoid: Shad fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_37",
+  "word": "ハマチ",
+  "reading": "はまち",
+  "meaning": "Yellowtail (Hamachi)",
+  "kind": "word",
+  "note": "Avoid: Yellowtail fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_38",
+  "word": "カンパチ",
+  "reading": "かんぱち",
+  "meaning": "Amberjack (Kanpachi)",
+  "kind": "word",
+  "note": "Avoid: Amberjack fish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_39",
+  "word": "海老",
+  "reading": "えび",
+  "meaning": "Shrimp / Prawn",
+  "kind": "word",
+  "note": "Avoid: Shellfish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_40",
+  "word": "えび",
+  "reading": "えび",
+  "meaning": "Shrimp",
+  "kind": "word",
+  "note": "Avoid: Shellfish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_41",
+  "word": "エビ",
+  "reading": "えび",
+  "meaning": "Shrimp (Katakana)",
+  "kind": "word",
+  "note": "Avoid: Shellfish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_42",
+  "word": "蟹",
+  "reading": "かに",
+  "meaning": "Crab",
+  "kind": "word",
+  "note": "Avoid: Crab meat",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_43",
+  "word": "カニ",
+  "reading": "かに",
+  "meaning": "Crab (Katakana)",
+  "kind": "word",
+  "note": "Avoid: Crab meat",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_44",
+  "word": "タコ",
+  "reading": "たこ",
+  "meaning": "Octopus",
+  "kind": "word",
+  "note": "Avoid: Octopus",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_45",
+  "word": "蛸",
+  "reading": "たこ",
+  "meaning": "Octopus",
+  "kind": "word",
+  "note": "Avoid: Octopus",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_46",
+  "word": "イカ",
+  "reading": "いか",
+  "meaning": "Squid",
+  "kind": "word",
+  "note": "Avoid: Squid",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_47",
+  "word": "烏賊",
+  "reading": "いか",
+  "meaning": "Squid",
+  "kind": "word",
+  "note": "Avoid: Squid",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_48",
+  "word": "ホタテ",
+  "reading": "ほたて",
+  "meaning": "Scallop",
+  "kind": "word",
+  "note": "Avoid: Scallop mollusk",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_49",
+  "word": "ウニ",
+  "reading": "うに",
+  "meaning": "Sea Urchin",
+  "kind": "word",
+  "note": "Avoid: Sea urchin",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_50",
+  "word": "雲丹",
+  "reading": "うに",
+  "meaning": "Sea Urchin",
+  "kind": "word",
+  "note": "Avoid: Sea urchin",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_51",
+  "word": "明太子",
+  "reading": "めんたいこ",
+  "meaning": "Spicy Pollock Roe",
+  "kind": "word",
+  "note": "Avoid: Pollock fish roe",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_52",
+  "word": "たらこ",
+  "reading": "たらこ",
+  "meaning": "Pollock Roe",
+  "kind": "word",
+  "note": "Avoid: Pollock fish roe",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_53",
+  "word": "魚介",
+  "reading": "ぎょかい",
+  "meaning": "Seafood",
+  "kind": "word",
+  "note": "Avoid: General marine animals",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_54",
+  "word": "魚",
+  "reading": "さかな",
+  "meaning": "Fish",
+  "kind": "word",
+  "note": "Avoid: Finfish",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_55",
+  "word": "オイスターソース",
+  "reading": "おいすたーそーす",
+  "meaning": "Oyster Sauce",
+  "kind": "word",
+  "note": "Avoid: Mollusk oyster reduction",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ },
+ {
+  "id": "mf_56",
+  "word": "魚醤",
+  "reading": "ぎょしょう",
+  "meaning": "Fish Sauce",
+  "kind": "word",
+  "note": "Avoid: Fermented fish seasoning",
+  "tags": [
+   "theme:food-labels",
+   "food:seafood",
+   "source:momiji"
+  ],
+  "examples": []
+ }
+]
