@@ -62,7 +62,13 @@ _SEQUENCE_READINGS = [
     (("和", "菓子"), 1, "がし"),
     (("一", "期", "一会"), 1, "ご"),
     (("何", "も"), 0, "なに"),
+    (("社会", "人"), 1, "じん"),
 ]
+
+# Counters that change the NUMBER's reading instead (o'clock: よじ, しちじ, くじ).
+_NUMBER_BEFORE = {"時": {4: "よ", 7: "しち", 9: "く"},      # 四時 よじ
+                  "月": {4: "し", 7: "しち", 9: "く"}}      # 四月 しがつ (a month's name)
+_NUM_FORMS = {4: ("よん", "し"), 7: ("なな", "しち"), 9: ("きゅう", "く")}
 
 # Counter sound changes. For each counter: the counter's reading after a number
 # ending in 1/3/4/6/8/10, and which of those numbers become small-っ (いっ, ろっ…).
@@ -70,7 +76,8 @@ _NUM_LAST = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 
 _SOKUON = {1: ("いち", "いっ"), 6: ("ろく", "ろっ"), 8: ("はち", "はっ"), 10: ("じゅう", "じゅっ")}
 _NUM_READING = {1: "いち", 2: "に", 3: "さん", 4: "よん", 5: "ご", 6: "ろく", 7: "なな", 8: "はち", 9: "きゅう", 10: "じゅう"}
 _COUNTER_BASE = {"匹": "ひき", "本": "ほん", "杯": "はい", "分": "ふん", "回": "かい", "個": "こ",
-                 "階": "かい", "軒": "けん", "冊": "さつ", "歳": "さい", "足": "そく"}
+                 "階": "かい", "軒": "けん", "冊": "さつ", "歳": "さい", "足": "そく",
+                 "か月": "かげつ", "ヶ月": "かげつ", "カ月": "かげつ", "ヵ月": "かげつ"}
 _COUNTERS: dict[str, tuple[dict[int, str], set[int]]] = {
     #        counter reading by number                       numbers that take っ
     "匹": ({1: "ぴき", 3: "びき", 6: "ぴき", 8: "ぴき", 10: "ぴき"}, {1, 6, 8, 10}),
@@ -84,6 +91,7 @@ _COUNTERS: dict[str, tuple[dict[int, str], set[int]]] = {
     "冊": ({}, {1, 8, 10}),
     "歳": ({}, {1, 8, 10}),
     "足": ({3: "ぞく"}, {1, 8, 10}),
+    **{k: ({}, {1, 6, 8, 10}) for k in ("か月", "ヶ月", "カ月", "ヵ月")},   # 一か月 いっかげつ
 }
 
 
@@ -108,9 +116,31 @@ def _fix_sequences(toks: list["Token"]) -> None:
             if n in sokuon:
                 num = _SOKUON[n][1]
             _retoken(t, num + counter_readings.get(n, _COUNTER_BASE[s[1]]))
+    for i, t in enumerate(toks):
+        nxt = toks[i + 1] if i + 1 < len(toks) else None
+        before = toks[i - 1] if i else None
+        # 何か → なにか (but 何か月 stays なんかげつ)
+        if t.surface == "何" and nxt and nxt.surface == "か" and t.reading == "なん":
+            after = toks[i + 2] if i + 2 < len(toks) else None
+            if not (after and after.surface == "月"):
+                _retoken(t, "なに")
+        # 一日 is ついたち only as a date (四月一日); otherwise いちにち
+        if t.surface == "一日" and t.reading == "ついたち" and not (before and before.surface.endswith("月")):
+            _retoken(t, "いちにち")
     for i in range(1, len(toks)):
         prev, cur = toks[i - 1], toks[i]
         if prev.end != cur.start:
+            continue
+        last = prev.surface[-1] if prev.surface else ""
+        # 四時 よじ, 七時 しちじ, 九時 くじ
+        if cur.surface in _NUMBER_BEFORE and last in _NUM_LAST:
+            n = _NUM_LAST[last]
+            new = _NUMBER_BEFORE[cur.surface].get(n)
+            if new:
+                for form in _NUM_FORMS[n]:
+                    if prev.reading.endswith(form):
+                        _retoken(prev, prev.reading[: -len(form)] + new)
+                        break
             continue
         # 日曜日, 金曜日 …: 日 after ～曜 is び
         if cur.surface == "日" and prev.surface.endswith("曜") and cur.reading == "ひ":

@@ -235,7 +235,7 @@
  {
   "id": "gb_maeni",
   "pattern": "～前に",
-  "meaning": "before ~",
+  "meaning": "before doing ~ (after a verb in dictionary form)",
   "group": "時 Time",
   "jlpt": 5,
   "examples": [
@@ -246,6 +246,9 @@
   ],
   "match": [
    [
+    {
+     "pos": "Verb"
+    },
     {
      "surface": "前"
     },
@@ -416,6 +419,27 @@
   "match": [
    [
     {
+     "pos": "Verb"
+    },
+    {
+     "text": [
+      "て",
+      "で"
+     ],
+     "pos": "Particle"
+    },
+    {
+     "surface": "も"
+    },
+    {
+     "surface": "、"
+    }
+   ],
+   [
+    {
+     "pos": "Adjective"
+    },
+    {
      "text": [
       "て",
       "で"
@@ -441,9 +465,7 @@
    {
     "jp": "旅行[りょこう]の前[まえ]にホテルを予約[よやく]しておく。",
     "en": "I'll book the hotel before the trip.",
-    "also": [
-     "gb_maeni"
-    ]
+    "also": []
    }
   ],
   "match": [
@@ -1028,6 +1050,59 @@
   ],
   "tags": [
    "jlpt:n3"
+  ],
+  "match": [
+   [
+    {
+     "surface": "を"
+    },
+    {
+     "text": [
+      "はじめ",
+      "始め"
+     ]
+    },
+    {
+     "surface": "と"
+    },
+    {
+     "lemma": "する"
+    }
+   ],
+   [
+    {
+     "surface": "を"
+    },
+    {
+     "text": [
+      "はじめ",
+      "始め"
+     ]
+    },
+    {
+     "surface": "と"
+    },
+    {
+     "surface": "し"
+    },
+    {
+     "surface": "て"
+    }
+   ],
+   [
+    {
+     "surface": "を"
+    },
+    {
+     "text": [
+      "はじめ",
+      "始め"
+     ]
+    },
+    {
+     "surface": "、"
+    }
+   ]
   ]
  },
  {

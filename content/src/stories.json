@@ -103,5 +103,822 @@
    "theme:summer",
    "original"
   ]
+ },
+ {
+  "id": "st_ichinichi",
+  "kind": "story",
+  "title": "わたしの一日",
+  "titleEn": "My Day",
+  "level": {
+   "stage": "beginner",
+   "jlpt": 5
+  },
+  "paragraphs": [
+   "わたしはリナです。インドから来ました。今、東京の大学で日本語を勉強しています。",
+   "毎朝、七時に起きます。朝ご飯はパンと果物です。コーヒーも飲みます。",
+   "八時半に家を出ます。駅まで歩いて十分です。電車で大学へ行きます。",
+   "授業は九時から三時までです。昼ご飯は友達と食堂で食べます。",
+   "三時から、図書館で宿題をします。図書館はとても静かです。",
+   "夜は、家で料理を作ります。日曜日は、公園を散歩します。"
+  ],
+  "questions": [
+   {
+    "id": "st_ichinichi_q0",
+    "prompt": "リナさんは何時に起きますか。",
+    "choices": [
+     {
+      "text": "七時",
+      "correct": true
+     },
+     {
+      "text": "八時半",
+      "correct": false
+     },
+     {
+      "text": "九時",
+      "correct": false
+     },
+     {
+      "text": "三時",
+      "correct": false
+     }
+    ],
+    "explanation": "「毎朝、七時に起きます。」"
+   },
+   {
+    "id": "st_ichinichi_q1",
+    "prompt": "リナさんはどうやって大学へ行きますか。",
+    "choices": [
+     {
+      "text": "電車で行きます",
+      "correct": true
+     },
+     {
+      "text": "歩いて行きます",
+      "correct": false
+     },
+     {
+      "text": "バスで行きます",
+      "correct": false
+     },
+     {
+      "text": "自転車で行きます",
+      "correct": false
+     }
+    ],
+    "explanation": "「電車で大学へ行きます。」"
+   },
+   {
+    "id": "st_ichinichi_q2",
+    "prompt": "授業の後で、リナさんは何をしますか。",
+    "choices": [
+     {
+      "text": "図書館で宿題をします",
+      "correct": true
+     },
+     {
+      "text": "公園を散歩します",
+      "correct": false
+     },
+     {
+      "text": "家で料理を作ります",
+      "correct": false
+     },
+     {
+      "text": "友達と昼ご飯を食べます",
+      "correct": false
+     }
+    ],
+    "explanation": "「三時から、図書館で宿題をします。」"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "gb_teiru"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:daily-life"
+  ]
+ },
+ {
+  "id": "st_kasa",
+  "kind": "story",
+  "title": "雨の日のかさ",
+  "titleEn": "An Umbrella on a Rainy Day",
+  "level": {
+   "stage": "beginner",
+   "jlpt": 5
+  },
+  "paragraphs": [
+   "今日は朝から雨でした。ケンさんはかさを持っていませんでした。",
+   "学校の前で、ケンさんは困っていました。そこへ、クラスの山田さんが来ました。",
+   "「かさがありませんか。一緒に帰りましょう。」",
+   "二人は一つのかさで駅まで歩きました。少し寒かったですが、楽しかったです。",
+   "次の日は晴れました。ケンさんは山田さんに小さいお菓子をあげました。",
+   "「昨日はありがとう。」山田さんはにっこり笑いました。"
+  ],
+  "questions": [
+   {
+    "id": "st_kasa_q0",
+    "prompt": "ケンさんはどうして困っていましたか。",
+    "choices": [
+     {
+      "text": "かさを持っていなかったから",
+      "correct": true
+     },
+     {
+      "text": "学校に遅れたから",
+      "correct": false
+     },
+     {
+      "text": "寒かったから",
+      "correct": false
+     },
+     {
+      "text": "駅が遠かったから",
+      "correct": false
+     }
+    ],
+    "explanation": "「ケンさんはかさを持っていませんでした。」"
+   },
+   {
+    "id": "st_kasa_q1",
+    "prompt": "二人はどこまで一緒に歩きましたか。",
+    "choices": [
+     {
+      "text": "駅まで",
+      "correct": true
+     },
+     {
+      "text": "学校まで",
+      "correct": false
+     },
+     {
+      "text": "山田さんの家まで",
+      "correct": false
+     },
+     {
+      "text": "公園まで",
+      "correct": false
+     }
+    ],
+    "explanation": "「二人は一つのかさで駅まで歩きました。」"
+   },
+   {
+    "id": "st_kasa_q2",
+    "prompt": "次の日、ケンさんは何をしましたか。",
+    "choices": [
+     {
+      "text": "山田さんにお菓子をあげました",
+      "correct": true
+     },
+     {
+      "text": "新しいかさを買いました",
+      "correct": false
+     },
+     {
+      "text": "山田さんとご飯を食べました",
+      "correct": false
+     },
+     {
+      "text": "学校を休みました",
+      "correct": false
+     }
+    ],
+    "explanation": "「ケンさんは山田さんに小さいお菓子をあげました。」"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "gb_mashou"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:friends",
+   "theme:weather"
+  ]
+ },
+ {
+  "id": "st_arubaito",
+  "kind": "story",
+  "title": "はじめてのアルバイト",
+  "titleEn": "My First Part-time Job",
+  "level": {
+   "stage": "elementary",
+   "jlpt": 4
+  },
+  "paragraphs": [
+   "大学に入ってから、ミナは駅の近くのカフェでアルバイトを始めた。",
+   "初めての日はとても緊張した。コーヒーの作り方を覚えなければならなかったし、お客さんに日本語で話さなければならなかった。",
+   "一度、注文を間違えてしまった。お客さんは「大丈夫ですよ」と言ってくれたが、ミナは恥ずかしかった。",
+   "仕事の後で、店長が「最初はみんな間違えるよ。毎日少しずつ覚えればいい」と教えてくれた。",
+   "一か月たって、ミナは仕事にずいぶん慣れた。今では、よく来るお客さんの好きな飲み物も覚えている。"
+  ],
+  "questions": [
+   {
+    "id": "st_arubaito_q0",
+    "prompt": "初めての日、ミナはどんな気持ちでしたか。",
+    "choices": [
+     {
+      "text": "とても緊張していた",
+      "correct": true
+     },
+     {
+      "text": "とても楽しかった",
+      "correct": false
+     },
+     {
+      "text": "とても眠かった",
+      "correct": false
+     },
+     {
+      "text": "少し怒っていた",
+      "correct": false
+     }
+    ],
+    "explanation": "「初めての日はとても緊張した。」"
+   },
+   {
+    "id": "st_arubaito_q1",
+    "prompt": "店長はミナに何と言いましたか。",
+    "choices": [
+     {
+      "text": "最初はみんな間違えるから、少しずつ覚えればいい",
+      "correct": true
+     },
+     {
+      "text": "注文を間違えてはいけない",
+      "correct": false
+     },
+     {
+      "text": "もっと早く働かなければならない",
+      "correct": false
+     },
+     {
+      "text": "日本語で話さなくてもいい",
+      "correct": false
+     }
+    ],
+    "explanation": "「最初はみんな間違えるよ。毎日少しずつ覚えればいい」"
+   },
+   {
+    "id": "st_arubaito_q2",
+    "prompt": "一か月後、ミナはどうなりましたか。",
+    "choices": [
+     {
+      "text": "仕事にずいぶん慣れた",
+      "correct": true
+     },
+     {
+      "text": "アルバイトをやめた",
+      "correct": false
+     },
+     {
+      "text": "店長になった",
+      "correct": false
+     },
+     {
+      "text": "別のカフェで働き始めた",
+      "correct": false
+     }
+    ],
+    "explanation": "「一か月たって、ミナは仕事にずいぶん慣れた。」"
+   }
+  ],
+  "related": [
+   {
+    "kind": "kotowaza",
+    "id": "kw_narau"
+   },
+   {
+    "kind": "grammar",
+    "id": "gb_nakereba"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:work"
+  ]
+ },
+ {
+  "id": "st_tegami",
+  "kind": "story",
+  "title": "おばあちゃんの手紙",
+  "titleEn": "Grandma's Letters",
+  "level": {
+   "stage": "elementary",
+   "jlpt": 4
+  },
+  "paragraphs": [
+   "ハルトの家には、おばあちゃんから毎月手紙が届く。おばあちゃんは北海道の小さい町に住んでいて、メールを使わない。",
+   "手紙にはいつも、町の季節のことが書いてある。春は桜のこと、夏は畑の野菜のこと、冬は雪のこと。",
+   "ハルトは、返事を書くのが少し面倒だと思っていた。スマホで送ったほうが早いからだ。",
+   "ある日、おばあちゃんが入院したと聞いた。ハルトはすぐに手紙を書くことにした。学校のこと、友達のこと、好きな本のことを、ゆっくり丁寧に書いた。",
+   "二週間後、おばあちゃんから返事が来た。「あなたの手紙を何回も読みました。元気が出ました。」",
+   "ハルトは、手で書く言葉には特別な力があると思った。"
+  ],
+  "questions": [
+   {
+    "id": "st_tegami_q0",
+    "prompt": "おばあちゃんはどうして手紙を書くのですか。",
+    "choices": [
+     {
+      "text": "メールを使わないから",
+      "correct": true
+     },
+     {
+      "text": "字を書くのが好きだから",
+      "correct": false
+     },
+     {
+      "text": "ハルトに頼まれたから",
+      "correct": false
+     },
+     {
+      "text": "郵便局で働いているから",
+      "correct": false
+     }
+    ],
+    "explanation": "「メールを使わない。」"
+   },
+   {
+    "id": "st_tegami_q1",
+    "prompt": "ハルトは最初、返事を書くことについてどう思っていましたか。",
+    "choices": [
+     {
+      "text": "少し面倒だと思っていた",
+      "correct": true
+     },
+     {
+      "text": "とても楽しいと思っていた",
+      "correct": false
+     },
+     {
+      "text": "難しすぎると思っていた",
+      "correct": false
+     },
+     {
+      "text": "必要ないと思っていた",
+      "correct": false
+     }
+    ],
+    "explanation": "「返事を書くのが少し面倒だと思っていた。」"
+   },
+   {
+    "id": "st_tegami_q2",
+    "prompt": "おばあちゃんの返事を読んで、ハルトはどう思いましたか。",
+    "choices": [
+     {
+      "text": "手で書く言葉には特別な力がある",
+      "correct": true
+     },
+     {
+      "text": "スマホのほうが便利だ",
+      "correct": false
+     },
+     {
+      "text": "北海道に住みたい",
+      "correct": false
+     },
+     {
+      "text": "もう手紙は書かない",
+      "correct": false
+     }
+    ],
+    "explanation": "最後の文に書いてある。"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "gx_kotoni_suru"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:family"
+  ]
+ },
+ {
+  "id": "st_wasuremono",
+  "kind": "story",
+  "title": "駅の忘れ物",
+  "titleEn": "Lost Property at the Station",
+  "level": {
+   "stage": "intermediate",
+   "jlpt": 3
+  },
+  "paragraphs": [
+   "帰りの電車の中で、サキは座席の上に黒い財布が置いてあるのに気がついた。周りを見たが、持ち主らしい人はいなかった。",
+   "どうしようかと迷っているうちに、電車は次の駅に着いた。サキは財布を持って降り、駅員に届けることにした。",
+   "駅員は財布の中を確認し、「学生証が入っていますね。すぐに連絡できると思います」と言った。サキは名前と電話番号を書類に書いてから、家に帰った。",
+   "その夜、知らない番号から電話がかかってきた。財布の持ち主の大学生だった。「アルバイトの給料が全部入っていたんです。本当に助かりました。」",
+   "次の週末、その大学生はお礼にと、手作りのクッキーを駅に預けてくれていた。サキは、小さな行動が誰かの一日を変えることもあるのだと感じた。"
+  ],
+  "questions": [
+   {
+    "id": "st_wasuremono_q0",
+    "prompt": "サキはなぜ財布を駅員に届けたのですか。",
+    "choices": [
+     {
+      "text": "持ち主らしい人が近くにいなかったから",
+      "correct": true
+     },
+     {
+      "text": "駅員に頼まれたから",
+      "correct": false
+     },
+     {
+      "text": "自分の財布だと思ったから",
+      "correct": false
+     },
+     {
+      "text": "中にお金が入っていなかったから",
+      "correct": false
+     }
+    ],
+    "explanation": "「持ち主らしい人はいなかった。」"
+   },
+   {
+    "id": "st_wasuremono_q1",
+    "prompt": "駅員はどうしてすぐに連絡できると思いましたか。",
+    "choices": [
+     {
+      "text": "財布に学生証が入っていたから",
+      "correct": true
+     },
+     {
+      "text": "サキが持ち主を知っていたから",
+      "correct": false
+     },
+     {
+      "text": "持ち主が駅に電話したから",
+      "correct": false
+     },
+     {
+      "text": "財布に電話番号が書いてあったから",
+      "correct": false
+     }
+    ],
+    "explanation": "「学生証が入っていますね。」"
+   },
+   {
+    "id": "st_wasuremono_q2",
+    "prompt": "この話から、サキが感じたことは何ですか。",
+    "choices": [
+     {
+      "text": "小さな行動が誰かの一日を変えることもある",
+      "correct": true
+     },
+     {
+      "text": "忘れ物は自分で探すべきだ",
+      "correct": false
+     },
+     {
+      "text": "電車の中では寝ないほうがいい",
+      "correct": false
+     },
+     {
+      "text": "知らない番号の電話には出ないほうがいい",
+      "correct": false
+     }
+    ],
+    "explanation": "最後の文に書いてある。"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "gb_rashii"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:kindness",
+   "theme:transport"
+  ]
+ },
+ {
+  "id": "st_honya",
+  "kind": "story",
+  "title": "町の小さな本屋",
+  "titleEn": "The Little Bookshop in Town",
+  "level": {
+   "stage": "intermediate",
+   "jlpt": 3
+  },
+  "paragraphs": [
+   "駅前の小さな本屋が、来月で閉店することになった。店長の木村さんは、四十年この店を続けてきた。",
+   "最近は、インターネットで本を買う人が増え、店に来る客はずいぶん減ってしまった。若い人の中には、この店があることさえ知らない人もいる。",
+   "閉店のニュースを聞いて、近くの高校生たちが「最後に何かできないか」と考えた。彼らは店の思い出を集めて、手書きのポスターを作ることにした。",
+   "ポスターには、「ここで初めて自分で本を買った」「雨の日はいつもここで雨宿りした」など、町の人たちの言葉が並んだ。",
+   "最後の日、店の前には長い列ができた。木村さんは「この店は、本だけじゃなくて人をつないでいたんですね」と言って、目を細めた。"
+  ],
+  "questions": [
+   {
+    "id": "st_honya_q0",
+    "prompt": "本屋の客が減ったのはなぜですか。",
+    "choices": [
+     {
+      "text": "インターネットで本を買う人が増えたから",
+      "correct": true
+     },
+     {
+      "text": "店長が年を取ったから",
+      "correct": false
+     },
+     {
+      "text": "駅が遠くなったから",
+      "correct": false
+     },
+     {
+      "text": "本の値段が上がったから",
+      "correct": false
+     }
+    ],
+    "explanation": "「インターネットで本を買う人が増え」"
+   },
+   {
+    "id": "st_honya_q1",
+    "prompt": "高校生たちは何をしましたか。",
+    "choices": [
+     {
+      "text": "店の思い出を集めてポスターを作った",
+      "correct": true
+     },
+     {
+      "text": "店を買って続けた",
+      "correct": false
+     },
+     {
+      "text": "インターネットで本を売った",
+      "correct": false
+     },
+     {
+      "text": "新しい本屋を作った",
+      "correct": false
+     }
+    ],
+    "explanation": "「思い出を集めて、手書きのポスターを作ることにした。」"
+   },
+   {
+    "id": "st_honya_q2",
+    "prompt": "木村さんの最後の言葉から分かることは何ですか。",
+    "choices": [
+     {
+      "text": "店が人と人をつなぐ場所だったと感じている",
+      "correct": true
+     },
+     {
+      "text": "閉店をとても怒っている",
+      "correct": false
+     },
+     {
+      "text": "もっと本を売りたかった",
+      "correct": false
+     },
+     {
+      "text": "ポスターが気に入らなかった",
+      "correct": false
+     }
+    ],
+    "explanation": "「本だけじゃなくて人をつないでいた」"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "gb_kotoninaru"
+   },
+   {
+    "kind": "grammar",
+    "id": "g23"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:town",
+   "theme:books"
+  ]
+ },
+ {
+  "id": "st_kanpeki",
+  "kind": "story",
+  "title": "完璧でなくてもいい",
+  "titleEn": "It Doesn't Have to Be Perfect",
+  "level": {
+   "stage": "upper",
+   "jlpt": 2
+  },
+  "paragraphs": [
+   "私は昔から、何事も完璧にこなさなければ気が済まない性格だった。宿題もレポートも、少しでも気になるところがあると、何度も書き直していた。",
+   "ところが、社会人になってから、その性格がかえって自分を苦しめるようになった。仕事の量が多く、一つ一つに時間をかけているわけにはいかなくなったのだ。",
+   "締め切りに間に合わず、上司に注意されたこともある。そのとき上司は「八割の出来で一度出してごらん。残りは周りと一緒に直せばいい」と言った。",
+   "半信半疑で試してみると、意外にも仕事はうまく回り始めた。早めに意見をもらえるので、一人で悩む時間が減り、結果的に質も上がったのである。",
+   "完璧を目指すこと自体は悪くない。しかし、それにこだわるあまり、前に進めなくなっては意味がない。今の私は、「まず出してみる」ことを大切にしている。"
+  ],
+  "questions": [
+   {
+    "id": "st_kanpeki_q0",
+    "prompt": "筆者が社会人になって困ったことは何ですか。",
+    "choices": [
+     {
+      "text": "一つ一つの仕事に時間をかけられなくなった",
+      "correct": true
+     },
+     {
+      "text": "上司と意見が合わなかった",
+      "correct": false
+     },
+     {
+      "text": "仕事の量が少なすぎた",
+      "correct": false
+     },
+     {
+      "text": "レポートを書く機会がなくなった",
+      "correct": false
+     }
+    ],
+    "explanation": "「一つ一つに時間をかけているわけにはいかなくなった」"
+   },
+   {
+    "id": "st_kanpeki_q1",
+    "prompt": "上司のアドバイスに従った結果、どうなりましたか。",
+    "choices": [
+     {
+      "text": "早く意見をもらえて、仕事の質も上がった",
+      "correct": true
+     },
+     {
+      "text": "仕事の質が下がった",
+      "correct": false
+     },
+     {
+      "text": "締め切りがなくなった",
+      "correct": false
+     },
+     {
+      "text": "一人で悩む時間が増えた",
+      "correct": false
+     }
+    ],
+    "explanation": "「早めに意見をもらえるので…結果的に質も上がった」"
+   },
+   {
+    "id": "st_kanpeki_q2",
+    "prompt": "筆者が最も言いたいことは何ですか。",
+    "choices": [
+     {
+      "text": "完璧にこだわりすぎず、まず出してみることが大切だ",
+      "correct": true
+     },
+     {
+      "text": "完璧を目指すのはよくない",
+      "correct": false
+     },
+     {
+      "text": "上司の言うことは必ず正しい",
+      "correct": false
+     },
+     {
+      "text": "仕事は一人でするべきだ",
+      "correct": false
+     }
+    ],
+    "explanation": "最後の段落が筆者の主張。"
+   }
+  ],
+  "related": [
+   {
+    "kind": "kotowaza",
+    "id": "kw_anzuru"
+   },
+   {
+    "kind": "grammar",
+    "id": "g36"
+   },
+   {
+    "kind": "grammar",
+    "id": "g20"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:work",
+   "theme:essay"
+  ]
+ },
+ {
+  "id": "st_matsuri",
+  "kind": "story",
+  "title": "祭りを守る若者たち",
+  "titleEn": "The Young People Keeping a Festival Alive",
+  "level": {
+   "stage": "upper",
+   "jlpt": 2
+  },
+  "paragraphs": [
+   "人口が減り続けている山あいの町で、三百年以上続いてきた夏祭りが、存続の危機に立たされていた。神輿を担ぐ若者が足りず、数年前からは規模を縮小して行われていたのである。",
+   "そこで町は、祭りに参加したい人を町の外からも募集することにした。当初は「よそから来た人に伝統が分かるのか」という反対の声も少なくなかった。",
+   "しかし、実際に集まった参加者たちは、事前の練習会に熱心に通い、祭りの歴史や作法を地元の人から学んだ。中には、祭りをきっかけに町へ移り住んだ人もいるという。",
+   "今年の祭りでは、地元の人と外から来た人が肩を並べて神輿を担いだ。長年祭りを支えてきた男性は、「形を変えてでも続けることにこそ意味がある」と語る。",
+   "伝統とは、変わらないことではなく、受け継ぐ人がいることなのかもしれない。"
+  ],
+  "questions": [
+   {
+    "id": "st_matsuri_q0",
+    "prompt": "祭りが危機に立たされていたのはなぜですか。",
+    "choices": [
+     {
+      "text": "神輿を担ぐ若者が足りなかったから",
+      "correct": true
+     },
+     {
+      "text": "町の人が祭りに反対したから",
+      "correct": false
+     },
+     {
+      "text": "雨で中止が続いたから",
+      "correct": false
+     },
+     {
+      "text": "祭りの作法が分からなくなったから",
+      "correct": false
+     }
+    ],
+    "explanation": "「神輿を担ぐ若者が足りず」"
+   },
+   {
+    "id": "st_matsuri_q1",
+    "prompt": "外から来た参加者について、本文の内容と合うものはどれですか。",
+    "choices": [
+     {
+      "text": "練習会に熱心に通い、地元の人から学んだ",
+      "correct": true
+     },
+     {
+      "text": "伝統を変えようとした",
+      "correct": false
+     },
+     {
+      "text": "練習に参加しなかった",
+      "correct": false
+     },
+     {
+      "text": "全員がすぐに町を出た",
+      "correct": false
+     }
+    ],
+    "explanation": "第三段落を参照。"
+   },
+   {
+    "id": "st_matsuri_q2",
+    "prompt": "筆者は伝統についてどう考えていますか。",
+    "choices": [
+     {
+      "text": "受け継ぐ人がいることが大切だ",
+      "correct": true
+     },
+     {
+      "text": "決して変えてはいけない",
+      "correct": false
+     },
+     {
+      "text": "町の外の人は関わるべきではない",
+      "correct": false
+     },
+     {
+      "text": "規模を小さくするべきだ",
+      "correct": false
+     }
+    ],
+    "explanation": "最後の文が筆者の考え。"
+   }
+  ],
+  "related": [
+   {
+    "kind": "grammar",
+    "id": "g25"
+   }
+  ],
+  "tags": [
+   "story",
+   "original",
+   "theme:festival",
+   "theme:town",
+   "theme:essay"
+  ]
  }
 ]

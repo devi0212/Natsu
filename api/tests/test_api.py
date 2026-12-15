@@ -91,3 +91,33 @@ def test_content_is_gzipped():
 def test_word_levels_come_from_jlpt_lists():
     d = client.post("/api/analyze", json={"text": "青い空を見る。"}).json()
     assert d["level"]["jlpt"].get("5", 0) >= 2
+
+
+def test_every_question_has_exactly_one_answer_and_links_resolve():
+    files = {n: client.get(f"/api/content/{n}").json() for n in
+             ("stories", "readings", "listening", "exam", "words", "words_more", "vocab", "kanji",
+              "kanji_jlpt", "grammar", "grammar_more", "kotowaza")}
+    ids = {"word": {w["id"] for n in ("words", "words_more", "vocab") for w in files[n]},
+           "kanji": {k["id"] for n in ("kanji", "kanji_jlpt") for k in files[n]},
+           "grammar": {g["id"] for n in ("grammar", "grammar_more") for g in files[n]},
+           "kotowaza": {k["id"] for k in files["kotowaza"]}}
+    problems = []
+    for r in files["stories"] + files["readings"]:
+        for q in r["questions"]:
+            if sum(c["correct"] for c in q["choices"]) != 1:
+                problems.append(q["id"])
+        for ref in r.get("related", []):
+            if ref["id"] not in ids.get(ref["kind"], set()):
+                problems.append(f"{r['id']} -> {ref}")
+    for q in files["exam"]:
+        if sum(c["correct"] for c in q["choices"]) != 1:
+            problems.append(q["id"])
+        for ref in q.get("tests", []):
+            if ref["id"] not in ids.get(ref["kind"], set()):
+                problems.append(f"{q['id']} -> {ref}")
+    assert problems == []
+
+
+def test_stories_cover_n5_to_n2():
+    levels = {s["level"]["jlpt"] for s in client.get("/api/content/stories").json()}
+    assert {5, 4, 3, 2} <= levels

@@ -85,8 +85,21 @@ def derive(pattern: str) -> list[list[Step]]:
     return alts
 
 
+READING_MATCH_POS = {"Verb", "Adjective", "Auxiliary"}
+
+
+def _text_forms(tok: Token) -> set[str]:
+    """What a text token may match by. Readings only count for conjugating words
+    (関して ↔ かんして); for nouns they cause false hits (生 read せい ≠ ～せいで,
+    上 read うえ ≠ ～うえに)."""
+    forms = {tok.surface, tok.lemma}
+    if tok.pos in READING_MATCH_POS:
+        forms |= {tok.reading, tok.lemma_reading}
+    return forms - {""}
+
+
 def _step_ok(step: Step, tok: Token) -> bool:
-    if "text" in step and not set(step["text"]) & set(_forms(tok)):
+    if "text" in step and not set(step["text"]) & _text_forms(tok):
         return False
     if "suffix" in step and not tok.surface.endswith(step["suffix"]):
         return False

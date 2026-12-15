@@ -52,6 +52,10 @@ def test_counter_readings(text, expected):
     ("私は", "私[わたし]は"), ("明日", "明日[あした]"), ("日曜日", "日曜[にちよう]日[び]"),
     ("富士山", "富士[ふじ]山[さん]"), ("何も", "何[なに]も"), ("何と", "何[なん]と"),
     ("和菓子", "和[わ]菓子[がし]"), ("一期一会", "一[いち]期[ご]一会[いちえ]"),
+    ("七時", "七[しち]時[じ]"), ("九時", "九[く]時[じ]"), ("四時", "四[よ]時[じ]"), ("三時", "三[さん]時[じ]"),
+    ("一か月", "一[いっ]か月[げつ]"), ("三か月", "三[さん]か月[げつ]"),
+    ("何かできる", "何[なに]かできる"), ("誰かの一日", "誰[だれ]かの一日[いちにち]"),
+    ("四月一日", "四[し]月[がつ]一日[ついたち]"), ("七月", "七[しち]月[がつ]"), ("六か月", "六[ろっ]か月[げつ]"), ("社会人", "社会[しゃかい]人[じん]"),
 ])
 def test_context_readings(text, expected):
     assert nc.furigana(text) == expected
@@ -151,3 +155,17 @@ def test_analyze_shape():
     assert d["grammar"][0]["grammarId"] == "g"
     assert d["tokens"][0]["lemmaReading"]
     assert d["level"]["jlpt"] == {"5": 2} and d["level"]["unknown"] >= 1
+
+
+@pytest.mark.skipif(not (CONTENT / "grammar_more.json").exists(), reason="run build_content first")
+@pytest.mark.parametrize("text,not_expected", [
+    ("座席の上に財布があった。", "～うえに"),        # location, not "moreover"
+    ("大学生だった。", "～せいで"),                  # 生 is read せい, but it is not せい "because of"
+    ("店の前には長い列ができた。", "～前に"),        # in front of, not "before doing"
+    ("アルバイトを始めた。", "～をはじめ(として)／をはじめとする"),
+    ("でも、金魚は逃げた。", "～ても"),              # sentence-initial でも "but"
+])
+def test_known_false_matches_stay_fixed(text, not_expected):
+    grammar = _all_grammar()
+    names = {g["id"]: g["pattern"] for g in grammar}
+    assert not_expected not in [names[h.grammar_id] for h in nc.find_in_text(text, grammar)]
