@@ -1,0 +1,130 @@
+[
+ {
+  "id": "gx_hajime",
+  "pattern": "～をはじめ(として)／をはじめとする",
+  "meaning": "starting with ~, including ~ (the main example of a group)",
+  "group": "例示 Examples",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "東京[とうきょう]をはじめとする大[だい]都市[とし]では、家賃[やちん]が高[たか]い。",
+    "en": "In big cities, Tokyo above all, rent is expensive."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_gachi",
+  "pattern": "～がち",
+  "meaning": "tend to ~, be prone to ~ (usually something bad)",
+  "group": "傾向 Tendency",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "冬[ふゆ]は風邪[かぜ]をひきがちだ。",
+    "en": "In winter I tend to catch colds."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_ppoi",
+  "pattern": "～っぽい",
+  "meaning": "-ish, like ~; tends to ~",
+  "group": "傾向 Tendency",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "最近[さいきん]、忘[わす]れっぽくなった。",
+    "en": "I've become forgetful lately."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_chigainai",
+  "pattern": "～に違いない",
+  "meaning": "must be ~, surely ~ (strong guess)",
+  "group": "推量 Guessing",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "電気[でんき]がついているから、家[いえ]にいるに違[ちが]いない。",
+    "en": "The lights are on, so they must be home."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_wakedewanai",
+  "pattern": "～わけではない",
+  "meaning": "it's not (necessarily) that ~",
+  "group": "部分否定 Partial denial",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "肉[にく]が嫌[きら]いなわけではないが、今日[きょう]は魚[さかな]にしよう。",
+    "en": "It's not that I dislike meat, but let's have fish today."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_zuni",
+  "pattern": "～ずに",
+  "meaning": "without doing ~",
+  "group": "否定 Negation",
+  "jlpt": 3,
+  "examples": [
+   {
+    "jp": "朝[あさ]ご飯[はん]を食[た]べずに出[で]かけた。",
+    "en": "I left without eating breakfast."
+   }
+  ],
+  "tags": [
+   "jlpt:n3"
+  ]
+ },
+ {
+  "id": "gx_youni_suru",
+  "pattern": "～ようにする",
+  "meaning": "make a point of ~, try to ~ (as a habit)",
+  "group": "努力 Effort",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "毎日[まいにち]三十[さんじゅっ]分[ぷん]歩[ある]くようにしている。",
+    "en": "I make a point of walking thirty minutes every day."
+   }
+  ],
+  "tags": [
+   "jlpt:n4"
+  ]
+ },
+ {
+  "id": "gx_kotoni_suru",
+  "pattern": "～ことにする",
+  "meaning": "decide to ~",
+  "group": "決定 Decisions",
+  "jlpt": 4,
+  "examples": [
+   {
+    "jp": "来年[らいねん]、日本[にほん]に留学[りゅうがく]することにした。",
+    "en": "I've decided to study in Japan next year."
+   }
+  ],
+  "tags": [
+   "jlpt:n4"
+  ]
+ }
+]

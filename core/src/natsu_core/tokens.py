@@ -47,10 +47,20 @@ def _f(feature, name: str) -> str:
     return "" if v in (None, "*") else str(v)
 
 
+# UniDic picks a valid reading that isn't the one learners expect.
+# surface -> (UniDic's reading, the usual one)
+_LEARNER_READINGS = {
+    "日本": ("にっぽん", "にほん"),
+}
+
+
 def _fix_reading(lemma: str, surface: str, reading: str) -> str:
     """UniDic gives some readings as pronounced, not as written in furigana."""
     if lemma == "言う" and surface.startswith("言") and reading.startswith("ゆ"):
         return "い" + reading[1:]           # 言う is furigana'd いう, though said ゆう
+    fix = _LEARNER_READINGS.get(surface)
+    if fix and reading == fix[0]:
+        return fix[1]
     return reading
 
 

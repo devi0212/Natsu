@@ -47,6 +47,14 @@ def build_stories(log: list[str]) -> list[dict]:
     return items
 
 
+def build_grammar_more(log: list[str]) -> list[dict]:
+    items = json.loads((SRC / "grammar_more.json").read_text(encoding="utf-8"))
+    for g in items:
+        for ex in g["examples"]:
+            ex["jp"] = furi(ex["jp"], log)
+    return items
+
+
 def write(name: str, data) -> None:
     (OUT / name).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{name:16} {len(data)}")
@@ -56,6 +64,7 @@ def main() -> int:
     log: list[str] = []
     write("kotowaza.json", build_kotowaza(log))
     write("stories.json", build_stories(log))
+    write("grammar_more.json", build_grammar_more(log))
     if "-v" in sys.argv:
         print("\n--- generated readings (check these) ---")
         print("\n".join(log))

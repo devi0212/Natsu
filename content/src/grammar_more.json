@@ -1,0 +1,18 @@
+[
+ {"id": "gx_hajime", "pattern": "～をはじめ(として)／をはじめとする", "meaning": "starting with ~, including ~ (the main example of a group)", "group": "例示 Examples", "jlpt": 3,
+  "examples": [{"jp": "東京をはじめとする大都市では、家賃が高い。", "en": "In big cities, Tokyo above all, rent is expensive."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_gachi", "pattern": "～がち", "meaning": "tend to ~, be prone to ~ (usually something bad)", "group": "傾向 Tendency", "jlpt": 3,
+  "examples": [{"jp": "冬は風邪をひきがちだ。", "en": "In winter I tend to catch colds."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_ppoi", "pattern": "～っぽい", "meaning": "-ish, like ~; tends to ~", "group": "傾向 Tendency", "jlpt": 3,
+  "examples": [{"jp": "最近、忘れっぽくなった。", "en": "I've become forgetful lately."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_chigainai", "pattern": "～に違いない", "meaning": "must be ~, surely ~ (strong guess)", "group": "推量 Guessing", "jlpt": 3,
+  "examples": [{"jp": "電気がついているから、家にいるに違いない。", "en": "The lights are on, so they must be home."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_wakedewanai", "pattern": "～わけではない", "meaning": "it's not (necessarily) that ~", "group": "部分否定 Partial denial", "jlpt": 3,
+  "examples": [{"jp": "肉が嫌いなわけではないが、今日は魚にしよう。", "en": "It's not that I dislike meat, but let's have fish today."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_zuni", "pattern": "～ずに", "meaning": "without doing ~", "group": "否定 Negation", "jlpt": 3,
+  "examples": [{"jp": "朝ご飯を食べずに出かけた。", "en": "I left without eating breakfast."}], "tags": ["jlpt:n3"]},
+ {"id": "gx_youni_suru", "pattern": "～ようにする", "meaning": "make a point of ~, try to ~ (as a habit)", "group": "努力 Effort", "jlpt": 4,
+  "examples": [{"jp": "毎日[まいにち]三十[さんじゅっ]分[ぷん]歩[ある]くようにしている。", "en": "I make a point of walking thirty minutes every day."}], "tags": ["jlpt:n4"]},
+ {"id": "gx_kotoni_suru", "pattern": "～ことにする", "meaning": "decide to ~", "group": "決定 Decisions", "jlpt": 4,
+  "examples": [{"jp": "来年、日本に留学することにした。", "en": "I've decided to study in Japan next year."}], "tags": ["jlpt:n4"]}
+]

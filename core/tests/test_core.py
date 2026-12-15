@@ -38,6 +38,11 @@ def test_furigana_matches_handwritten_content():
     assert nc.furigana("振り返ると感慨深い。") == "振[ふ]り返[かえ]ると感慨[かんがい]深[ぶか]い。"
 
 
+def test_nihon_not_nippon():
+    assert nc.furigana("日本語を勉強する") == "日本[にほん]語[ご]を勉強[べんきょう]する"
+    assert nc.furigana("日本に行く").startswith("日本[にほん]")
+
+
 def test_iu_is_written_i():
     assert "言[い]う" in nc.furigana("猿も木から落ちるって言うでしょう。")
     assert "言[い]った" in nc.furigana("と言った。")
@@ -82,9 +87,18 @@ def test_no_match_inside_unrelated_words():
     assert nc.find_in_text("音楽を聞きながら勉強する。", g)
 
 
+def _all_grammar():
+    out = []
+    for name in ("grammar.json", "grammar_more.json"):
+        p = CONTENT / name
+        if p.exists():
+            out += json.loads(p.read_text(encoding="utf-8"))
+    return out
+
+
 @pytest.mark.skipif(not (CONTENT / "grammar.json").exists(), reason="run the importer first")
 def test_every_grammar_point_is_found_in_its_own_example():
-    grammar = json.loads((CONTENT / "grammar.json").read_text(encoding="utf-8"))
+    grammar = _all_grammar()
     missing = [g["id"] + " " + g["pattern"] for g in grammar
                if not nc.find_in_text(furi.strip(g["examples"][0]["jp"]), [g])]
     assert missing == []
@@ -92,7 +106,7 @@ def test_every_grammar_point_is_found_in_its_own_example():
 
 @pytest.mark.skipif(not (CONTENT / "grammar.json").exists(), reason="run the importer first")
 def test_examples_have_no_surprise_grammar_hits():
-    grammar = json.loads((CONTENT / "grammar.json").read_text(encoding="utf-8"))
+    grammar = _all_grammar()
     surprises = []
     for g in grammar:
         text = furi.strip(g["examples"][0]["jp"])

@@ -1,0 +1,82 @@
+import json
+
+import pytest
+from fastapi.testclient import TestClient
+
+from natsu_api import dictionary
+from natsu_api.app import app
+
+client = TestClient(app)
+
+
+def test_health_counts_content():
+    r = client.get("/api/health")
+    assert r.status_code == 200
+    counts = r.json()["counts"]
+    assert counts["words"] == 424 and counts["grammar"] == 46 and counts["kotowaza"] >= 20
+
+
+def test_analyze_returns_reader_data():
+    r = client.post("/api/analyze", json={"text": "勉強したものの、合格できなかった。"})
+    assert r.status_code == 200
+    d = r.json()
+    assert d["furi"].startswith("勉強[べんきょう]")
+    assert [h["grammarId"] for h in d["grammar"]] == ["g0"]
+    assert d["grammarInfo"]["g0"]["pattern"] == "～ものの"
+    toks = {t["surface"]: t for t in d["tokens"]}
+    assert toks["合格"]["lemma"] == "合格"
+
+
+def test_analyze_links_tokens_to_content_words():
+    d = client.post("/api/analyze", json={"text": "経済が発展した。"}).json()
+    linked = {t["surface"]: t["contentId"] for t in d["tokens"] if t["contentId"]}
+    assert linked.get("経済", "").startswith("v_")
+
+
+def test_text_limits():
+    assert client.post("/api/analyze", json={"text": "   "}).status_code == 422
+    assert client.post("/api/analyze", json={"text": "あ" * 7000}).status_code == 413
+
+
+def test_furigana_endpoint():
+    r = client.post("/api/furigana", json={"text": "日本語を勉強する"})
+    assert r.json()["furi"] == "日本[にほん]語[ご]を勉強[べんきょう]する"
+
+
+def test_content_files_and_private_ones_hidden():
+    assert client.get("/api/content/kotowaza").json()[0]["id"].startswith("kw_")
+    assert client.get("/api/content/src").status_code == 404
+    assert client.get("/api/content/overrides").status_code == 404
+
+
+def test_dict_lookup_uses_cache(monkeypatch):
+    calls = []
+    fake = {"data": [{"japanese": [{"word": "猫", "reading": "ねこ"}], "is_common": True,
+                      "jlpt": ["jlpt-n5"], "senses": [{"english_definitions": ["cat"],
+                                                       "parts_of_speech": ["Noun"]}]}]}
+
+    def fetch(url):
+        calls.append(url)
+        return json.dumps(fake).encode()
+
+    real = dictionary.lookup
+    monkeypatch.setattr(dictionary, "lookup", lambda q, limit=5: real(q, limit, fetch=fetch))
+    dictionary._cache.clear()
+    r1 = client.get("/api/dict", params={"q": "猫"}).json()
+    r2 = client.get("/api/dict", params={"q": "猫"}).json()
+    assert r1 == r2 and len(calls) == 1
+    e = r1["results"][0]
+    assert e["word"] == "猫" and e["jlpt"] == ["5"] and e["senses"][0]["meanings"] == ["cat"]
+
+
+def test_dict_unavailable_is_503(monkeypatch):
+    def broken(q, limit=5):
+        raise dictionary.DictionaryUnavailable("down")
+    monkeypatch.setattr(dictionary, "lookup", broken)
+    assert client.get("/api/dict", params={"q": "犬"}).status_code == 503
+
+
+def test_cors_allows_local_web_app():
+    r = client.options("/api/analyze", headers={
+        "Origin": "http://localhost:5173", "Access-Control-Request-Method": "POST"})
+    assert r.headers.get("access-control-allow-origin") == "http://localhost:5173"
