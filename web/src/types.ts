@@ -43,12 +43,15 @@ export interface ExamQuestion {
   tests?: ContentRef[]; tags: string[]
 }
 export interface ExamSection { id: string; label: string; instructions: string; jlpt: JLPT }
+export interface Phrase { id: string; jp: Furi; kana: string; en: string; note?: string; scene: string; tags: string[] }
 export interface Deck { id: string; title: string; description: string; items: ContentRef[]; tags: string[] }
 export interface TagInfo { jp: string; en: string; note?: string }
 
 export interface ContentBundle {
   version: string
-  words: Word[]; kanji: Kanji[]; grammar: Grammar[]; grammar_more: Grammar[]
+  words: Word[]; words_more: Word[]; vocab: Word[]
+  kanji: Kanji[]; kanji_jlpt: Kanji[]; grammar: Grammar[]; grammar_more: Grammar[]
+  phrases: Phrase[]
   readings: Reading[]; stories: Reading[]; listening: Listening[]
   exam: ExamQuestion[]; exam_sections: ExamSection[]; kotowaza: Kotowaza[]
   tags: Record<string, TagInfo>; decks: Deck[]
@@ -98,6 +101,7 @@ export interface MyText {
 }
 export type FuriMode = 'all' | 'unknown' | 'off'
 export interface Settings {
+  lang: 'en' | 'ja'
   furigana: FuriMode
   dailyGoal: number
   newPerDay: number

@@ -1,12 +1,12 @@
 // Loads study content from the API once, caches it in IndexedDB by version,
 // and falls back to the cache when offline.
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import type { CardSource, ContentBundle, ContentRef, Example, Furi, Grammar, Kanji, Kotowaza, Reading, StudyCard, Word } from '../types'
+import type { CardSource, ContentBundle, ContentRef, Example, Furi, Grammar, Kanji, Kotowaza, Phrase, Reading, StudyCard, Word } from '../types'
 import { api } from './api'
 import { db } from './db'
 
-const FILES = ['words', 'kanji', 'grammar', 'grammar_more', 'readings', 'stories', 'listening',
-  'exam', 'exam_sections', 'kotowaza', 'tags', 'decks'] as const
+const FILES = ['words', 'words_more', 'vocab', 'kanji', 'kanji_jlpt', 'grammar', 'grammar_more', 'readings',
+  'stories', 'listening', 'exam', 'exam_sections', 'kotowaza', 'phrases', 'tags', 'decks'] as const
 
 async function loadBundle(): Promise<{ bundle: ContentBundle; offline: boolean }> {
   const d = await db()
@@ -35,6 +35,9 @@ export interface Lookup {
   reading: Map<string, Reading>
   allGrammar: Grammar[]
   allReadings: Reading[]
+  allWords: Word[]
+  allKanji: Kanji[]
+  phrases: Phrase[]
 }
 
 const Ctx = createContext<{ data: Lookup | null; error: string | null }>({ data: null, error: null })
@@ -48,12 +51,14 @@ export function ContentProvider({ children }: { children: ReactNode }) {
   const data = useMemo<Lookup | null>(() => {
     if (!state) return null
     const b = state.bundle
-    const allGrammar = [...(b.grammar ?? []), ...(b.grammar_more ?? [])]
+    const allGrammar = [...(b.grammar_more ?? []), ...(b.grammar ?? [])]
     const allReadings = [...(b.stories ?? []), ...(b.readings ?? [])]
+    const allWords = [...(b.vocab ?? []), ...(b.words ?? []), ...(b.words_more ?? [])]
+    const allKanji = [...(b.kanji_jlpt ?? []), ...(b.kanji ?? [])]
     return {
-      bundle: b, offline: state.offline,
-      word: new Map(b.words.map((x) => [x.id, x])),
-      kanji: new Map(b.kanji.map((x) => [x.id, x])),
+      bundle: b, offline: state.offline, allWords, allKanji, phrases: b.phrases ?? [],
+      word: new Map(allWords.map((x) => [x.id, x])),
+      kanji: new Map(allKanji.map((x) => [x.id, x])),
       grammar: new Map(allGrammar.map((x) => [x.id, x])),
       kotowaza: new Map((b.kotowaza ?? []).map((x) => [x.id, x])),
       reading: new Map(allReadings.map((x) => [x.id, x])),
@@ -97,7 +102,7 @@ export function faceOfRef(ref: ContentRef, c: Lookup): Face | null {
       const k = c.kanji.get(ref.id); if (!k) return null
       return { kindLabel: '漢字', source: k.jlpt ? `N${k.jlpt}` : '', front: k.char,
         reading: [...k.on, ...k.kun].join('・'),
-        meaning: `${k.meaning} — ${k.keyWord.word}（${k.keyWord.reading}）${k.keyWord.meaning}`,
+        meaning: k.keyWord.word ? `${k.meaning} — ${k.keyWord.word}（${k.keyWord.reading}）${k.keyWord.meaning}` : k.meaning,
         example: k.examples[0], keyText: k.char }
     }
     case 'grammar': {

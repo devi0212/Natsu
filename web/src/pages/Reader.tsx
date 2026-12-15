@@ -35,6 +35,7 @@ function sentenceAround(text: string, a: Analysis, tokenIndex: number) {
 // ---------------------------------------------------------------- start screen
 function ReaderHome() {
   const nav = useNavigate()
+  const { t } = useApp()
   const [text, setText] = useState('')
   const [texts, setTexts] = useState<MyText[]>([])
   useEffect(() => { db().then((d) => d.getAllFromIndex('texts', 'lastOpened')).then((t) => setTexts(t.reverse())) }, [])
@@ -43,31 +44,31 @@ function ReaderHome() {
     const body = text.trim()
     if (!body) return
     const firstLine = body.split('\n')[0]
-    const t: MyText = { id: uid(), title: firstLine.length > 24 ? firstLine.slice(0, 24) + '…' : firstLine,
+    const entry: MyText = { id: uid(), title: firstLine.length > 24 ? firstLine.slice(0, 24) + '…' : firstLine,
       source: 'paste', body, createdAt: new Date(), lastOpened: new Date() }
-    await (await db()).put('texts', t)
-    nav(`/read/${t.id}`)
+    await (await db()).put('texts', entry)
+    nav(`/read/${entry.id}`)
   }
 
   return (
     <div className="page">
-      <PageHead title="読む" eyebrow="Reader" back={false} />
+      <PageHead title={t('reader.title')} back={false} />
       <div className="panel tone" style={{ padding: 6 }}>
         <div style={{ background: '#fff', padding: 14 }} className="stack">
           <label className="field">
-            好きな日本語をはりつけてね · Paste any Japanese text
+            {t('reader.paste')}
             <textarea value={text} onChange={(e) => setText(e.target.value)} lang="ja"
               placeholder="例：近年、地球温暖化をはじめとする環境問題が深刻になっている。" />
           </label>
-          <button className="btn primary" disabled={!text.trim()} onClick={start}>ふりがなを付けて読む</button>
+          <button className="btn primary" disabled={!text.trim()} onClick={start}>{t('reader.go')}</button>
         </div>
       </div>
       <Link to="/library" className="card list-item">
-        <span className="grow"><b>本棚から選ぶ</b><span className="small muted" style={{ display: 'block' }}>物語・読解・ことわざ</span></span><I.Next />
+        <span className="grow"><b>{t('reader.fromLibrary')}</b><span className="small muted" style={{ display: 'block' }}>{t('reader.fromLibrarySub')}</span></span><I.Next />
       </Link>
       {texts.length > 0 && (
         <section className="stack">
-          <h2 style={{ fontSize: 15 }}>最近読んだもの</h2>
+          <h2 style={{ fontSize: 15 }}>{t('reader.recent')}</h2>
           <div className="list">
             {texts.map((t) => (
               <Link key={t.id} to={`/read/${t.id}`} className="card list-item">
@@ -89,7 +90,7 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
   title: string; eyebrow: string; text: string; reading?: Reading; textId: string
 }) {
   const { data } = useContent()
-  const { settings, setSettings, toast, refreshStats } = useApp()
+  const { settings, setSettings, toast, refreshStats, t } = useApp()
   const known = useKnown(data)
   const [analysis, setAnalysis] = useState<Analysis | null>(null)
   const [error, setError] = useState<string | null>(null)
@@ -132,7 +133,7 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
       created = (await addCard({ type: 'mined', word: selTok.lemma, reading: selTok.lemmaReading,
         meaning, context: sentenceAround(text, analysis, sel.index), textId })).created
     }
-    toast(created ? '復習に追加しました' : 'もう追加されています')
+    toast(created ? t('common.added') : t('common.alreadyAdded'))
     refreshStats()
   }
 
@@ -169,9 +170,9 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
   return (
     <div className="page">
       <PageHead title={title} eyebrow={eyebrow} />
-      <div className="seg" role="group" aria-label="Furigana">
-        {([['all', 'ぜんぶ'], ['unknown', '知らない語だけ'], ['off', 'なし']] as const).map(([m, label]) => (
-          <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>{label}</button>
+      <div className="seg" role="group" aria-label={t('furi.label')}>
+        {(['all', 'unknown', 'off'] as const).map((m) => (
+          <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>{t(`furi.${m}`)}</button>
         ))}
       </div>
 
@@ -182,13 +183,13 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
       </article>
 
       <div className="row wrap">
-        <button className="chip" onClick={() => speak(text, settings.tts.rate)}><I.Speaker size={16} />読み上げ</button>
-        {analysis && analysis.kanji.length > 0 && <span className="small muted">漢字 {analysis.kanji.length}字</span>}
+        <button className="chip" onClick={() => speak(text, settings.tts.rate)}><I.Speaker size={16} />{t('reader.readAloud')}</button>
+        {analysis && analysis.kanji.length > 0 && <span className="small muted">{t('reader.kanjiCount', { n: analysis.kanji.length })}</span>}
       </div>
 
       {hitIds.length > 0 && analysis && (
         <section className="stack" style={{ gap: 8 }}>
-          <p className="eyebrow">この文の文法</p>
+          <p className="eyebrow">{t('reader.grammarHere')}</p>
           <div className="row wrap" style={{ gap: 8 }}>
             {hitIds.map((id) => {
               const info = analysis.grammarInfo[id]
@@ -205,7 +206,7 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
 
       {reading && reading.questions.length > 0 && (
         <section className="stack">
-          <h2 style={{ fontSize: 17 }}>質問</h2>
+          <h2 style={{ fontSize: 17 }}>{t('reader.questions')}</h2>
           {reading.questions.map((q) => <QuestionBlock key={q.id} q={q} mode={mode} known={known} />)}
         </section>
       )}
@@ -225,16 +226,16 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
                   <span className="badge soft">{contentWord?.jlpt ? `N${contentWord.jlpt}` : selTok.pos}</span>
                 </div>
                 {contentWord ? <p>{contentWord.meaning}</p>
-                  : !dict || dict.results === null ? <p className="muted">辞書でさがしています…</p>
+                  : !dict || dict.results === null ? <p className="muted">{t('reader.searching')}</p>
                   : dict.error ? <p className="muted">{dict.error}</p>
-                  : dict.results.length === 0 ? <p className="muted">辞書に見つかりませんでした</p>
+                  : dict.results.length === 0 ? <p className="muted">{t('reader.notInDict')}</p>
                   : dict.results.slice(0, 2).map((e, i) => (
                     <div key={i}>
                       {i > 0 && <p className="small muted">{e.word}（{e.reading}）</p>}
                       <p>{e.senses.slice(0, 2).map((s) => s.meanings.join(', ')).join(' / ')}</p>
                     </div>
                   ))}
-                {selTok.surface !== selTok.lemma && <p className="small muted">この文では「{selTok.surface}」（{selTok.conj || selTok.pos}）</p>}
+                {selTok.surface !== selTok.lemma && <p className="small muted">{t('reader.inThisText', { s: selTok.surface, c: selTok.conj || selTok.pos })}</p>}
               </>
             )}
             {sel.kind === 'grammar' && (
@@ -245,8 +246,8 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
               </>
             )}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 10 }}>
-              <button className="btn primary" onClick={addSelected}><I.Plus size={16} />復習に追加</button>
-              <button className="btn violet" onClick={() => speak(sel.kind === 'token' && selTok ? selTok.lemma : stripFuri(g?.examples[0]?.jp ?? ''), settings.tts.rate)}><I.Speaker size={16} />聞く</button>
+              <button className="btn primary" onClick={addSelected}><I.Plus size={16} />{t('common.add')}</button>
+              <button className="btn violet" onClick={() => speak(sel.kind === 'token' && selTok ? selTok.lemma : stripFuri(g?.examples[0]?.jp ?? ''), settings.tts.rate)}><I.Speaker size={16} />{t('common.listen')}</button>
             </div>
           </div>
         </>
@@ -258,6 +259,7 @@ function ReaderView({ title, eyebrow, text, reading, textId }: {
 // ---------------------------------------------------------------- routes
 export function ReaderText() {
   const { id = '' } = useParams()
+  const { t: tr } = useApp()
   const [t, setT] = useState<MyText | null | undefined>(undefined)
   useEffect(() => {
     db().then(async (d) => {
@@ -267,13 +269,14 @@ export function ReaderText() {
     })
   }, [id])
   if (t === undefined) return <div className="page"><Loading /></div>
-  if (t === null) return <div className="page"><PageHead title="読む" /><ErrorBox>この文章は見つかりませんでした。</ErrorBox></div>
-  return <ReaderView title={t.title} eyebrow="読む" text={t.body} textId={t.id} />
+  if (t === null) return <div className="page"><PageHead title={tr('reader.title')} /><ErrorBox>{tr('reader.textMissing')}</ErrorBox></div>
+  return <ReaderView title={t.title} eyebrow={tr('reader.title')} text={t.body} textId={t.id} />
 }
 
 export function ReaderContent() {
   const { id = '' } = useParams()
   const { data } = useContent()
+  const { t } = useApp()
   const r = data?.reading.get(id)
   useEffect(() => {
     if (!r) return
@@ -285,7 +288,7 @@ export function ReaderContent() {
     })
   }, [r])
   if (!data) return <div className="page"><Loading /></div>
-  if (!r) return <div className="page"><PageHead title="読む" /><ErrorBox>見つかりませんでした。</ErrorBox></div>
+  if (!r) return <div className="page"><PageHead title={t('reader.title')} /><ErrorBox>{t('common.notFound')}</ErrorBox></div>
   const eyebrow = r.kind === 'story' ? `物語${r.level.jlpt ? ` · N${r.level.jlpt}` : ''}` : `読解 · N${r.level.jlpt ?? ''}`
   return <ReaderView title={stripFuri(r.title)} eyebrow={eyebrow} text={r.paragraphs.map(stripFuri).join('\n')}
     reading={r} textId={`content:${r.id}`} />

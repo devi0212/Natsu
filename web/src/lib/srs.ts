@@ -26,6 +26,26 @@ export async function addCard(source: CardSource, now = new Date()) {
   return { card, created: true }
 }
 
+/** Add many content cards in one transaction (a whole JLPT level is ~700). Returns how many were new. */
+export async function addCards(refs: ContentRef[], now = new Date()): Promise<number> {
+  const d = await db()
+  const tx = d.transaction('cards', 'readwrite')
+  const have = new Set(await tx.store.getAllKeys())
+  let n = 0
+  // stagger createdAt so new cards are introduced in list order
+  for (const ref of refs) {
+    const source: CardSource = { type: 'content', ref }
+    const id = cardIdFor(source)
+    if (have.has(id)) continue
+    have.add(id)
+    const at = new Date(now.getTime() + n)
+    await tx.store.put({ id, source, direction: 'recognise', fsrs: createEmptyCard(at), suspended: false, createdAt: at })
+    n++
+  }
+  await tx.done
+  return n
+}
+
 export async function removeCard(id: string) { await (await db()).delete('cards', id) }
 
 /** A wrong answer: make the tested item come up for review now. */

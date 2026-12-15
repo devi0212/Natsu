@@ -1,6 +1,7 @@
 // Everything the learner owns lives here, in the browser. Nothing is sent to a server.
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import type { AnswerRecord, MyText, ReviewRecord, Settings, StudyCard } from '../types'
+import { defaultLang } from './i18n'
 
 export const SCHEMA_VERSION = 1
 
@@ -43,6 +44,7 @@ export const uid = (): string => {
 
 // ---------- settings ----------
 export const DEFAULT_SETTINGS: Settings = {
+  lang: defaultLang(),
   furigana: 'unknown', dailyGoal: 30, newPerDay: 10, tts: { rate: 0.95 },
 }
 

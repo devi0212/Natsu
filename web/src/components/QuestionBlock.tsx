@@ -13,7 +13,7 @@ export function shuffle<T>(xs: T[]): T[] {
 }
 
 export function QuestionBlock({ q, mode, known, tests }: { q: Question; mode: FuriMode; known: Known; tests?: ContentRef[] }) {
-  const { refreshStats } = useApp()
+  const { refreshStats, t } = useApp()
   const choices = useMemo(() => shuffle(q.choices), [q])
   const [picked, setPicked] = useState<number | null>(null)
 
@@ -44,7 +44,7 @@ export function QuestionBlock({ q, mode, known, tests }: { q: Question; mode: Fu
       </div>
       {picked !== null && (
         <p className="small" style={{ fontWeight: 700 }} role="status">
-          {choices[picked].correct ? 'せいかい！ +10 XP ' : 'ざんねん… '}
+          {choices[picked].correct ? `${t('quiz.right')} ` : `${t('quiz.wrongShort')} `}
           {q.explanation && <span className="muted" style={{ fontWeight: 500 }}><Furi text={q.explanation} /></span>}
         </p>
       )}

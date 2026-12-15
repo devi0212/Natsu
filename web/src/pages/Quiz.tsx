@@ -13,17 +13,18 @@ const PER_ROUND = 10
 
 export function QuizHome() {
   const { data } = useContent()
-  if (!data) return <div className="page"><PageHead title="問題" /><Loading /></div>
+  const { t } = useApp()
+  if (!data) return <div className="page"><PageHead title={t('quiz.title')} /><Loading /></div>
   const counts = new Map<string, number>()
   data.bundle.exam.forEach((q) => counts.set(q.section, (counts.get(q.section) ?? 0) + 1))
   return (
     <div className="page">
-      <PageHead title="問題" eyebrow="JLPT 形式" back="/" />
-      <Link to="/quiz/mix" className="btn primary" style={{ boxShadow: 'var(--pop)' }}>ミックス 10問</Link>
+      <PageHead title={t('quiz.title')} eyebrow="JLPT" back="/" />
+      <Link to="/quiz/mix" className="btn primary" style={{ boxShadow: 'var(--pop)' }}>{t('quiz.mix')}</Link>
       <div className="list">
         {data.bundle.exam_sections.map((s) => (
           <Link key={s.id} to={`/quiz/${s.id}`} className="card list-item">
-            <span className="grow"><b>{s.label}</b><span className="small muted" style={{ display: 'block' }}>{counts.get(s.id) ?? 0}問 · N{s.jlpt}</span></span>
+            <span className="grow"><b>{s.label}</b><span className="small muted" style={{ display: 'block' }}>{t('quiz.count', { n: counts.get(s.id) ?? 0 })} · N{s.jlpt}</span></span>
             <I.Next />
           </Link>
         ))}
@@ -56,7 +57,7 @@ function Stem({ q }: { q: ExamQuestion }) {
 export default function Quiz() {
   const { section = 'mix' } = useParams()
   const { data } = useContent()
-  const { refreshStats } = useApp()
+  const { refreshStats, t } = useApp()
   const [round, setRound] = useState(0)
   const questions = useMemo(() => {
     if (!data) return []
@@ -75,14 +76,14 @@ export default function Quiz() {
   if (!q) {
     return (
       <div className="page">
-        <PageHead title="結果" back="/quiz" />
+        <PageHead title={t('quiz.result')} back="/quiz" />
         <div className="panel burst center stack" style={{ padding: '40px 20px', alignItems: 'center' }}>
-          <span className="kira pop">{score >= questions.length * 0.8 ? 'きらっ！' : 'おつかれ！'}</span>
+          <span className="kira pop">{score >= questions.length * 0.8 ? 'きらっ！' : t('review.done')}</span>
           <p style={{ fontSize: 22, fontWeight: 900 }}>{score} / {questions.length}</p>
-          <p className="small muted">まちがえた言葉や文法は、復習カードに入れたよ。</p>
+          <p className="small muted">{t('quiz.mistakesSaved')}</p>
           <div className="row wrap" style={{ justifyContent: 'center' }}>
-            <button className="btn primary" onClick={() => { setRound((r) => r + 1); setI(0); setScore(0); setPicked(null) }}>もう一度</button>
-            <Link className="btn" to="/review">復習へ</Link>
+            <button className="btn primary" onClick={() => { setRound((r) => r + 1); setI(0); setScore(0); setPicked(null) }}>{t('quiz.again')}</button>
+            <Link className="btn" to="/review">{t('quiz.toReview')}</Link>
           </div>
         </div>
       </div>
@@ -103,7 +104,7 @@ export default function Quiz() {
   return (
     <div className="page" style={{ position: 'relative' }}>
       <header className="row">
-        <Link to="/quiz" className="icon-btn" aria-label="Close"><I.Close size={18} /></Link>
+        <Link to="/quiz" className="icon-btn" aria-label={t('common.close')}><I.Close size={18} /></Link>
         <div className="grow row" style={{ gap: 5 }} aria-label={`Question ${i + 1} of ${questions.length}`}>
           {questions.map((_, k) => (
             <span key={k} style={{ flex: 1, height: 10, borderRadius: 99, border: '2px solid var(--ink)', background: k < i ? 'var(--rose)' : k === i ? 'var(--pink-2)' : '#fff' }} />
@@ -137,10 +138,10 @@ export default function Quiz() {
 
       {picked !== null && (
         <div className="card stack" style={{ gap: 8, background: right ? 'var(--pink)' : '#fff' }} role="status">
-          <p style={{ fontSize: 19, fontWeight: 900 }}>{right ? 'せいかい！ +10 XP' : `ざんねん… こたえは「${answer}」`}</p>
+          <p style={{ fontSize: 19, fontWeight: 900 }}>{right ? t('quiz.right') : t('quiz.wrong', { a: answer ?? '' })}</p>
           {q.explanation && <p style={{ lineHeight: 1.9 }}><Furi text={q.explanation} /></p>}
-          {!right && q.tests && q.tests.length > 0 && <p className="small muted">この言葉を復習カードに入れたよ。</p>}
-          <button className="btn dark" onClick={() => { setI(i + 1); setPicked(null) }}>つぎへ</button>
+          {!right && q.tests && q.tests.length > 0 && <p className="small muted">{t('quiz.addedToReview')}</p>}
+          <button className="btn dark" onClick={() => { setI(i + 1); setPicked(null) }}>{t('common.next')}</button>
         </div>
       )}
     </div>
