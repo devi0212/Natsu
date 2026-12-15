@@ -34,7 +34,8 @@ export default function Library() {
   }, [data])
 
   if (!data) return <div className="page"><PageHead title={t('lib.title')} back={false} /><Loading /></div>
-  const stories = data.bundle.stories ?? []
+  // easiest first: N5 → N2
+  const stories = [...(data.bundle.stories ?? [])].sort((a, b) => (b.level.jlpt ?? 0) - (a.level.jlpt ?? 0))
   const exams = data.bundle.readings ?? []
 
   return (
